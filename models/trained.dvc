@@ -1,0 +1,6 @@
+outs:
+- md5: c7b0feb12d9aa3aefd9f8490b55c2440.dir
+  size: 94101476
+  nfiles: 2
+  hash: md5
+  path: trained
