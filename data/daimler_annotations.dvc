@@ -1,0 +1,6 @@
+outs:
+- md5: 365d97e7f7d0a2ac1051c15cf47cc1d0.dir
+  size: 49316
+  nfiles: 301
+  hash: md5
+  path: daimler_annotations
