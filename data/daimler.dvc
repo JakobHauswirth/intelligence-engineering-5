@@ -1,0 +1,6 @@
+outs:
+- md5: 71d1e59eae11f03148a6323540a13a1f.dir
+  size: 4609333
+  nfiles: 781
+  hash: md5
+  path: daimler
