@@ -104,7 +104,9 @@ Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metrik
 | `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Experiment A (nur manuelle Labels) vs. B (zusätzlich korrigierte Auto-Labels) |
 | `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
 
-Ein neues Experiment ist ein zusätzlicher `Experiment(...)`-Eintrag im Notebook. Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
+Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
+
+#### Ergebnisse ansehen
 
 Die MLflow-Oberfläche in einem zweiten Terminal im Projekt-Root starten:
 
@@ -112,13 +114,67 @@ Die MLflow-Oberfläche in einem zweiten Terminal im Projekt-Root starten:
 mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 
-Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen.
+Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/` bzw. `results/mlflow_kitti/`.
 
-**Auf Google Colab trainiert?** Vor dem Ende der Colab-Sitzung `mlflow.db` und den Ordner `mlartifacts/` herunterladen und lokal in den Projekt-Root legen (eine vorhandene lokale `mlflow.db` vorher sichern). Danach die Artefakt-Pfade auf den eigenen Rechner umschreiben und die Oberfläche wie oben starten:
+#### Neues Experiment ergänzen
 
-```bash
-python -m src.mlflow_relocate mlflow.db mlartifacts
+Alle Experimente eines Notebooks werden mit denselben `TRAIN_ARGS` trainiert; ein Experiment gibt nur an, was sich unterscheidet. Den Eintrag im Notebook im Abschnitt 2 (Konfiguration) ergänzen und das Notebook erneut ausführen – bereits fertige Experimente werden dabei nicht neu trainiert.
+
+**KITTI (Notebook 05)** – ein weiterer Eintrag in der Liste `EXPERIMENTS`:
+
+```python
+Experiment(
+    key="YOLOv8s-1024",            # eindeutiger Kurzname, Spalte in der Vergleichstabelle
+    name="YOLOv8s_imgsz1024",      # Name des MLflow-Runs
+    data=DATA_YAML,                # Ultralytics-Datensatz-YAML
+    weights="yolov8s.pt",          # Startgewichte; für RT-DETR: weights="rtdetr-l.pt", model_type="rtdetr"
+    dvc_files=[DVC_FILE],          # .dvc-Datei der Daten, für die Datensatzversion
+    train_args=dict(imgsz=1024),   # nur Abweichungen von TRAIN_ARGS
+    description="YOLOv8s mit größerer Bildgröße",
+),
 ```
+
+**Daimler (Notebook 04)** – ein weiterer Eintrag in der Liste `EXPERIMENT_DEFS`. `train_herkunft` legt fest, welche Bilder (Spalte `herkunft` in `data/daimler/meta.csv`) ins Training kommen; das Val-Set bleibt für alle Experimente gleich:
+
+```python
+dict(key="C", name="C_augmented", train_herkunft=("manual", "auto_corrected"),
+     description="Wie B, mit stärkerer Augmentation",
+     train_args=dict(degrees=5.0, mixup=0.1, scale=0.7)),
+```
+
+Im Vergleich werden alle Experimente gegenüber dem ersten (bzw. dem in `tracker.compare(plan, baseline=...)` angegebenen) Experiment verglichen.
+
+#### Training auf Google Colab
+
+1. Unter *Laufzeit → Laufzeittyp ändern* eine GPU auswählen.
+2. Ganz oben im Notebook eine Zelle einfügen und ausführen:
+
+   ```python
+   # Für Google Colab
+   !git clone https://github.com/JakobHauswirth/intelligence-engineering-5.git
+   %cd intelligence-engineering-5/
+   !pip install -q "ultralytics==8.4.226" "mlflow==3.18.1" "dvc-gs==3.1.0"
+
+   from google.colab import auth
+   auth.authenticate_user()   # Google-Account mit Zugriff auf den Bucket wählen (statt gcloud auth ...)
+   ```
+
+   Ohne `%cd intelligence-engineering-5/` bricht die erste Notebook-Zelle mit „Kein DVC-Projekt gefunden“ ab.
+3. Notebook wie gewohnt ausführen.
+4. **Vor dem Ende der Colab-Sitzung** die MLflow-Daten herunterladen – danach löscht Colab alle Dateien der Sitzung:
+
+   ```python
+   !zip -rq mlflow_export.zip mlflow.db mlartifacts results
+   from google.colab import files
+   files.download("mlflow_export.zip")
+   ```
+
+5. Lokal die ZIP-Datei im Projekt-Root entpacken (eine vorhandene lokale `mlflow.db` vorher umbenennen, sie wird sonst überschrieben). MLflow speichert die Artefakt-Pfade des Colab-Rechners; deshalb die Pfade einmal auf den eigenen Rechner umschreiben und dann die Oberfläche wie oben starten:
+
+   ```bash
+   python -m src.mlflow_relocate mlflow.db mlartifacts
+   mlflow ui --backend-store-uri sqlite:///mlflow.db
+   ```
 
 ## 8. Änderungen beziehen
 
