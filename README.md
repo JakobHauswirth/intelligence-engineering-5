@@ -95,6 +95,31 @@ jupyter notebook
 
 Anschließend können die Notebooks im Browser geöffnet und ausgeführt werden.
 
+### Experiment Tracking mit MLflow
+
+Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metriken je Epoche und final, Trainingsinfos, Datensatzversion aus DVC, Artefakte wie Confusion Matrix und `best.pt`). Das Modul funktioniert mit jeder Ultralytics-Datensatz-YAML und mit YOLO- und RT-DETR-Modellen:
+
+| Notebook | MLflow-Experiment | Inhalt |
+|---|---|---|
+| `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Experiment A (nur manuelle Labels) vs. B (zusätzlich korrigierte Auto-Labels) |
+| `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
+
+Ein neues Experiment ist ein zusätzlicher `Experiment(...)`-Eintrag im Notebook. Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
+
+Die MLflow-Oberfläche in einem zweiten Terminal im Projekt-Root starten:
+
+```bash
+mlflow ui --backend-store-uri sqlite:///mlflow.db
+```
+
+Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen.
+
+**Auf Google Colab trainiert?** Vor dem Ende der Colab-Sitzung `mlflow.db` und den Ordner `mlartifacts/` herunterladen und lokal in den Projekt-Root legen (eine vorhandene lokale `mlflow.db` vorher sichern). Danach die Artefakt-Pfade auf den eigenen Rechner umschreiben und die Oberfläche wie oben starten:
+
+```bash
+python -m src.mlflow_relocate mlflow.db mlartifacts
+```
+
 ## 8. Änderungen beziehen
 
 Um den aktuellen Stand des Projekts einschließlich der zugehörigen Datenversion herunterzuladen:
@@ -140,6 +165,8 @@ git push
 | `.dvc`-Metadatendateien | Git |
 | Bilddatensatz | DVC |
 | Große trainierte Modelle | DVC, sofern eingerichtet |
+| MLflow-Runs (`mlflow.db`, `mlartifacts/`) | Keine (lokal); Vergleichstabellen und Diagramme in `results/mlflow*/` über Git |
+| Trainingsläufe (`runs/`) | Keine |
 | Virtuelle Umgebung | Keine |
 | Zugangsdaten und API-Keys | Keine |
 
@@ -157,6 +184,7 @@ Zugangsdaten, API-Keys und private Konfigurationsdateien dürfen nicht in das Gi
 | `dvc add` | Dateien oder Verzeichnisse versionieren |
 | `pip install -r requirements.txt` | Abhängigkeiten installieren |
 | `jupyter notebook` | Jupyter starten |
+| `mlflow ui --backend-store-uri sqlite:///mlflow.db` | MLflow-Oberfläche starten |
 
 ## 12. Troubleshooting
 

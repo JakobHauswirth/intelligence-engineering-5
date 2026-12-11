@@ -8,6 +8,7 @@ inference==1.8.6
 ipywidgets==8.1.9
 isoduration==20.11.0
 jsonpointer==3.12
+mlflow==3.18.1
 notebook==7.6.5
 paho-mqtt==1.6.1
 pip==26.3

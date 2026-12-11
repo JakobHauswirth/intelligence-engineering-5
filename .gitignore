@@ -8,3 +8,12 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Ultralytics-Trainingsläufe (lokal, Ergebnisse liegen in results/)
+runs/
+models/pretrained/
+
+# MLflow (lokaler Tracking-Store und Artefakte)
+mlflow.db
+mlartifacts/
+mlruns/
