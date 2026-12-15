@@ -18,3 +18,4 @@ mlflow.db
 mlartifacts/
 mlruns/
 mlflow_exports/
+mlflow.db.bak
