@@ -17,3 +17,4 @@ models/pretrained/
 mlflow.db
 mlartifacts/
 mlruns/
+mlflow_exports/

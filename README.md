@@ -101,7 +101,7 @@ Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metrik
 
 | Notebook | MLflow-Experiment | Inhalt |
 |---|---|---|
-| `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Experiment A (nur manuelle Labels) vs. B (zusätzlich korrigierte Auto-Labels) |
+| `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Exp 1 vortrainiertes Modell ohne Fine-Tuning (P), Exp 2 nur manuelle Labels (A), Exp 3 zusätzlich korrigierte Auto-Labels (B), Exp 5 Rebalancing (R); je 2 Seeds |
 | `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
 
 Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
@@ -142,39 +142,26 @@ dict(key="C", name="C_augmented", train_herkunft=("manual", "auto_corrected"),
      train_args=dict(degrees=5.0, mixup=0.1, scale=0.7)),
 ```
 
-Im Vergleich werden alle Experimente gegenüber dem ersten (bzw. dem in `tracker.compare(plan, baseline=...)` angegebenen) Experiment verglichen.
+Welche Experimente in der Vergleichstabelle gegeneinander gerechnet werden (Δ-Spalten), legt in Notebook 04 die Liste `PAIRS` in Abschnitt 6 fest, z. B. `("C", "B")` für Augmentation gegenüber B. In Notebook 05 wird jedes Experiment mit dem ersten verglichen.
 
 #### Training auf Google Colab
 
-1. Unter *Laufzeit → Laufzeittyp ändern* eine GPU auswählen.
-2. Ganz oben im Notebook eine Zelle einfügen und ausführen:
+1. Notebook in Colab öffnen (*Datei → Notebook öffnen → GitHub* → `JakobHauswirth/intelligence-engineering-5`) und unter *Laufzeit → Laufzeittyp ändern* eine GPU auswählen.
+2. Alle Zellen ausführen. Die Zelle **„0. Google Colab“** ganz oben klont das Repository, installiert die Pakete und fragt nach dem Google-Account mit Zugriff auf den Bucket – dort nichts eintragen oder einfügen. Bietet Colab nach der Installation einen Neustart der Sitzung an: neu starten und die Zellen erneut ausführen.
+3. Am Ende des Notebooks lädt die Zelle unter „Ergebnisse sichern“ automatisch eine Datei `mlflow_export_<experiment>_<datum>_<uhrzeit>.zip` herunter (MLflow-Datenbank, Artefakte, Ergebnisse). Der Browser-Tab mit Colab muss dafür offen sein; manche Browser fragen beim ersten Mal, ob Colab Dateien herunterladen darf. Kommt nichts an: links im Colab-Dateibrowser unter `/content` Rechtsklick auf die Datei → *Herunterladen*. **Erst danach die Sitzung beenden** – Colab löscht dabei alle Dateien.
+4. Lokal jeden Export in einen **eigenen Ordner** entpacken – nicht in den Projekt-Root, sonst ersetzt die neue `mlflow.db` die vorhandene. MLflow speichert die Artefakt-Pfade des Colab-Rechners; deshalb die Pfade einmal auf den eigenen Rechner umschreiben und dann die Oberfläche starten. Im Projekt-Root in PowerShell (nimmt automatisch den neuesten Export aus dem Downloads-Ordner):
 
-   ```python
-   # Für Google Colab
-   !git clone https://github.com/JakobHauswirth/intelligence-engineering-5.git
-   %cd intelligence-engineering-5/
-   !pip install -q "ultralytics==8.4.226" "mlflow==3.18.1" "dvc-gs==3.1.0"
-
-   from google.colab import auth
-   auth.authenticate_user()   # Google-Account mit Zugriff auf den Bucket wählen (statt gcloud auth ...)
+   ```powershell
+   $zip = Get-ChildItem $HOME\Downloads\mlflow_export_*.zip | Sort-Object LastWriteTime | Select-Object -Last 1
+   $dir = "mlflow_exports\$($zip.BaseName)"
+   Expand-Archive $zip.FullName -DestinationPath $dir
+   python -m src.mlflow_relocate "$dir\mlflow.db" "$dir\mlartifacts"
+   mlflow ui --backend-store-uri "sqlite:///$($dir -replace '\\', '/')/mlflow.db"
    ```
 
-   Ohne `%cd intelligence-engineering-5/` bricht die erste Notebook-Zelle mit „Kein DVC-Projekt gefunden“ ab.
-3. Notebook wie gewohnt ausführen.
-4. **Vor dem Ende der Colab-Sitzung** die MLflow-Daten herunterladen – danach löscht Colab alle Dateien der Sitzung:
+   Der Ordner `mlflow_exports/` wird von Git ignoriert. Die Ergebnisse im Unterordner `results/` des Exports nur dann nach `results/` im Repository kopieren und committen, wenn sie aus dem echten Training stammen (nicht aus einem Probelauf mit `QUICK_RUN = True`).
 
-   ```python
-   !zip -rq mlflow_export.zip mlflow.db mlartifacts results
-   from google.colab import files
-   files.download("mlflow_export.zip")
-   ```
-
-5. Lokal die ZIP-Datei im Projekt-Root entpacken (eine vorhandene lokale `mlflow.db` vorher umbenennen, sie wird sonst überschrieben). MLflow speichert die Artefakt-Pfade des Colab-Rechners; deshalb die Pfade einmal auf den eigenen Rechner umschreiben und dann die Oberfläche wie oben starten:
-
-   ```bash
-   python -m src.mlflow_relocate mlflow.db mlartifacts
-   mlflow ui --backend-store-uri sqlite:///mlflow.db
-   ```
+5. Das Notebook in Colab nicht nach GitHub zurückspeichern.
 
 ## 8. Änderungen beziehen
 

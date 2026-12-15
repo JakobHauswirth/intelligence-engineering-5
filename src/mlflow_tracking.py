@@ -24,6 +24,9 @@ Pro Run werden protokolliert:
 
 Ein fertiger Run mit identischer Konfiguration wird übersprungen; ein abgebrochener Run wird
 mit Ultralytics `resume=True` im selben MLflow-Run fortgesetzt.
+
+Mit `Experiment(..., train=False)` wird ein Modell nur ausgewertet (z. B. das vortrainierte Modell
+ohne Fine-Tuning als Referenz); `class_names` benennt dabei Modellklassen für den Vergleich um.
 """
 from __future__ import annotations
 
@@ -62,6 +65,8 @@ class Experiment:
     params: dict = field(default_factory=dict)            # zusätzliche Parameter fürs Logging
     tags: dict = field(default_factory=dict)
     artifacts: list[Path] = field(default_factory=list)   # zusätzliche Dateien, z. B. eine Aufteilung
+    train: bool = True                          # False: nur auswerten (kein Training, kein Seed)
+    class_names: dict = field(default_factory=dict)       # Modellklasse -> Name im Vergleich (nur Auswertung)
 
 
 @dataclass
@@ -133,8 +138,14 @@ def split_stats(yaml_path: Path, split: str) -> dict:
         for line in lines:
             cls = names.get(int(float(line.split()[0])), line.split()[0])
             counts[cls] = counts.get(cls, 0) + 1
-    return {"images": len(images), "boxes": sum(counts.values()), "empty": empty,
-            "files": frozenset(str(p.resolve()) for p in images), "per_class": counts}
+    return {"images": len(images), "unique": len(set(images)), "boxes": sum(counts.values()), "empty": empty,
+            "files": frozenset(str(p.resolve()) for p in images),
+            "stems": frozenset(p.stem for p in images), "per_class": counts}
+
+
+def _empty_stats(names: dict) -> dict:
+    return {"images": 0, "unique": 0, "boxes": 0, "empty": 0, "files": frozenset(), "stems": frozenset(),
+            "per_class": {n: 0 for n in names.values()}}
 
 
 # ----------------------------------------------------------------------------------------------
@@ -220,32 +231,41 @@ class Tracker:
         planned = []
         for exp in experiments:
             data = str(Path(exp.data).resolve())
-            if data not in stats_cache:
-                tr, va = split_stats(exp.data, "train"), split_stats(exp.data, "val")
-                overlap = tr["files"] & va["files"]
-                if overlap:
-                    raise ValueError(f"Experiment {exp.key}: {len(overlap)} Bilder sind in Train UND Val, "
-                                     f"z. B. {sorted(Path(f).name for f in overlap)[:3]}")
-                stats_cache[data] = {"train": tr, "val": va}
-            stats = stats_cache[data]
+            if (data, exp.train) not in stats_cache:
+                va = split_stats(exp.data, "val")
+                if exp.train:
+                    tr = split_stats(exp.data, "train")
+                    overlap = tr["files"] & va["files"]
+                    if overlap:
+                        raise ValueError(f"Experiment {exp.key}: {len(overlap)} Bilder sind in Train UND Val, "
+                                         f"z. B. {sorted(Path(f).name for f in overlap)[:3]}")
+                else:
+                    tr = _empty_stats(_names(yaml.safe_load(Path(exp.data).read_text(encoding="utf-8"))))
+                stats_cache[(data, exp.train)] = {"train": tr, "val": va}
+            stats = stats_cache[(data, exp.train)]
             short, full = dvc_version(exp.dvc_files)
-            for seed in seeds:
+            for seed in (seeds if exp.train else list(seeds)[:1]):    # Auswertung hängt nicht vom Seed ab
                 args = {**train_args, **exp.train_args, "seed": seed}
+                hashed_args = {k: v for k, v in args.items() if k not in _HASH_IGNORED_ARGS}
+                if not exp.train:
+                    hashed_args = {"imgsz": args.get("imgsz", 640)}
                 payload = {
                     "experiment": exp.key, "weights": exp.weights, "model_type": exp.model_type,
-                    "seed": seed, "data_md5": full, "params": exp.params,
-                    "train_args": {k: v for k, v in args.items() if k not in _HASH_IGNORED_ARGS},
+                    "seed": seed if exp.train else None, "data_md5": full, "params": exp.params,
+                    "train": exp.train, "class_names": exp.class_names, "train_args": hashed_args,
                 }
                 h = hashlib.sha1(json.dumps(payload, sort_keys=True, default=str).encode()).hexdigest()[:12]
-                planned.append(PlannedRun(exp, seed, f"{exp.name}_seed{seed}", h, args, short, full, stats))
+                name = f"{exp.name}_seed{seed}" if exp.train else exp.name
+                planned.append(PlannedRun(exp, seed, name, h, args, short, full, stats))
 
-        val_sets = {p.stats["val"]["files"] for p in planned}
+        val_sets = {p.stats["val"]["stems"] for p in planned}
         if len(val_sets) > 1:
             print("⚠ Die Experimente haben unterschiedliche Validierungs-Sets – Metriken sind nicht direkt vergleichbar.")
         if any(p.data_version == "unversioniert" for p in planned):
             print("⚠ Mindestens ein Experiment hat keine dvc_files – die Datensatzversion wird nicht erfasst.")
         for p in planned:
-            print(f"  {p.run_name:40} {p.stats['train']['images']:6} Train / {p.stats['val']['images']:5} Val | "
+            train_info = f"{p.stats['train']['images']:6} Train" if p.experiment.train else "  nur Auswertung"
+            print(f"  {p.run_name:40} {train_info} / {p.stats['val']['images']:5} Val | "
                   f"Daten {p.data_version} | config_hash={p.config_hash}")
         return planned
 
@@ -257,17 +277,21 @@ class Tracker:
             seen.setdefault(p.experiment.key, p)
         overview = pd.DataFrame({k: {
             "Trainingsbilder": p.stats["train"]["images"],
+            "davon verschiedene Bilder": p.stats["train"]["unique"],
             "Trainingsboxen": p.stats["train"]["boxes"],
             "davon ohne Box (Hintergrund)": p.stats["train"]["empty"],
             "Validierungsbilder": p.stats["val"]["images"],
             "Validierungsboxen": p.stats["val"]["boxes"],
         } for k, p in seen.items()})
-        classes = pd.DataFrame({f"Train {k}": p.stats["train"]["per_class"] for k, p in seen.items()})
-        if len({p.stats["val"]["files"] for p in seen.values()}) == 1:
-            classes["Val"] = pd.Series(next(iter(seen.values())).stats["val"]["per_class"])
+        classes = pd.DataFrame({f"Train {k}": p.stats["train"]["per_class"]
+                                for k, p in seen.items() if p.experiment.train})
+        if len({p.stats["val"]["stems"] for p in seen.values()}) == 1:
+            ref = next((p for p in seen.values() if p.experiment.train), next(iter(seen.values())))
+            classes["Val"] = pd.Series(ref.stats["val"]["per_class"])
         else:
             for k, p in seen.items():
                 classes[f"Val {k}"] = pd.Series(p.stats["val"]["per_class"])
+        classes = classes.loc[(classes.fillna(0) != 0).any(axis=1)]   # Klassen ohne eine einzige Box ausblenden
         return overview, classes
 
     # -- Training --------------------------------------------------------------------------------
@@ -278,7 +302,7 @@ class Tracker:
                 if done is not None:
                     print(f"↷ {p.run_name}: fertiger Run vorhanden ({done['run_id'][:8]}), übersprungen")
                     continue
-                resume = self._resume_state(p)
+                resume = self._resume_state(p) if p.experiment.train else None
             else:
                 resume = None
             if resume is None:
@@ -339,12 +363,15 @@ class Tracker:
         run_dir = self.runs_dir / p.run_name
         stats = p.stats
 
-        run_id, mode = resume if resume else (None, "new")
-        label = {"new": "▶ Trainiere", "resume": "↻ Setze fort", "finalize": "✓ Werte aus"}[mode]
+        run_id, mode = resume if resume else (None, "new" if exp.train else "evaluate")
+        label = {"new": "▶ Trainiere", "resume": "↻ Setze fort", "finalize": "✓ Werte aus",
+                 "evaluate": "◆ Werte aus (ohne Training)"}[mode]
         print(f"{label} {p.run_name}: {stats['train']['images']} Trainings- / {stats['val']['images']} Validierungsbilder")
+        # nur ausgewertete Modelle: keine Trainingsparameter loggen, die gar nicht verwendet wurden
+        logged_args = p.train_args if exp.train else {"epochs": 0, "imgsz": p.train_args.get("imgsz", 640)}
 
         with mlflow.start_run(run_id=run_id, run_name=None if run_id else p.run_name) as run:
-            if mode == "new":
+            if mode in ("new", "evaluate"):
                 mlflow.set_tags({
                     "experiment": exp.key, "experiment_name": exp.name,
                     "mlflow.note.content": exp.description, "config_hash": p.config_hash,
@@ -364,18 +391,19 @@ class Tracker:
                     "dvc_files": ",".join(Path(f).name for f in exp.dvc_files) or "-",
                     "train_images": round(stats["train"]["images"] * fraction),
                     "train_images_total": stats["train"]["images"],
+                    "train_images_unique": stats["train"]["unique"],
                     "val_images": stats["val"]["images"],
                     "train_boxes": stats["train"]["boxes"],
                     "val_boxes": stats["val"]["boxes"],
                     "train_images_empty": stats["train"]["empty"],
                     **{f"train_boxes_{metric_name(c)}": n for c, n in stats["train"]["per_class"].items()},
                     **exp.params,
-                    **p.train_args,
+                    **logged_args,
                 })
             else:
                 mlflow.set_tag("resumed", "true")
 
-            if mode != "finalize":
+            if mode in ("new", "resume"):
                 offset = self._last_metric(run.info.run_id, "elapsed_s")
                 logger = _EpochLogger(mlflow, offset)
                 if mode == "resume":
@@ -392,15 +420,20 @@ class Tracker:
                 run_dir = Path(model.trainer.save_dir)
             train_seconds = self._last_metric(run.info.run_id, "elapsed_s")
 
-            history = pd.read_csv(run_dir / "results.csv")
-            final, per_class = self._evaluate(p, run_dir / "weights" / "best.pt")
-            epochs = int(p.train_args.get("epochs", len(history)))
+            if exp.train:
+                history = pd.read_csv(run_dir / "results.csv")
+                final, per_class = self._evaluate(p, run_dir / "weights" / "best.pt")
+                epochs = int(p.train_args.get("epochs", len(history)))
+                train_metrics = {"epochs_trained": len(history), "early_stopped": float(len(history) < epochs)}
+            else:
+                history = []
+                final, per_class = self._evaluate(p, Path(self._weights_path(exp.weights)), plots_dir=run_dir)
+                train_metrics = {"epochs_trained": 0}
             mlflow.log_metrics({
                 **final,
                 "training_time_s": train_seconds,
                 "training_time_min": train_seconds / 60,
-                "epochs_trained": len(history),
-                "early_stopped": float(len(history) < epochs),
+                **train_metrics,
                 **{f"class/{metric_name(r.klasse)}/mAP50": r.mAP50 for r in per_class.itertuples()},
             })
             self._log_artifacts(p, run_dir, per_class)
@@ -412,18 +445,22 @@ class Tracker:
         hist = self.mlflow.tracking.MlflowClient().get_metric_history(run_id, key)
         return max((m.value for m in hist), default=0.0)
 
-    def _evaluate(self, p: PlannedRun, best_pt: Path):
-        """Finale Auswertung von best.pt auf dem Val-Split."""
+    def _evaluate(self, p: PlannedRun, best_pt: Path, plots_dir: Path | None = None):
+        """Finale Auswertung auf dem Val-Split. Mit plots_dir entstehen dort Confusion Matrix und
+        PR-Kurven (für Modelle ohne Training, bei denen es keine Trainingsdiagramme gibt)."""
         args = p.train_args
+        out = plots_dir or self.runs_dir / f"{p.run_name}_val"
         m = self._model_class(p.experiment.model_type)(str(best_pt)).val(
             data=str(p.experiment.data), split="val", imgsz=args.get("imgsz", 640), batch=args.get("batch", 16),
-            device=args.get("device"), project=str(self.runs_dir), name=f"{p.run_name}_val",
-            exist_ok=True, plots=False, verbose=False,
+            device=args.get("device"), project=str(out.parent), name=out.name,
+            exist_ok=True, plots=plots_dir is not None, verbose=False,
         )
+        rename = p.experiment.class_names
         final = {"precision": float(m.box.mp), "recall": float(m.box.mr),
                  "mAP50": float(m.box.map50), "mAP50-95": float(m.box.map)}
         per_class = pd.DataFrame([
-            {"klasse": m.names[int(c)], "precision": float(m.box.p[i]), "recall": float(m.box.r[i]),
+            {"klasse": rename.get(m.names[int(c)], m.names[int(c)]),
+             "precision": float(m.box.p[i]), "recall": float(m.box.r[i]),
              "mAP50": float(m.box.ap50[i]), "mAP50-95": float(m.box.ap[i])}
             for i, c in enumerate(m.box.ap_class_index)
         ], columns=["klasse", "precision", "recall", "mAP50", "mAP50-95"])
@@ -437,7 +474,7 @@ class Tracker:
         for name in ("results.csv", "args.yaml"):
             if (run_dir / name).exists():
                 mlflow.log_artifact(str(run_dir / name), "training")
-        if self.log_model:
+        if self.log_model and p.experiment.train and (run_dir / "weights" / "best.pt").exists():
             mlflow.log_artifact(str(run_dir / "weights" / "best.pt"), "model")
 
         per_class_csv = run_dir / "per_class_metrics.csv"
@@ -477,12 +514,14 @@ class Tracker:
         "Epochen (trainiert)": "metrics.epochs_trained",
         "Epochen (max.)": "params.epochs",
         "Trainingsbilder": "params.train_images",
+        "davon verschiedene Bilder": "params.train_images_unique",
         "Validierungsbilder": "params.val_images",
         "Datensatzversion": "params.dataset_version",
         "Anzahl Runs (Seeds)": None,
     }
     TEXT_ROWS = {"Modell", "Datensatzversion"}
-    INT_ROWS = {"Epochen (trainiert)", "Epochen (max.)", "Trainingsbilder", "Validierungsbilder"}
+    INT_ROWS = {"Epochen (trainiert)", "Epochen (max.)", "Trainingsbilder", "davon verschiedene Bilder",
+                "Validierungsbilder"}
 
     def means(self, planned: list[PlannedRun]) -> pd.DataFrame:
         """Mittelwert der numerischen Metriken je Experiment (Zeilen in Reihenfolge des Plans)."""
@@ -492,12 +531,19 @@ class Tracker:
         return runs.groupby("tags.experiment")[cols].mean().loc[order]
 
     def compare(self, planned: list[PlannedRun], baseline: str | None = None,
-                save_as: Path | None = None) -> pd.DataFrame:
-        """Vergleichstabelle aus MLflow; Δ-Spalten jeweils gegenüber `baseline` (Standard: erstes Experiment)."""
+                save_as: Path | None = None, pairs: list[tuple[str, str]] | None = None) -> pd.DataFrame:
+        """Vergleichstabelle aus MLflow.
+
+        Δ-Spalten: für jedes Paar (x, y) in `pairs` die Differenz x − y; ohne `pairs` jedes Experiment
+        gegenüber `baseline` (Standard: erstes Experiment).
+        """
         runs = self.results(planned)
         means = self.means(planned)
         keys = list(means.index)
         baseline = baseline or keys[0]
+        if pairs is None:
+            pairs = [(k, baseline) for k in keys if k != baseline]
+        pairs = [(x, y) for x, y in pairs if x in keys and y in keys]   # Paare ohne fertige Runs weglassen
 
         def summarize(group: pd.DataFrame) -> dict:
             out = {}
@@ -510,7 +556,9 @@ class Tracker:
                     out[label] = ", ".join(sorted(set(group[col].astype(str))))
                 else:
                     v = pd.to_numeric(group[col], errors="coerce")
-                    if label in self.INT_ROWS:
+                    if v.isna().all():
+                        out[label] = ""
+                    elif label in self.INT_ROWS:
                         out[label] = int(v.mean())
                     elif len(v) > 1:
                         out[label] = f"{v.mean():.3f} ± {v.std():.3f}"
@@ -520,11 +568,9 @@ class Tracker:
 
         groups = dict(tuple(runs.groupby("tags.experiment")))
         table = pd.DataFrame({k: summarize(groups[k]) for k in keys})
-        for k in keys:
-            if k == baseline:
-                continue
-            delta = means.loc[k] - means.loc[baseline]
-            table[f"Δ ({k} − {baseline})"] = [
+        for k, ref in pairs:
+            delta = means.loc[k] - means.loc[ref]
+            table[f"Δ ({k} − {ref})"] = [
                 f"{delta[c]:+.3f}" if c and c.startswith("metrics.") and c in delta.index else ""
                 for c in self.ROWS.values()]
         if save_as:
