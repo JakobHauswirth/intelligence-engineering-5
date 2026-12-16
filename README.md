@@ -101,8 +101,9 @@ Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metrik
 
 | Notebook | MLflow-Experiment | Inhalt |
 |---|---|---|
-| `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Exp 1 vortrainiertes Modell ohne Fine-Tuning (P), Exp 2 nur manuelle Labels (A), Exp 3 zusätzlich korrigierte Auto-Labels (B), Exp 5 Rebalancing (R); je 2 Seeds |
+| `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Exp 1 vortrainiertes Modell ohne Fine-Tuning (P), Exp 2 nur manuelle Labels (A), Exp 3 zusätzlich korrigierte Auto-Labels (B), Exp 4 stärkere Augmentation (C), Exp 5 Rebalancing (R); je 2 Seeds; Data-Leakage-Prüfung; Produktionskandidat |
 | `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
+| `06_dvc_reproducibility.ipynb` | `kitti-dvc-reproducibility` | Reproduzierbarkeit: KITTI v1 → v2 → v1 per Git/DVC wechseln und je ein Training; Run 3 muss Run 1 exakt wiederholen |
 
 Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
 
@@ -115,6 +116,8 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 
 Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/` bzw. `results/mlflow_kitti/`.
+
+Das von Notebook 04 ausgewählte beste Modell steht unter **Models** als `daimler-detector` mit dem Alias `production` und lässt sich in Python laden mit `mlflow.artifacts.download_artifacts("models:/daimler-detector@production")`.
 
 #### Neues Experiment ergänzen
 
@@ -137,12 +140,12 @@ Experiment(
 **Daimler (Notebook 04)** – ein weiterer Eintrag in der Liste `EXPERIMENT_DEFS`. `train_herkunft` legt fest, welche Bilder (Spalte `herkunft` in `data/daimler/meta.csv`) ins Training kommen; das Val-Set bleibt für alle Experimente gleich:
 
 ```python
-dict(key="C", name="C_augmented", train_herkunft=("manual", "auto_corrected"),
-     description="Wie B, mit stärkerer Augmentation",
-     train_args=dict(degrees=5.0, mixup=0.1, scale=0.7)),
+dict(key="D", name="D_mixup", train_herkunft=("manual", "auto_corrected"),
+     description="Wie B, zusätzlich mit Mixup",
+     train_args=dict(mixup=0.2)),
 ```
 
-Welche Experimente in der Vergleichstabelle gegeneinander gerechnet werden (Δ-Spalten), legt in Notebook 04 die Liste `PAIRS` in Abschnitt 6 fest, z. B. `("C", "B")` für Augmentation gegenüber B. In Notebook 05 wird jedes Experiment mit dem ersten verglichen.
+Welche Experimente in der Vergleichstabelle gegeneinander gerechnet werden (Δ-Spalten), legt in Notebook 04 die Liste `PAIRS` in Abschnitt 6 fest, z. B. `("D", "B")` für das neue Experiment gegenüber B. In Notebook 05 wird jedes Experiment mit dem ersten verglichen.
 
 #### Training auf Google Colab
 

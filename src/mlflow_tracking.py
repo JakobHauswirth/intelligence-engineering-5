@@ -27,6 +27,11 @@ mit Ultralytics `resume=True` im selben MLflow-Run fortgesetzt.
 
 Mit `Experiment(..., train=False)` wird ein Modell nur ausgewertet (z. B. das vortrainierte Modell
 ohne Fine-Tuning als Referenz); `class_names` benennt dabei Modellklassen für den Vergleich um.
+
+Außerdem:
+- `Tracker.promote(...)` registriert das beste Modell in der MLflow-Modellverwaltung (Alias "production")
+- `near_duplicates(...)` sucht fast identische Bilder zwischen Training und Validierung (Data Leakage)
+- `time_neighbors(...)` findet zeitlich benachbarte Video-Standbilder über Zeitstempel im Dateinamen
 """
 from __future__ import annotations
 
@@ -43,6 +48,9 @@ import pandas as pd
 import yaml
 
 IMG_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff"}
+# Augmentation-Einstellungen von Ultralytics, die für jeden Trainings-Run als aug_* protokolliert werden
+AUG_KEYS = ("hsv_h", "hsv_s", "hsv_v", "degrees", "translate", "scale", "shear", "perspective", "flipud",
+            "fliplr", "bgr", "mosaic", "mixup", "cutmix", "copy_paste", "close_mosaic")   # nur Detektion
 # Argumente, die das Ergebnis nicht (inhaltlich) verändern bzw. vom Rechner abhängen
 _HASH_IGNORED_ARGS = {"device", "workers", "batch", "plots", "verbose", "exist_ok", "project", "name"}
 
@@ -169,6 +177,20 @@ def _git(root: Path, *args: str) -> str:
         return r.stdout.strip()
     except OSError:
         return ""
+
+
+def _environment_params() -> dict:
+    """Versionen, mit denen trainiert wurde (Teil der "Modellversion")."""
+    import torch
+    import ultralytics
+    return {"ultralytics_version": ultralytics.__version__, "torch_version": torch.__version__}
+
+
+def _augmentation_params(train_args: dict) -> dict:
+    """Wirksame Augmentation-Einstellungen: Ultralytics-Standardwerte, überschrieben durch train_args."""
+    from ultralytics.cfg import get_cfg
+    cfg = get_cfg(overrides={k: v for k, v in train_args.items() if k != "device"})
+    return {f"aug_{k}": getattr(cfg, k) for k in AUG_KEYS if hasattr(cfg, k)}
 
 
 def metric_name(name: str) -> str:
@@ -399,6 +421,8 @@ class Tracker:
                     **{f"train_boxes_{metric_name(c)}": n for c, n in stats["train"]["per_class"].items()},
                     **exp.params,
                     **logged_args,
+                    **_environment_params(),
+                    **(_augmentation_params(p.train_args) if exp.train else {}),
                 })
             else:
                 mlflow.set_tag("resumed", "true")
@@ -604,6 +628,141 @@ class Tracker:
             fig.savefig(save_as, dpi=150)
             per_class.T.sort_index().to_csv(Path(save_as).with_name("map50_je_klasse.csv"))
         return fig
+
+
+    def promote(self, planned: list[PlannedRun], model_name: str, metric: str = "mAP50-95",
+                alias: str = "production", experiment: str | None = None) -> dict:
+        """Registriert das beste trainierte Modell in der MLflow-Modellverwaltung und setzt den Alias.
+
+        Gewählt wird das Experiment mit dem höchsten Mittelwert von `metric` über die Seeds (oder das
+        angegebene `experiment`), davon der Run mit dem besten Wert. Ein bereits registrierter Run wird
+        wiederverwendet, statt eine neue Version anzulegen. Laden: models:/<model_name>@<alias>
+        """
+        runs = self.results(planned)
+        trained = {p.config_hash for p in planned if p.experiment.train}
+        runs = runs[runs["tags.config_hash"].isin(trained)]
+        if runs.empty:
+            raise RuntimeError("Keine fertig trainierten Runs gefunden.")
+        col = f"metrics.{metric}"
+        means = runs.groupby("tags.experiment")[col].mean()
+        key = experiment or means.idxmax()
+        run = runs[runs["tags.experiment"] == key].sort_values(col, ascending=False).iloc[0]
+
+        client = self.mlflow.tracking.MlflowClient()
+        try:
+            client.get_registered_model(model_name)
+        except Exception:
+            client.create_registered_model(model_name, description=f"Bestes Modell aus MLflow-Experiment "
+                                                                   f"'{self.mlflow_experiment}' nach {metric}")
+        existing = [v for v in client.search_model_versions(f"name = '{model_name}'") if v.run_id == run["run_id"]]
+        if existing:
+            version = existing[0]
+        else:
+            version = client.create_model_version(
+                name=model_name, source=f"{run['artifact_uri']}/model", run_id=run["run_id"],
+                tags={"experiment": key, metric: f"{run[col]:.4f}", "dataset_version": str(run["params.dataset_version"])},
+                description=f"Experiment {key}: {run['tags.mlflow.runName']} ({metric} {run[col]:.3f})",
+            )
+        client.set_registered_model_alias(model_name, alias, version.version)
+        info = {"model_name": model_name, "alias": alias, "version": version.version, "experiment": key,
+                "run_name": run["tags.mlflow.runName"], "run_id": run["run_id"], metric: float(run[col]),
+                f"{metric} (Mittel)": float(means[key]), "uri": f"models:/{model_name}@{alias}"}
+        print(f"✓ {model_name} v{version.version} = Experiment {key} ({run['tags.mlflow.runName']}, "
+              f"{metric} {run[col]:.3f}) → Alias '{alias}'")
+        print(f"  Laden: mlflow.artifacts.download_artifacts('models:/{model_name}@{alias}')")
+        return info
+
+
+# ----------------------------------------------------------------------------------------------
+# Data Leakage: fast identische Bilder zwischen Training und Validierung
+# ----------------------------------------------------------------------------------------------
+def _dhash(path: Path, size: int = 16, mirror: bool = False):
+    """Difference-Hash: Graustufen, (size+1)×size Pixel, Vergleich benachbarter Pixel -> size² Bits."""
+    import numpy as np
+    from PIL import Image, ImageOps
+    with Image.open(path) as im:
+        im = ImageOps.mirror(im) if mirror else im
+        g = np.asarray(im.convert("L").resize((size + 1, size), Image.BILINEAR), dtype=np.int16)
+    return np.packbits((g[:, 1:] > g[:, :-1]).ravel())
+
+
+def near_duplicates(train_images: list[Path], val_images: list[Path], max_distance: int = 20,
+                    check_mirrored: bool = True) -> "pd.DataFrame":
+    """Für jedes Val-Bild das ähnlichste Trainingsbild (Hamming-Abstand der 256-Bit-dHashes).
+
+    Abstand 0 = praktisch identisch, < ca. 20 = fast gleiche Szene (z. B. benachbarte Frames einer
+    Fahrsequenz), zufällige verschiedene Bilder liegen um 128. `verdacht` markiert Abstände
+    <= max_distance. Mit check_mirrored werden auch horizontal gespiegelte Kopien erkannt.
+    Ein Heuristik-Werkzeug: Verdachtsfälle immer im Bild ansehen.
+    """
+    import numpy as np
+    train_images = sorted(set(map(Path, train_images)))
+    val_images = list(dict.fromkeys(map(Path, val_images)))
+    th = np.stack([_dhash(p) for p in train_images])
+    rows = []
+    for v in val_images:
+        d = np.unpackbits(np.bitwise_xor(th, _dhash(v)), axis=1).sum(axis=1)
+        mirrored = False
+        if check_mirrored:
+            dm = np.unpackbits(np.bitwise_xor(th, _dhash(v, mirror=True)), axis=1).sum(axis=1)
+            mirrored = bool(dm.min() < d.min())
+            d = np.minimum(d, dm)
+        i = int(d.argmin())
+        rows.append({"val_bild": v.name, "naechstes_trainingsbild": train_images[i].name,
+                     "abstand": int(d[i]), "gespiegelt": mirrored, "verdacht": bool(d[i] <= max_distance),
+                     "val_pfad": str(v), "train_pfad": str(train_images[i])})
+    return pd.DataFrame(rows).sort_values("abstand").reset_index(drop=True)
+
+
+_TIMESTAMP = re.compile(r"(?:(\d{4})-(\d{2})-(\d{2})\D+)?(\d{1,2})h(\d{2})m(\d{2})s")
+
+
+def frame_time(name: str):
+    """Zeitstempel aus Video-Standbildern wie 'vlcsnap-2026-11-20-14h32m09s123' -> (Datum, Sekunden).
+
+    None, wenn der Name keinen Zeitstempel enthält. Ohne Datum gilt "" als Datum.
+    """
+    m = _TIMESTAMP.search(name)
+    if not m:
+        return None
+    y, mo, d, h, mi, sec = m.groups()
+    return (f"{y}-{mo}-{d}" if y else ""), int(h) * 3600 + int(mi) * 60 + int(sec)
+
+
+def time_neighbors(train_names: list[str], val_names: list[str]) -> "pd.DataFrame":
+    """Für jedes Val-Bild mit Zeitstempel das zeitlich nächste Trainingsbild desselben Tages.
+
+    Spalten: val_bild, zeit_partner, zeitabstand_s (NaN, wenn kein Zeitstempel oder kein Partner).
+    """
+    train = [(n, frame_time(n)) for n in train_names]
+    train = [(n, t) for n, t in train if t]
+    rows = []
+    for v in val_names:
+        tv = frame_time(v)
+        cands = [(abs(t[1] - tv[1]), n) for n, t in train if tv and t[0] == tv[0]]
+        gap, partner = min(cands) if cands else (float("nan"), None)
+        rows.append({"val_bild": v, "zeit_partner": partner, "zeitabstand_s": gap})
+    return pd.DataFrame(rows)
+
+
+def plot_pairs(pairs: "pd.DataFrame", n: int = 4, save_as: Path | None = None):
+    """Die n ähnlichsten Paare (Val | nächstes Trainingsbild) nebeneinander."""
+    import matplotlib.pyplot as plt
+    from PIL import Image
+    top = pairs.head(n)
+    fig, axes = plt.subplots(len(top), 2, figsize=(10, 2.6 * len(top)), squeeze=False)
+    for row, (_, r) in zip(axes, top.iterrows()):
+        for ax, path, title in ((row[0], r.val_pfad, f"Val: {r.val_bild}"),
+                                (row[1], r.train_pfad, f"Train: {r.naechstes_trainingsbild} (Abstand {r.abstand})")):
+            with Image.open(path) as im:
+                ax.imshow(im.convert("RGB"))
+            ax.set_title(title, fontsize=9)
+            ax.axis("off")
+    fig.tight_layout()
+    if save_as:
+        Path(save_as).parent.mkdir(parents=True, exist_ok=True)
+        fig.savefig(save_as, dpi=120)
+    return fig
 
 
 class _EpochLogger:
