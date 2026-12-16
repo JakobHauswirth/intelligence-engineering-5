@@ -1,0 +1,6 @@
+,Ergebnis
+Run 1 und 3: gleicher DVC-Hash (gleiche Daten),✓
+Run 1 und 3: identische Metriken,✓
+Run 1 und 3: identischer Verlauf je Epoche (results.csv),✓
+Run 1 und 3: bitgleiche Gewichte,✓
+"Run 2 (v2) weicht ab: andere Daten, andere Metriken",✓

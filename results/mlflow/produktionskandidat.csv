@@ -1,0 +1,10 @@
+,Produktionskandidat
+model_name,daimler-detector
+alias,production
+version,1
+experiment,B
+run_name,B_auto_labeled_seed42
+run_id,a8413ca0a8764c489d7e9aecc2ea2567
+mAP50-95,0.5967558988041661
+mAP50-95 (Mittel),0.5916623671295701
+uri,models:/daimler-detector@production

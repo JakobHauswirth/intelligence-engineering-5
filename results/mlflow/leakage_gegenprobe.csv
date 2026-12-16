@@ -1,0 +1,3 @@
+,Bilder,Precision,Recall,mAP50,mAP50-95
+alle Val-Bilder,20,0.969,0.766,0.802,0.597
+ohne Verdachtsfälle,3,0.931,0.766,0.802,0.558
