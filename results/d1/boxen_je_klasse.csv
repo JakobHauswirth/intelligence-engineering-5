@@ -1,0 +1,8 @@
+,train,val,test,gesamt
+Bus,4,2,3,9
+Car,3648,435,1329,5412
+Cyclist,778,81,78,937
+Motorcycle,0,0,0,0
+Pedestrian,499,105,14,618
+Truck,93,10,42,145
+Van,1372,193,479,2044

@@ -1,0 +1,6 @@
+,Lehrer-Modell
+Gewichte,c:\Users\Schil\5.Semester\intelligence-engineering-5\runs\d1\lehrer\weights\best.pt
+Precision,0.5577351691094057
+Recall,0.4341750841750842
+mAP50,0.3738063278263101
+mAP50-95,0.21258091031268084
