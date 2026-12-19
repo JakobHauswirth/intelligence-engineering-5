@@ -1,7 +1,7 @@
 # Dokumentation: Daimler Truck – Object Detection
 
 **Projekt:** Intelligence Engineering – Objekterkennung für Fahrerassistenzsysteme  
-**Stand:** 11.12.2026
+**Stand:** 19.12.2026
 
 ## 1. Ausgangslage
 
@@ -144,12 +144,54 @@ Beide Experimente verwenden YOLOv8n mit COCO-Gewichten, Bildgröße 640 und bis 
 
 **Stand:** Tracking-Infrastruktur implementiert, Trainingsläufe ausstehend.
 
-## 9. Versionierungskonzept
+## 9. Experiment D: größerer Datensatz (Task D1)
+
+**Bearbeitung:** 18.12.–19.12.2026
+
+**Vorgehen:**
+1. **Sichtung** der bereitgestellten, ungelabelten Datensätze DT V2 (2.964 Bilder) und DT V3 (1.130 Bilder), jeweils 320 × 320 Pixel. V2 enthält jedes der 988 Ausgangsbilder dreifach als augmentierte Kopie und stammt von denselben Aufnahmetagen wie der Datensatz aus Abschnitt 6 (29.08.–27.09.2023). V3 umfasst 49 Aufnahmezeitpunkte eines Fahrzeugs an einem Tag mit je sechs Kameraansichten.
+2. **Erzeugung der Annotationen** mit einem Lehrermodell: YOLOv8s (COCO-Gewichte), nachtrainiert auf den geprüften Bildern aus Abschnitt 7, und zwar nur auf denen der Trainingstage (239 Bilder). Bewertet wurde es an den 60 Bildern der Validierungs- und Testtage. Anschließend Vorannotation aller 4.094 Bilder (Konfidenzschwelle 0,25), Ergebnis: 9.145 Boxen.
+3. **Prüfung** einer nach Split und Quelle geschichteten Stichprobe von 48 Bildern in Label Studio. Die korrigierten Labels ersetzen die Vorschläge.
+4. **Aufteilung:** V2 nach Aufnahmetagen (12.09.2023 → Validierung, 27.09.2023 → Test, übrige Tage → Training). V3 nach Aufnahmezeitpunkten, wobei Zeitpunkte im Abstand von bis zu 60 s eine Gruppe bilden. Alle Kopien und Kameraansichten einer Szene liegen im selben Split.
+5. **Versionierung** von `data/daimler_large/` mit DVC, einschließlich `meta.csv` (Quelle, Gruppe, Split, Label-Status je Bild) und Label-Studio-Export. Details in `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb`.
+
+| Split | V2 | V3 | Gesamt | Anteil |
+|---|---:|---:|---:|---:|
+| Training | 2.064 | 789 | 2.853 | 69,7 % |
+| Validierung | 435 | 173 | 608 | 14,9 % |
+| Test | 465 | 168 | 633 | 15,5 % |
+
+Validierungs- und Testset sind damit für alle weiteren Experimente festgelegt.
+
+**Ergebnis der Prüfung** (124 Vorschläge, 48 Bilder):
+
+| Status | Boxen | Anteil an Vorschlägen |
+|---|---:|---:|
+| unverändert übernommen | 79 | 64 % |
+| gelöscht (Fehlalarm) | 29 | 23 % |
+| Klasse geändert | 14 | 11 % |
+| Position angepasst | 2 | 2 % |
+| ergänzt (übersehen) | 49 | – |
+
+Rund ein Drittel der tatsächlich vorhandenen Objekte (49 von 144) wurde nicht erkannt, vor allem Pkw (27) und Lkw (14). 9 der 14 Klassenkorrekturen betreffen die Verwechslung von Car und Van, 4 weitere die Korrektur zu Truck. Auf den unbekannten Tagen erreicht das Lehrermodell mAP50-95 = 0,21 (Precision 0,56, Recall 0,43). Das beste Ergebnis lag bereits nach der ersten Epoche vor, danach verschlechterte sich das Modell. Das deutet auf Überanpassung an die wenigen Trainingstage hin. Für die ungeprüften Trainingslabels ist eine vergleichbare Fehlerquote anzunehmen.
+
+**Leakage-Prüfung** (Bild-Hash, Abstand ≤ 20 zum ähnlichsten Trainingsbild): Im Testset ist kein V2-Bild auffällig. Im Validierungsset sind es 98 von 435. Die Sichtprüfung zeigt jeweils dieselbe Stelle des Prüfgeländes mit anderen Objekten, also keine Duplikate, sondern die gemeinsame Umgebung aller Aufnahmen. Validierung und Test messen damit die Erkennung neuer Szenen auf bekanntem Gelände.
+
+![Ähnlichste Paare aus Validierung und Training](../results/d1/leakage_beispiele.png)
+
+**Begründung:**
+- Bilder derselben Fahrt sind stark korreliert und dürfen laut Aufgabenstellung nicht auf mehrere Splits verteilt werden. Da die Testfahrten wiederholt dieselbe Strecke befahren, genügt eine Trennung nach Fahrsequenzen nicht: Bei Gruppierung nach 30-s-Abständen hatten 117 von 453 Validierungsbildern ein nahezu identisches Bild im Training. Erst die Trennung nach Aufnahmetagen verhindert das. Die beiden gewählten Tage kommen den geforderten 15 % am nächsten.
+- Augmentierte Kopien und gleichzeitige Kameraansichten zeigen dieselbe Szene und werden daher nie getrennt.
+- Das Lehrermodell wird auf Projektdaten nachtrainiert, da die COCO-Klassen weder Van noch Cyclist enthalten. Bewertet wird es nur an Tagen außerhalb seines Trainings, um die Qualität der Vorschläge unverzerrt zu schätzen.
+- Eine vollständige Prüfung aller 4.094 Bilder hätte bei der gemessenen Zeit von rund 9 s je Bild etwa 10 Stunden gedauert. Die Stichprobe liefert eine Qualitätsschätzung für die übrigen Labels.
+- Der Label-Studio-Export liegt im versionierten Datensatz, sodass die Auswertung ohne lokale Pfade reproduzierbar ist.
+
+## 10. Versionierungskonzept
 
 | Art | Ablage |
 |---|---|
 | Code, Notebooks, Dokumentation, kleine Ergebnisse (`results/`) | Git |
-| Datensätze (`data/kitti`, `data/daimler`), trainierte Modelle (`models/trained`) | DVC |
+| Datensätze (`data/kitti`, `data/daimler`, `data/daimler_large`), trainierte Modelle (`models/trained`) | DVC |
 | Virtuelle Umgebung, Trainingsläufe, vortrainierte Gewichte, MLflow-Datenbank | lokal, über `.gitignore` ausgeschlossen |
 
 Daten werden mit `git pull` und `dvc pull` bereitgestellt. Versioniert wird ausschließlich manuell über das Terminal, nicht aus Notebooks heraus, damit jede neue Daten- oder Modellversion bewusst veröffentlicht wird.
