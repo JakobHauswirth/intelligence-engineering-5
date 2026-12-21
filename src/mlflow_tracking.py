@@ -30,6 +30,7 @@ ohne Fine-Tuning als Referenz); `class_names` benennt dabei Modellklassen für d
 
 Außerdem:
 - `Tracker.promote(...)` registriert das beste Modell in der MLflow-Modellverwaltung (Alias "production")
+- `Tracker.best_weights(...)` liefert best.pt eines fertigen Runs (lokal oder aus MLflow), `Tracker.run_id(...)` dessen Run-ID
 - `near_duplicates(...)` sucht fast identische Bilder zwischen Training und Validierung (Data Leakage)
 - `time_neighbors(...)` findet zeitlich benachbarte Video-Standbilder über Zeitstempel im Dateinamen
 """
@@ -671,6 +672,24 @@ class Tracker:
               f"{metric} {run[col]:.3f}) → Alias '{alias}'")
         print(f"  Laden: mlflow.artifacts.download_artifacts('models:/{model_name}@{alias}')")
         return info
+
+    def run_id(self, p: PlannedRun) -> str:
+        """MLflow-Run-ID des neuesten fertigen Runs einer geplanten Konfiguration."""
+        run = self._latest_run(p, "attributes.status = 'FINISHED'")
+        if run is None:
+            raise RuntimeError(f"{p.run_name}: kein fertiger Run – erst tracker.run(plan) ausführen.")
+        return run["run_id"]
+
+    def best_weights(self, p: PlannedRun) -> Path:
+        """best.pt eines fertigen Runs: aus runs/, falls dort noch von genau dieser Konfiguration vorhanden,
+        sonst aus den MLflow-Artefakten (z. B. nach einem Neustart von Colab mit importiertem MLflow-Export)."""
+        run_dir = self.runs_dir / p.run_name
+        local, marker = run_dir / "weights" / "best.pt", run_dir / "config_hash.txt"
+        if local.exists() and marker.exists() and marker.read_text().strip() == p.config_hash:
+            return local
+        path = self.mlflow.artifacts.download_artifacts(run_id=self.run_id(p), artifact_path="model/best.pt",
+                                                       dst_path=str(run_dir / "aus_mlflow"))
+        return Path(path)
 
 
 # ----------------------------------------------------------------------------------------------

@@ -2,6 +2,7 @@ asyncua==1.1.8
 aws-msk-iam-sasl-signer-python==1.0.2
 confluent-kafka==2.16.2
 dvc-gs==3.1.0
+ensemble-boxes==1.0.11
 fqdn==1.6.0
 grpcio-status==1.85.4
 inference==1.8.6

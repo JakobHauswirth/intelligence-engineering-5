@@ -104,6 +104,7 @@ Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metrik
 | `04_mlflow_experiment_tracking.ipynb` | `daimler-pseudo-labeling` | Exp 1 vortrainiertes Modell ohne Fine-Tuning (P), Exp 2 nur manuelle Labels (A), Exp 3 zusätzlich korrigierte Auto-Labels (B), Exp 4 stärkere Augmentation (C), Exp 5 Rebalancing (R); je 2 Seeds; Data-Leakage-Prüfung; Produktionskandidat |
 | `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
 | `06_dvc_reproducibility.ipynb` | `kitti-dvc-reproducibility` | Reproduzierbarkeit: KITTI v1 → v2 → v1 per Git/DVC wechseln und je ein Training; Run 3 muss Run 1 exakt wiederholen |
+| `08_d2_bagging_ensemble.ipynb` | `daimler-bagging-ensemble` | Experiment D2 auf `data/daimler_large` (Aufteilung aus Notebook 07): Baseline auf allen Trainingsbildern, 3 Bagging-Modelle auf Bootstrap-Stichproben, Ensemble per NMS und WBF (`src/ensemble.py`); Genauigkeit auf Val und Test, Latenz je Bild |
 
 Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
 
@@ -115,7 +116,7 @@ Die MLflow-Oberfläche in einem zweiten Terminal im Projekt-Root starten:
 mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 
-Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/` bzw. `results/mlflow_kitti/`.
+Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/`, `results/mlflow_kitti/` bzw. `results/d2/`.
 
 Das von Notebook 04 ausgewählte beste Modell steht unter **Models** als `daimler-detector` mit dem Alias `production` und lässt sich in Python laden mit `mlflow.artifacts.download_artifacts("models:/daimler-detector@production")`.
 
