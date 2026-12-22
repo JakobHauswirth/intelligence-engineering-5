@@ -1,10 +1,30 @@
 # intelligence-engineering-5
 
-# Image Classification
+# Objekterkennung für die MirrorCam eines Lkw (ADAS)
 
-Dieses Projekt beschäftigt sich mit der Klassifikation von Bildern mithilfe von Machine Learning. Zur gemeinsamen Entwicklung verwenden wir Git, Python, Jupyter Notebook und Data Version Control (DVC).
+## Projektziel
 
-Die Trainingsdaten werden zentral in Google Cloud Storage gespeichert und über DVC versioniert.
+Proof of Concept für ein Objekterkennungssystem auf Basis der Spiegelkameras (MirrorCam) eines Lkw. Das System soll die radarbasierte Umfelderkennung ergänzen und Fehlalarme reduzieren. Erkannt werden mindestens Pkw, Lkw, Radfahrer und Fußgänger. Neben der Genauigkeit stehen Reproduzierbarkeit, Auslieferbarkeit und Wartbarkeit im Vordergrund: Code wird mit Git versioniert, Daten und Modelle mit DVC (Google Cloud Storage), Experimente mit MLflow.
+
+## Team
+
+- Jakob Hauswirth
+- Navin Fischer
+- Sven Schild
+
+## Ergebnisse (Kurzfassung)
+
+| Schritt | Ergebnis | Details |
+|---|---|---|
+| Basismodell (KITTI) | YOLOv8n: 45 ms je Bild auf CPU (Batch 1) | `notebooks/YOLOv8_Model_Deployment.ipynb` |
+| Modellvergleich (KITTI) | YOLOv8n mAP50-95 0,644 / 9,6 ms, YOLOv8l 0,752 / 14,3 ms (GPU); Empfehlung YOLOv8n für das Steuergerät | `notebooks/02_yolo_vs_rtdetr_advanced.ipynb` |
+| Datenversionierung | KITTI v1 → v2 → v1 reproduziert, Trainingsergebnis bitgleich | `notebooks/06_dvc_reproducibility.ipynb` |
+| Daimler-Datensatz | 299 Bilder, 588 Boxen, 7 Klassen; Pseudo-Labeling spart ca. 27 % Zeit je Bild | `notebooks/03_daimler_pseudo_labeling_dvc.ipynb` |
+| Experimente A/B/C (MLflow) | B (manuelle + korrigierte Auto-Labels) am besten, Val-Werte wegen Data Leakage zu optimistisch | `notebooks/04_mlflow_experiment_tracking.ipynb` |
+| Experiment D1 | 4.094 Bilder (V2 + V3), Aufteilung nach Aufnahmetagen 2.853 / 608 / 633 | `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb` |
+| Experiment D2 | Bagging-Ensemble (NMS/WBF) | `notebooks/08_d2_bagging_ensemble.ipynb` |
+
+Vorgehen, Begründungen und Zahlen im Detail: `docs/Daimler_Dataset_Dokumentation.md`.
 
 ## 1. Voraussetzungen
 

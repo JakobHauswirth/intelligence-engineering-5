@@ -56,6 +56,10 @@ Ziel ist ein Proof of Concept für ein Objekterkennungssystem auf Basis der Spie
 
 Ergebnisse werden zusammen mit DVC-Hash und Git-Stand gespeichert, trainierte Gewichte mit DVC versioniert.
 
+**Empfehlung:** YOLOv8n für das Steuergerät im Lkw. Es ist auch ohne GPU echtzeitfähig (ca. 22 Bilder/s auf einer Laptop-CPU), benötigt nur ein Neunzehntel der Rechenoperationen von YOLOv8l und ist mit 6,5 MB statt 87,6 MB deutlich kleiner. YOLOv8l eignet sich dort, wo ausreichend Rechenleistung vorhanden ist, etwa für das Vorlabeln neuer Daten.
+
+**Qualitative Beobachtung:** Beide Modelle erkennen einzelne Fußgänger und Pkw zuverlässig. YOLOv8l vergibt höhere Konfidenzen und erkennt teilweise verdeckte Personen in Gruppen, die YOLOv8n übersieht. Der Genauigkeitsvorsprung von YOLOv8l (+7,5 Punkte AP50 bei Fußgängern, +6,2 bei Radfahrern) ist damit der Preis der Entscheidung für YOLOv8n und muss in der Systemauslegung berücksichtigt werden.
+
 **Begründung:** Der Vergleich eines kleinen und eines großen Modells bildet den zentralen Zielkonflikt im Fahrzeug ab: begrenzte Rechenleistung des Steuergeräts gegenüber der Anforderung, Fußgänger und Radfahrer zuverlässig zu erkennen.
 
 ## 6. Daimler-Datensatz: manuelle Annotation
