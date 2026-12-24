@@ -125,6 +125,7 @@ Trainings werden über `src/mlflow_tracking.py` mit MLflow protokolliert (Metrik
 | `05_kitti_mlflow_tracking.ipynb` | `kitti-model-comparison` | YOLOv8n vs. YOLOv8l (optional RT-DETR-L) auf KITTI |
 | `06_dvc_reproducibility.ipynb` | `kitti-dvc-reproducibility` | Reproduzierbarkeit: KITTI v1 → v2 → v1 per Git/DVC wechseln und je ein Training; Run 3 muss Run 1 exakt wiederholen |
 | `08_d2_bagging_ensemble.ipynb` | `daimler-bagging-ensemble` | Experiment D2 auf `data/daimler_large` (Aufteilung aus Notebook 07): Baseline auf allen Trainingsbildern, 3 Bagging-Modelle auf Bootstrap-Stichproben, Ensemble per NMS und WBF (`src/ensemble.py`); Genauigkeit auf Val und Test, Latenz je Bild |
+| `09_gepruefte_labels_neu_trainieren.ipynb` | `daimler-clean-labels` | Neu trainieren mit geprüften Labels: Varianten N (Lehrer-Labels), A (nur geprüfte), B (N → geprüfte), T (Lehrer YOLOv8m), C (Pseudo-Labels vom neuen Lehrer), A4 (4 Klassen); Bewertung auf dem geprüften Testset in 7 und 4 Klassen mit Bootstrap-Konfidenzintervallen |
 
 Fertige Runs mit gleicher Konfiguration werden übersprungen, abgebrochene Trainings beim nächsten Ausführen fortgesetzt. Die Runs werden lokal in `mlflow.db` und `mlartifacts/` im Projekt-Root gespeichert.
 
@@ -136,9 +137,9 @@ Die MLflow-Oberfläche in einem zweiten Terminal im Projekt-Root starten:
 mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 
-Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/`, `results/mlflow_kitti/` bzw. `results/d2/`.
+Danach http://127.0.0.1:5000 öffnen, das Experiment auswählen und die Runs über **Compare** vergleichen. Die Vergleichstabelle und die Diagramme stehen außerdem am Ende des Notebooks und in `results/mlflow/`, `results/mlflow_kitti/`, `results/d2/` bzw. `results/clean_labels/`.
 
-Das von Notebook 04 ausgewählte beste Modell steht unter **Models** als `daimler-detector` mit dem Alias `production` und lässt sich in Python laden mit `mlflow.artifacts.download_artifacts("models:/daimler-detector@production")`.
+Das von Notebook 04 – bzw. mit geprüften Labels von Notebook 09 – ausgewählte beste Modell steht unter **Models** als `daimler-detector` mit dem Alias `production` und lässt sich in Python laden mit `mlflow.artifacts.download_artifacts("models:/daimler-detector@production")`.
 
 #### Neues Experiment ergänzen
 
