@@ -1,0 +1,1067 @@
+labeler,bild,split,klasse,neue_klasse,status,konfidenz
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Van,Car,Klasse geändert,0.9079
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Car,,gelöscht (Fehlalarm),0.4401
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Pedestrian,,gelöscht (Fehlalarm),0.3899
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Van,Car,Klasse geändert,0.3784
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,L963V1480_20250627_075453_0.MF42LFrontNear_813.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_080622_0.MF4LeftFront_925.png,train,Car,Car,übernommen,0.4209
+Jakob,L963V1480_20250627_080622_0.MF4LeftFront_925.png,train,Cyclist,,gelöscht (Fehlalarm),0.333
+Jakob,L963V1480_20250627_080622_0.MF4LeftFront_925.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg,train,Van,Van,übernommen,0.9014
+Jakob,vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2974
+Jakob,vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.778
+Jakob,vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h58m01s905_png.rf.637c952742f15d0a92d1988cee4bdd7d.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.4178
+Jakob,vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg,train,Van,,gelöscht (Fehlalarm),0.3717
+Jakob,vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.7611
+Jakob,vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Van,Car,Klasse geändert,0.8239
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,übernommen,0.5762
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,übernommen,0.3707
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,übernommen,0.95
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h18m46s647_png.rf.f92080cbe02a2cf4b3917aefd38814d3.jpg,train,Van,Van,übernommen,0.9309
+Jakob,vlcsnap-2023-09-13-13h18m46s647_png.rf.f92080cbe02a2cf4b3917aefd38814d3.jpg,train,Cyclist,Cyclist,übernommen,0.2896
+Jakob,vlcsnap-2023-09-13-13h18m46s647_png.rf.f92080cbe02a2cf4b3917aefd38814d3.jpg,train,Van,,gelöscht (Fehlalarm),0.2737
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,,gelöscht (Fehlalarm),0.5478
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Car,übernommen,0.5279
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Car,angepasst,0.4596
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Van,,gelöscht (Fehlalarm),0.3903
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Van,Klasse geändert,0.3666
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,,gelöscht (Fehlalarm),0.3658
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Car,angepasst,0.3476
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,,gelöscht (Fehlalarm),0.2784
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,,gelöscht (Fehlalarm),0.2598
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Bus,,gelöscht (Fehlalarm),0.4061
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-29-13h42m53s219_png.rf.cd13d0c5ed3fff05ecd6505360762ccb.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h14m52s709_png.rf.c0541ea161a3a00298df2b5aa65016a7.jpg,train,Van,Van,übernommen,0.9395
+Jakob,vlcsnap-2023-08-31-11h14m52s709_png.rf.c0541ea161a3a00298df2b5aa65016a7.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.4788
+Jakob,vlcsnap-2023-08-31-11h14m52s709_png.rf.c0541ea161a3a00298df2b5aa65016a7.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h11m11s197_png.rf.d3586d6830f21107cbf6a5d63b21db61.jpg,train,Cyclist,Cyclist,übernommen,0.6717
+Jakob,vlcsnap-2023-09-13-13h11m11s197_png.rf.d3586d6830f21107cbf6a5d63b21db61.jpg,train,Van,Van,übernommen,0.3004
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Van,Truck,Klasse geändert,0.7723
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Car,Car,übernommen,0.5632
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Car,,gelöscht (Fehlalarm),0.5228
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Car,,gelöscht (Fehlalarm),0.3318
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Truck,Truck,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_080406_0.MF4LeftRear_911.png,train,Van,Car,Klasse geändert,0.8685
+Jakob,L963V1480_20250627_080406_0.MF4LeftRear_911.png,train,Car,Car,angepasst,0.7218
+Jakob,L963V1480_20250627_080406_0.MF4LeftRear_911.png,train,Car,Car,übernommen,0.5727
+Jakob,L963V1480_20250627_080406_0.MF4LeftRear_911.png,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,,gelöscht (Fehlalarm),0.8822
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,Car,übernommen,0.8561
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,Car,übernommen,0.7165
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,,gelöscht (Fehlalarm),0.527
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,Car,übernommen,0.3797
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Car,Car,übernommen,0.3415
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,L963V1480_20250627_073206_0.MF4LeftFront_512.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h26m12s794_png.rf.427fe0ce6a55be17412f9ecd2d17a9ff.jpg,train,Van,Van,übernommen,0.9527
+Jakob,vlcsnap-2023-08-31-10h26m12s794_png.rf.427fe0ce6a55be17412f9ecd2d17a9ff.jpg,train,Van,,gelöscht (Fehlalarm),0.3976
+Jakob,vlcsnap-2023-08-31-10h26m12s794_png.rf.427fe0ce6a55be17412f9ecd2d17a9ff.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.3431
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Van,Van,angepasst,0.8815
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Car,,gelöscht (Fehlalarm),0.4104
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Van,,gelöscht (Fehlalarm),0.4048
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Truck,,gelöscht (Fehlalarm),0.3563
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Car,Car,übernommen,0.3413
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Car,Car,angepasst,0.2998
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Car,,gelöscht (Fehlalarm),0.2708
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h28m09s865_png.rf.f068975948075356b58510a565894461.jpg,train,Van,Van,übernommen,0.8748
+Jakob,vlcsnap-2023-08-31-10h28m09s865_png.rf.f068975948075356b58510a565894461.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h18m52s226_png.rf.59d147aa7ef96b28ac6139bd1a71e5a3.jpg,train,Cyclist,Cyclist,übernommen,0.7523
+Jakob,vlcsnap-2023-09-13-13h18m52s226_png.rf.59d147aa7ef96b28ac6139bd1a71e5a3.jpg,train,Car,Van,Klasse geändert,0.8115
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,Car,übernommen,0.8515
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,,gelöscht (Fehlalarm),0.612
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,Car,angepasst,0.5575
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Van,,gelöscht (Fehlalarm),0.3257
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,,gelöscht (Fehlalarm),0.3069
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,,gelöscht (Fehlalarm),0.2928
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Pedestrian,Pedestrian,übernommen,0.808
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Pedestrian,,gelöscht (Fehlalarm),0.7596
+Jakob,L963V1480_20250627_081530_0.MF4LeftFront_1056.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_094752_0.MF42LFrontNear_1961.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,Car,übernommen,0.8646
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.7778
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,Car,übernommen,0.6815
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,Car,übernommen,0.619
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.5337
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.5129
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,Car,angepasst,0.4792
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.4616
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.454
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.4398
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.4367
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.3241
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Car,,gelöscht (Fehlalarm),0.2858
+Jakob,L963V1480_20250627_082230_0.MF4LeftFront_1117.png,train,Bus,,gelöscht (Fehlalarm),0.4886
+Jakob,vlcsnap-2023-09-13-13h40m04s646_png.rf.fb147bc14e8216e83e3acef914ff31fc.jpg,train,Van,Pedestrian,Klasse geändert,0.4578
+Jakob,L963V1480_20250627_072734_0.MF4LFrontNear_442.png,train,Bus,,gelöscht (Fehlalarm),0.5232
+Jakob,L963V1480_20250627_072734_0.MF4LFrontNear_442.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_072734_0.MF4LFrontNear_442.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_072734_0.MF4LFrontNear_442.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h24m05s131_png.rf.1a16a433bda7ad4054918d1c9f67364b.jpg,test,Car,Car,übernommen,0.7342
+Jakob,vlcsnap-2023-09-27-10h24m05s131_png.rf.1a16a433bda7ad4054918d1c9f67364b.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h24m05s131_png.rf.1a16a433bda7ad4054918d1c9f67364b.jpg,test,Truck,Truck,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,,gelöscht (Fehlalarm),0.4183
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Van,Klasse geändert,0.5406
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_071607_0.MF42LFrontNear_336.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h02m19s775_png.rf.a6c2ef060e4f019cc73fb7d939490e22.jpg,train,Van,,gelöscht (Fehlalarm),0.9103
+Jakob,vlcsnap-2023-09-13-13h02m19s775_png.rf.a6c2ef060e4f019cc73fb7d939490e22.jpg,train,Car,Van,Klasse geändert,0.6659
+Jakob,vlcsnap-2023-09-13-13h02m19s775_png.rf.a6c2ef060e4f019cc73fb7d939490e22.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,L963V1480_20250627_084739_0.MF42LeftFront_1364.png,train,Van,,gelöscht (Fehlalarm),0.3701
+Jakob,L963V1480_20250627_084739_0.MF42LeftFront_1364.png,train,Bus,Truck,Klasse geändert,0.3129
+Jakob,L963V1480_20250627_084739_0.MF42LeftFront_1364.png,train,Bus,,gelöscht (Fehlalarm),0.4377
+Jakob,vlcsnap-2023-09-27-11h34m42s364_png.rf.5b3142e5b900e77fdbc376a8cd817a82.jpg,test,Car,,gelöscht (Fehlalarm),0.7872
+Jakob,vlcsnap-2023-09-27-11h34m42s364_png.rf.5b3142e5b900e77fdbc376a8cd817a82.jpg,test,Car,Van,Klasse geändert,0.7226
+Jakob,vlcsnap-2023-09-27-11h34m42s364_png.rf.5b3142e5b900e77fdbc376a8cd817a82.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,L963V1480_20250627_082230_0.MF4LFrontNear_1117.png,train,Van,,gelöscht (Fehlalarm),0.335
+Jakob,L963V1480_20250627_082230_0.MF4LFrontNear_1117.png,train,Bus,Van,Klasse geändert,0.6424
+Jakob,L963V1480_20250627_082230_0.MF4LFrontNear_1117.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_080406_0.MF4LFrontNear_911.png,train,Pedestrian,,gelöscht (Fehlalarm),0.3778
+Jakob,L963V1480_20250627_080406_0.MF4LFrontNear_911.png,train,Car,Car,übernommen,0.3151
+Jakob,L963V1480_20250627_080406_0.MF4LFrontNear_911.png,train,Truck,,gelöscht (Fehlalarm),0.259
+Jakob,L963V1480_20250627_080406_0.MF4LFrontNear_911.png,train,Bus,Van,Klasse geändert,0.9337
+Jakob,L963V1480_20250627_080406_0.MF4LFrontNear_911.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h12m16s295_png.rf.c17ce8b236e6c33818d1ad5f67a3d9f8.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3548
+Jakob,vlcsnap-2023-08-31-11h12m16s295_png.rf.c17ce8b236e6c33818d1ad5f67a3d9f8.jpg,train,Cyclist,Cyclist,übernommen,0.8146
+Jakob,frame_867_png.rf.e74ca995c153e6f6178ec3e9ff4ebf79.jpg,train,Pedestrian,Pedestrian,übernommen,0.5835
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,übernommen,0.795
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,übernommen,0.749
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,angepasst,0.4408
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.4193
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Van,,gelöscht (Fehlalarm),0.3067
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.3067
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.2981
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.2968
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.2933
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Cyclist,,gelöscht (Fehlalarm),0.2582
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.2578
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Van,,gelöscht (Fehlalarm),0.2553
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,übernommen,0.9489
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.8306
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,übernommen,0.818
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,,gelöscht (Fehlalarm),0.4048
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_074331_0.MF42LeftFront_704.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,Car,übernommen,0.8489
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,Car,angepasst,0.8394
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,Car,übernommen,0.745
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,Car,angepasst,0.6968
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,,gelöscht (Fehlalarm),0.656
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Pedestrian,Pedestrian,übernommen,0.6469
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,,gelöscht (Fehlalarm),0.5435
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,,gelöscht (Fehlalarm),0.3961
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,,gelöscht (Fehlalarm),0.3167
+Jakob,vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg,train,Car,,gelöscht (Fehlalarm),0.2733
+Jakob,vlcsnap-2023-09-27-12h57m01s076_png.rf.7e4495e55de812c70da15641a47c2cd3.jpg,test,Truck,Truck,angepasst,0.7781
+Jakob,vlcsnap-2023-09-27-12h57m01s076_png.rf.7e4495e55de812c70da15641a47c2cd3.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Van,Car,Klasse geändert,0.8287
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Car,Car,übernommen,0.7343
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Car,Car,übernommen,0.625
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Pedestrian,Pedestrian,übernommen,0.5182
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Van,,gelöscht (Fehlalarm),0.4666
+Jakob,vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h57m06s065_png.rf.a4b5a662ee6ba98514e1f1fec5258b55.jpg,train,Cyclist,Cyclist,übernommen,0.7946
+Jakob,vlcsnap-2023-09-13-11h57m06s065_png.rf.a4b5a662ee6ba98514e1f1fec5258b55.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.3553
+Jakob,vlcsnap-2023-09-13-11h57m06s065_png.rf.a4b5a662ee6ba98514e1f1fec5258b55.jpg,train,Car,Van,Klasse geändert,0.5679
+Jakob,vlcsnap-2023-09-13-13h38m31s686_png.rf.647f84217d51742be6ec2acdb69c022d.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.2781
+Jakob,vlcsnap-2023-09-13-13h38m31s686_png.rf.647f84217d51742be6ec2acdb69c022d.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.76
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.7263
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.7258
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.6898
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.651
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,übernommen,0.6002
+Jakob,vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg,test,Car,Car,angepasst,0.2541
+Jakob,vlcsnap-2023-09-13-11h27m56s672_png.rf.b6a61ba390d3150134ef16566d910a22.jpg,train,Pedestrian,Pedestrian,angepasst,0.3391
+Jakob,vlcsnap-2023-08-31-10h47m05s169_png.rf.e447fa86e4c6f77a9cb5f722f682c115.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2626
+Jakob,vlcsnap-2023-08-31-10h47m05s169_png.rf.e447fa86e4c6f77a9cb5f722f682c115.jpg,train,Cyclist,Cyclist,übernommen,0.6828
+Jakob,vlcsnap-2023-09-13-13h18m03s269_png.rf.cbdedc74cf92af97ee0c9772b9b14623.jpg,train,Van,Van,übernommen,0.5827
+Jakob,vlcsnap-2023-09-13-13h18m03s269_png.rf.cbdedc74cf92af97ee0c9772b9b14623.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.6414
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Van,Car,Klasse geändert,0.8453
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,Car,übernommen,0.7881
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,Car,übernommen,0.769
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,Car,übernommen,0.7487
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.6809
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.5625
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.5446
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.5124
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.4483
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.4068
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.3918
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.3841
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.3671
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,,gelöscht (Fehlalarm),0.3067
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Pedestrian,,gelöscht (Fehlalarm),0.2731
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,Van,Klasse geändert,0.7928
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h51m09s155_png.rf.ef2e517173996d226e28e98193e7eaec.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.2753
+Jakob,vlcsnap-2023-09-27-11h32m48s218_png.rf.4bdc2d31ad31b8e7bc97eafe243f2e19.jpg,test,Car,Car,übernommen,0.2889
+Jakob,vlcsnap-2023-09-27-11h32m48s218_png.rf.4bdc2d31ad31b8e7bc97eafe243f2e19.jpg,test,Car,Car,angepasst,0.8421
+Jakob,vlcsnap-2023-09-27-11h32m48s218_png.rf.4bdc2d31ad31b8e7bc97eafe243f2e19.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h38m09s779_png.rf.192561ef0faab00df2899c9a742bc738.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h45m17s765_png.rf.3e653730af54117e48063116a2857152.jpg,train,Cyclist,Cyclist,angepasst,0.5314
+Jakob,L963V1480_20250627_071824_0.MF4LeftFront_343.png,train,Car,,gelöscht (Fehlalarm),0.5943
+Jakob,L963V1480_20250627_071824_0.MF4LeftFront_343.png,train,Car,,gelöscht (Fehlalarm),0.4435
+Jakob,L963V1480_20250627_071824_0.MF4LeftFront_343.png,train,Pedestrian,Pedestrian,übernommen,0.683
+Jakob,L963V1480_20250627_071824_0.MF4LeftFront_343.png,train,Van,Van,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h44m49s641_png.rf.e32e51ad49191fcdd57af155f0823abb.jpg,test,Car,Car,übernommen,0.5358
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Car,Car,übernommen,0.6556
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Car,,gelöscht (Fehlalarm),0.6071
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Van,,gelöscht (Fehlalarm),0.359
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Car,Van,Klasse geändert,0.64
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,L963V1480_20250627_075929_0.MF4LeftFront_827.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,,gelöscht (Fehlalarm),0.3198
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,,gelöscht (Fehlalarm),0.3102
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,Car,übernommen,0.3029
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,,gelöscht (Fehlalarm),0.2724
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2535
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,,gelöscht (Fehlalarm),0.4091
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Truck,Truck,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.7859
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.7624
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.7494
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.7482
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,,gelöscht (Fehlalarm),0.4172
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.3489
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,,gelöscht (Fehlalarm),0.2803
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.2697
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,übernommen,0.2633
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,,gelöscht (Fehlalarm),0.2567
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Truck,,gelöscht (Fehlalarm),0.2545
+Jakob,vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-10h23m02s967_png.rf.7d5eef1b8ff520fda9a5d10a93bdaf05.jpg,test,Car,Car,übernommen,0.8155
+Jakob,vlcsnap-2023-09-27-10h23m02s967_png.rf.7d5eef1b8ff520fda9a5d10a93bdaf05.jpg,test,Truck,Truck,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h45m23s693_png.rf.73028b6660ecaa4b61c22b00547cc8aa.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h07m45s095_png.rf.56590445fe0261f3b30548d5c9d44930.jpg,train,Cyclist,Cyclist,übernommen,0.3355
+Jakob,L963V1480_20250627_082921_0.MF42LeftRear_1124.png,train,Car,Car,übernommen,0.5925
+Jakob,L963V1480_20250627_082921_0.MF42LeftRear_1124.png,train,Cyclist,,gelöscht (Fehlalarm),0.4558
+Jakob,L963V1480_20250627_082921_0.MF42LeftRear_1124.png,train,Motorcycle,,gelöscht (Fehlalarm),0.6402
+Jakob,L963V1480_20250627_082921_0.MF42LeftRear_1124.png,train,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-12h54m52s433_png.rf.2471c657bbddb6d658ef4ba2304af206.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-12h54m52s433_png.rf.2471c657bbddb6d658ef4ba2304af206.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h10m02s076_png.rf.6d4cd3030b94faa4d5cef3ffbffe6084.jpg,train,Cyclist,Cyclist,angepasst,0.7507
+Jakob,vlcsnap-2023-08-31-11h10m02s076_png.rf.6d4cd3030b94faa4d5cef3ffbffe6084.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.6944
+Jakob,vlcsnap-2023-09-13-11h30m11s976_png.rf.b45287e424bad9b1de0e3e4fb6ef2572.jpg,train,Pedestrian,Pedestrian,übernommen,0.3066
+Jakob,vlcsnap-2023-09-13-11h33m44s376_png.rf.06a6a338e01a6d7a250cbbcb0e686562.jpg,train,Van,Van,übernommen,0.8949
+Jakob,vlcsnap-2023-09-13-11h33m44s376_png.rf.06a6a338e01a6d7a250cbbcb0e686562.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h44m33s988_png.rf.2e642a0e7f6ab725b0f0000de64b2c24.jpg,test,Car,Car,übernommen,0.5478
+Jakob,vlcsnap-2023-09-27-11h44m33s988_png.rf.2e642a0e7f6ab725b0f0000de64b2c24.jpg,test,Truck,Truck,ergänzt (übersehen),
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Van,,gelöscht (Fehlalarm),0.9803
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Van,Car,Klasse geändert,0.9619
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Car,,gelöscht (Fehlalarm),0.3748
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Car,Car,übernommen,0.2852
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Van,Van,ergänzt (übersehen),
+Jakob,L963V1480_20250627_092928_0.MF4LeftFront_1416.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,übernommen,0.8125
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,übernommen,0.806
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,angepasst,0.8029
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,übernommen,0.7432
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,angepasst,0.6233
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,,gelöscht (Fehlalarm),0.6148
+Jakob,vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg,train,Car,Car,übernommen,0.5461
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,Car,angepasst,0.871
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,Car,übernommen,0.8096
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,Car,angepasst,0.7927
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,Car,angepasst,0.789
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,,gelöscht (Fehlalarm),0.6927
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,Car,angepasst,0.5395
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.4988
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,,gelöscht (Fehlalarm),0.4838
+Jakob,vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg,train,Car,,gelöscht (Fehlalarm),0.2854
+Jakob,vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg,test,Car,Car,übernommen,0.5656
+Jakob,vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg,test,Car,Car,übernommen,0.3416
+Jakob,vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg,test,Truck,Truck,übernommen,0.8887
+Jakob,vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h09m37s265_png.rf.55dfab892ba30c3e701d3380d7916e6a.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-11h10m53s429_png.rf.b37131da8f19a05fe77bcab64cc94b86.jpg,train,Cyclist,Cyclist,übernommen,0.8254
+Jakob,vlcsnap-2023-08-31-11h11m38s699_png.rf.15865edc9087afda6a7dff86a202fd26.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.462
+Jakob,vlcsnap-2023-08-31-11h11m38s699_png.rf.15865edc9087afda6a7dff86a202fd26.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.5274
+Jakob,vlcsnap-2023-09-27-11h29m30s404_png.rf.617f6205ad19782c5c0e75b30466e974.jpg,test,Car,Pedestrian,Klasse geändert,0.6716
+Jakob,vlcsnap-2023-09-13-11h27m02s395_png.rf.3601a25b728e471dc87e61a8701c41b1.jpg,train,Pedestrian,Pedestrian,übernommen,0.5819
+Jakob,L963V1480_20250627_094058_0.MF42LFrontNear_1660.png,train,Car,Car,angepasst,0.4065
+Jakob,vlcsnap-2023-08-29-13h12m01s662_png.rf.a6180de33c3e8d17124a45ce8ade9403.jpg,train,Van,Car,Klasse geändert,0.9856
+Jakob,vlcsnap-2023-09-27-11h56m56s898_png.rf.b329d88dc6f923bff4d85e077c3a2775.jpg,test,Car,Motorcycle,Klasse geändert,0.7354
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.7622
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.7224
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.664
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.6503
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.5773
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.5137
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.5057
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.4586
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,übernommen,0.4118
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.3797
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Car,Car,angepasst,0.2702
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.2585
+Jakob,vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg,train,Truck,,gelöscht (Fehlalarm),0.2579
+Jakob,L963V1480_20250627_080406_0.MF42LFrontNear_918.png,train,Pedestrian,,gelöscht (Fehlalarm),0.4683
+Jakob,L963V1480_20250627_080406_0.MF42LFrontNear_918.png,train,Bus,Van,Klasse geändert,0.8947
+Jakob,L963V1480_20250627_080406_0.MF42LFrontNear_918.png,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h32m05s624_png.rf.ee87d1aca8031c9e75199f09fa4334c1.jpg,train,Pedestrian,Pedestrian,übernommen,0.6921
+Jakob,vlcsnap-2023-09-27-11h35m24s478_png.rf.f479c13ce45a587f15dc3cfa208f6ef9.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h22m06s249_png.rf.b7b5acd958d5010349be006e6144d89a.jpg,train,Pedestrian,Pedestrian,übernommen,0.4531
+Jakob,vlcsnap-2023-08-31-11h15m13s543_png.rf.8d3f3b4c947e5a030376fd6aeeff0db2.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h26m28s088_png.rf.9808968b475b86d98a7d01dbde9a25fa.jpg,train,Van,Van,übernommen,0.7582
+Jakob,vlcsnap-2023-08-31-10h26m28s088_png.rf.9808968b475b86d98a7d01dbde9a25fa.jpg,train,Pedestrian,Pedestrian,übernommen,0.2567
+Jakob,vlcsnap-2023-08-31-10h26m28s088_png.rf.9808968b475b86d98a7d01dbde9a25fa.jpg,train,Cyclist,Cyclist,angepasst,0.4247
+Jakob,vlcsnap-2023-09-27-12h56m42s956_png.rf.48c10fab145af5d61a2484f04a9ebba0.jpg,test,Truck,Truck,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-12h56m42s956_png.rf.48c10fab145af5d61a2484f04a9ebba0.jpg,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h17m05s859_png.rf.34b5d0c64c6012fed582cbd8e849fbc4.jpg,train,Cyclist,Cyclist,angepasst,0.2907
+Jakob,vlcsnap-2023-08-29-13h43m49s984_png.rf.506f629b52fe5f1615902df08facdefc.jpg,train,Van,Van,übernommen,0.3036
+Jakob,vlcsnap-2023-08-29-13h43m49s984_png.rf.506f629b52fe5f1615902df08facdefc.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-29-13h39m10s062_png.rf.dd370d5428e936a562240aa149519e41.jpg,train,Van,Car,Klasse geändert,0.7734
+Jakob,vlcsnap-2023-08-29-13h39m10s062_png.rf.dd370d5428e936a562240aa149519e41.jpg,train,Car,,gelöscht (Fehlalarm),0.4817
+Jakob,vlcsnap-2023-08-29-13h39m10s062_png.rf.dd370d5428e936a562240aa149519e41.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LFrontNear_1184.png,test,Car,Car,angepasst,0.4455
+Jakob,L963V1480_20250627_083138_0.MF4LFrontNear_1184.png,test,Car,,gelöscht (Fehlalarm),0.2561
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,Car,angepasst,0.809
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,Car,angepasst,0.8027
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,Car,angepasst,0.7792
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,Car,übernommen,0.7755
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,,gelöscht (Fehlalarm),0.6367
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,,gelöscht (Fehlalarm),0.522
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,,gelöscht (Fehlalarm),0.451
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,,gelöscht (Fehlalarm),0.3566
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h18m06s659_png.rf.5cc1db76625d5bfefdc5a6bf65f08f6f.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3038
+Jakob,vlcsnap-2023-09-13-11h18m06s659_png.rf.5cc1db76625d5bfefdc5a6bf65f08f6f.jpg,train,Cyclist,Cyclist,übernommen,0.7707
+Jakob,vlcsnap-2023-09-13-13h38m23s248_png.rf.d455c24bd24413dd4959155b29cf390a.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.5688
+Jakob,vlcsnap-2023-09-13-13h38m23s248_png.rf.d455c24bd24413dd4959155b29cf390a.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-13h38m23s248_png.rf.d455c24bd24413dd4959155b29cf390a.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Van,Van,übernommen,0.8892
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Van,,gelöscht (Fehlalarm),0.6622
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,übernommen,0.45
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Van,,gelöscht (Fehlalarm),0.305
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,angepasst,0.2875
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,übernommen,0.2869
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,,gelöscht (Fehlalarm),0.9062
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,,gelöscht (Fehlalarm),0.7721
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,L963V1480_20250627_083138_0.MF4LeftFront_1164.png,test,Car,Car,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-29-13h47m25s273_png.rf.ca2c684cdef9cf6f47c24c8167644668.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-13-11h30m42s821_png.rf.ddbebe76a78a33182a252c0d2a145f1c.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.4698
+Jakob,vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg,train,Van,Van,angepasst,0.5355
+Jakob,vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.4399
+Jakob,vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3282
+Jakob,vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg,train,Car,,gelöscht (Fehlalarm),0.6243
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Car,Car,übernommen,0.5807
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Van,,gelöscht (Fehlalarm),0.3357
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Car,Car,übernommen,0.7626
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Jakob,vlcsnap-2023-08-31-10h27m34s157_png.rf.70a2cf3e825d025991b1b0589076ff27.jpg,train,Cyclist,Cyclist,angepasst,0.5927
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,Car,übernommen,0.8702
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,Car,angepasst,0.8215
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,Car,übernommen,0.7892
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,Car,übernommen,0.786
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,,gelöscht (Fehlalarm),0.6646
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,,gelöscht (Fehlalarm),0.6221
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,,gelöscht (Fehlalarm),0.4431
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.3737
+Jakob,vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Van,Van,angepasst,0.9088
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,,gelöscht (Fehlalarm),0.6429
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Van,,gelöscht (Fehlalarm),0.587
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,,gelöscht (Fehlalarm),0.5015
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Van,,gelöscht (Fehlalarm),0.3574
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,Car,übernommen,0.3071
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Truck,Truck,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Truck,Truck,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Car,Car,ergänzt (übersehen),
+Jakob,frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg,train,Truck,Truck,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h51m35s038_png.rf.1003f4b7fb38454306dbd9fa984cac8e.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.4878
+Sven,vlcsnap-2023-09-13-13h51m35s038_png.rf.1003f4b7fb38454306dbd9fa984cac8e.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.287
+Sven,vlcsnap-2023-09-13-13h51m35s038_png.rf.1003f4b7fb38454306dbd9fa984cac8e.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h51m35s038_png.rf.1003f4b7fb38454306dbd9fa984cac8e.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h51m35s038_png.rf.1003f4b7fb38454306dbd9fa984cac8e.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,L963V1480_20250627_072302_0.MF42LFrontNear_357.png,train,Van,Car,Klasse geändert,0.7417
+Sven,L963V1480_20250627_072302_0.MF42LFrontNear_357.png,train,Truck,,gelöscht (Fehlalarm),0.2858
+Sven,vlcsnap-2023-08-31-10h45m42s919_png.rf.717c5d96eee00617615d4cdc812f5123.jpg,train,Cyclist,Cyclist,übernommen,0.2528
+Sven,vlcsnap-2023-09-27-10h35m18s136_png.rf.d3cc4bb8e96f48ef1b17c1960f5387e9.jpg,test,Van,Van,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-11h17m59s455_png.rf.e8c4c3a8c7d0296f009005e550dd8202.jpg,train,Van,,gelöscht (Fehlalarm),0.7367
+Sven,vlcsnap-2023-09-13-11h17m59s455_png.rf.e8c4c3a8c7d0296f009005e550dd8202.jpg,train,Cyclist,Cyclist,angepasst,0.4494
+Sven,vlcsnap-2023-09-13-11h33m50s014_png.rf.36392a194675be78401de329c9b0afa6.jpg,train,Van,Van,übernommen,0.8909
+Sven,vlcsnap-2023-09-13-11h33m50s014_png.rf.36392a194675be78401de329c9b0afa6.jpg,train,Cyclist,Cyclist,übernommen,0.4047
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.7703
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.7435
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.7212
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.6787
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.6041
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.4456
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.3985
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.3625
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.3136
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.295
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Car,Car,übernommen,0.2604
+Sven,vlcsnap-2023-09-13-13h35m00s024_png.rf.83b304691a241ea7cb4fa4bba2e5ccd5.jpg,train,Van,Van,übernommen,0.2521
+Sven,vlcsnap-2023-09-27-10h19m21s973_png.rf.aa9efcbf38444ddcc3ea0f294907cb6f.jpg,test,Truck,Truck,übernommen,0.2929
+Sven,vlcsnap-2023-09-27-10h19m21s973_png.rf.aa9efcbf38444ddcc3ea0f294907cb6f.jpg,test,Car,Truck,Klasse geändert,0.2647
+Sven,vlcsnap-2023-09-27-10h19m21s973_png.rf.aa9efcbf38444ddcc3ea0f294907cb6f.jpg,test,Truck,Truck,übernommen,0.842
+Sven,vlcsnap-2023-09-27-10h19m21s973_png.rf.aa9efcbf38444ddcc3ea0f294907cb6f.jpg,test,Car,Truck,Klasse geändert,0.6336
+Sven,vlcsnap-2023-09-27-10h19m21s973_png.rf.aa9efcbf38444ddcc3ea0f294907cb6f.jpg,test,Truck,Truck,übernommen,0.4687
+Sven,L963V1480_20250627_082009_0.MF4LFrontNear_1088.png,train,Truck,,gelöscht (Fehlalarm),0.3257
+Sven,L963V1480_20250627_082009_0.MF4LFrontNear_1088.png,train,Car,Car,ergänzt (übersehen),
+Sven,frame_862_png.rf.133ea0e264fa59fb09471e5ef760df7d.jpg,train,Pedestrian,Pedestrian,übernommen,0.6521
+Sven,L963V1480_20250627_065757_0.MF4LeftFront_0.png,train,Truck,Truck,übernommen,0.5512
+Sven,vlcsnap-2023-09-27-10h46m12s197_png.rf.8093515438cf10c38162b09e6f14caa9.jpg,test,Car,Car,übernommen,0.8542
+Sven,vlcsnap-2023-08-31-11h15m43s257_png.rf.c773635a1e5fd6c941cb07f69601a95d.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h46m54s308_png.rf.502eb8ac1ba3fb121d2da5b8f3e630fd.jpg,test,Cyclist,Pedestrian,Klasse geändert,0.3114
+Sven,vlcsnap-2023-09-27-11h46m54s308_png.rf.502eb8ac1ba3fb121d2da5b8f3e630fd.jpg,test,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-11h31m51s553_png.rf.71185ba4eedd4b5079b082146eb9a896.jpg,train,Van,Pedestrian,Klasse geändert,0.6354
+Sven,vlcsnap-2023-09-13-11h31m51s553_png.rf.71185ba4eedd4b5079b082146eb9a896.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.347
+Sven,vlcsnap-2023-08-31-10h41m23s470_png.rf.b80ee75b82ecedcdf5f3e861da60b2f5.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.2746
+Sven,vlcsnap-2023-09-13-13h11m05s269_png.rf.b286615ead5bbc1fc69615c621521bb3.jpg,train,Cyclist,Cyclist,übernommen,0.6765
+Sven,vlcsnap-2023-09-13-13h11m05s269_png.rf.b286615ead5bbc1fc69615c621521bb3.jpg,train,Van,Van,übernommen,0.4824
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.826
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.7938
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.7489
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,,gelöscht (Fehlalarm),0.5795
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.4825
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.3208
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,übernommen,0.3001
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.2884
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,,gelöscht (Fehlalarm),0.2796
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,,gelöscht (Fehlalarm),0.2728
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,,gelöscht (Fehlalarm),0.5353
+Sven,vlcsnap-2023-09-27-11h53m54s878_png.rf.7e840f63e8294c9648848db7c58657b5.jpg,test,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-31-10h41m45s896_png.rf.f4c0d780d0f664b26f0772a71dfc5b9d.jpg,train,Cyclist,Cyclist,angepasst,0.4576
+Sven,L963V1480_20250627_065757_0.MF42LeftRear_0.png,train,Van,,gelöscht (Fehlalarm),0.2985
+Sven,vlcsnap-2023-08-31-11h12m56s592_png.rf.e1251d4fefaa5961a4be2058ca8c93fe.jpg,train,Van,Van,übernommen,0.9524
+Sven,vlcsnap-2023-08-31-11h12m56s592_png.rf.e1251d4fefaa5961a4be2058ca8c93fe.jpg,train,Van,,gelöscht (Fehlalarm),0.3977
+Sven,vlcsnap-2023-08-31-11h12m56s592_png.rf.e1251d4fefaa5961a4be2058ca8c93fe.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3116
+Sven,vlcsnap-2023-08-31-11h12m56s592_png.rf.e1251d4fefaa5961a4be2058ca8c93fe.jpg,train,Cyclist,Cyclist,angepasst,0.6798
+Sven,L963V1480_20250627_075020_0.MF4LeftFront_799.png,test,Car,Car,übernommen,0.2983
+Sven,vlcsnap-2023-09-13-13h20m08s313_png.rf.af8514b6657178ff7b6b79f5b9b1f51c.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,L963V1480_20250627_074331_0.MF42LFrontNear_704.png,train,Van,Car,Klasse geändert,0.6565
+Sven,L963V1480_20250627_074331_0.MF42LFrontNear_704.png,train,Truck,,gelöscht (Fehlalarm),0.4575
+Sven,L963V1480_20250627_074331_0.MF42LFrontNear_704.png,train,Truck,Truck,übernommen,0.8073
+Sven,frame_780_png.rf.418961e3824fbe00d2f14babaa7a81a0.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.4989
+Sven,frame_780_png.rf.418961e3824fbe00d2f14babaa7a81a0.jpg,train,Pedestrian,Pedestrian,übernommen,0.2735
+Sven,L963V1480_20250627_094535_0.MF42LFrontNear_1825.png,test,Car,Car,übernommen,0.3105
+Sven,frame_600_png.rf.bf3016069bfbf788868b9bda27bcf0c9.jpg,train,Car,Van,Klasse geändert,0.6847
+Sven,frame_600_png.rf.bf3016069bfbf788868b9bda27bcf0c9.jpg,train,Cyclist,Cyclist,übernommen,0.5724
+Sven,vlcsnap-2023-08-29-13h44m04s013_png.rf.c698328f931ae1e2c012508041acf372.jpg,train,Pedestrian,Pedestrian,übernommen,0.3441
+Sven,vlcsnap-2023-08-29-13h44m04s013_png.rf.c698328f931ae1e2c012508041acf372.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3269
+Sven,vlcsnap-2023-09-13-11h16m29s248_png.rf.56eadaa896a5db85a32dd4319381bad9.jpg,train,Cyclist,Cyclist,angepasst,0.3707
+Sven,vlcsnap-2023-09-27-10h11m51s881_png.rf.2efe9a7bd98149ece03cb7085eb847ba.jpg,test,Car,Car,übernommen,0.8497
+Sven,vlcsnap-2023-09-27-10h11m51s881_png.rf.2efe9a7bd98149ece03cb7085eb847ba.jpg,test,Van,Van,übernommen,0.8379
+Sven,vlcsnap-2023-09-27-10h11m51s881_png.rf.2efe9a7bd98149ece03cb7085eb847ba.jpg,test,Truck,Truck,ergänzt (übersehen),
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,Car,übernommen,0.7814
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,Car,übernommen,0.7671
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Van,,gelöscht (Fehlalarm),0.7298
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,,gelöscht (Fehlalarm),0.7175
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,Van,Klasse geändert,0.4835
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,Car,übernommen,0.4417
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,,gelöscht (Fehlalarm),0.4329
+Sven,L963V1480_20250627_072302_0.MF4LeftFront_357.png,train,Car,Car,übernommen,0.3981
+Sven,vlcsnap-2023-09-13-13h50m43s589_png.rf.fb72360d2c6ed6fd3a281778772012e1.jpg,train,Pedestrian,Pedestrian,übernommen,0.8516
+Sven,vlcsnap-2023-08-29-13h46m02s976_png.rf.6f51ab8f6d391e8be556cf340747365a.jpg,train,Van,Van,übernommen,0.9415
+Sven,vlcsnap-2023-08-29-13h46m02s976_png.rf.6f51ab8f6d391e8be556cf340747365a.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-29-13h46m02s976_png.rf.6f51ab8f6d391e8be556cf340747365a.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h50m37s553_png.rf.3f3b682d831fdab6cdc7477962ced106.jpg,test,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-29-14h32m04s999_png.rf.4de28504397b798983a2603e667256b3.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.5562
+Sven,vlcsnap-2023-08-29-14h32m04s999_png.rf.4de28504397b798983a2603e667256b3.jpg,train,Van,,gelöscht (Fehlalarm),0.52
+Sven,vlcsnap-2023-08-29-14h32m04s999_png.rf.4de28504397b798983a2603e667256b3.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h24m39s798_png.rf.a0f28adb434d66d55c93b3515eb5f201.jpg,train,Pedestrian,Pedestrian,übernommen,0.517
+Sven,vlcsnap-2023-08-29-13h41m39s621_png.rf.df61e98402163efa2062fbcfe577aef5.jpg,train,Pedestrian,Pedestrian,angepasst,0.3286
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.8352
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.6202
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,,gelöscht (Fehlalarm),0.6171
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.5923
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,angepasst,0.4749
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.4739
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.4049
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.379
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Car,Car,übernommen,0.2669
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.264
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h53m48s255_png.rf.fc1bc09356c209f6b726b27f5aa5fab9.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Sven,L963V1480_20250627_081058_0.MF42LFrontNear_1034.png,train,Van,Car,Klasse geändert,0.5459
+Sven,L963V1480_20250627_081058_0.MF42LFrontNear_1034.png,train,Car,Car,übernommen,0.6172
+Sven,L963V1480_20250627_081058_0.MF42LFrontNear_1034.png,train,Bus,,gelöscht (Fehlalarm),0.5097
+Sven,L963V1480_20250627_081058_0.MF42LFrontNear_1034.png,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h06m55s085_png.rf.e4e8476df0f5716fad8c26eaa00da6d1.jpg,train,Cyclist,Cyclist,angepasst,0.7425
+Sven,vlcsnap-2023-09-13-13h06m55s085_png.rf.e4e8476df0f5716fad8c26eaa00da6d1.jpg,train,Van,Van,übernommen,0.5651
+Sven,vlcsnap-2023-09-13-13h06m55s085_png.rf.e4e8476df0f5716fad8c26eaa00da6d1.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.4617
+Sven,L963V1480_20250627_073206_0.MF4LeftRear_512.png,train,Pedestrian,,gelöscht (Fehlalarm),0.3655
+Sven,vlcsnap-2023-09-27-10h45m58s789_png.rf.0d802ad9656abec0acbfce351b93ac26.jpg,test,Car,Car,übernommen,0.4025
+Sven,vlcsnap-2023-08-29-13h40m47s089_png.rf.31f53e28124a317e2dd0cb1771d57498.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,L963V1480_20250627_075929_0.MF42LeftRear_834.png,train,Car,Car,übernommen,0.7099
+Sven,L963V1480_20250627_075929_0.MF42LeftRear_834.png,train,Pedestrian,,gelöscht (Fehlalarm),0.6807
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Car,übernommen,0.8524
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Car,übernommen,0.8455
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Pedestrian,Klasse geändert,0.7527
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Car,übernommen,0.7454
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,,gelöscht (Fehlalarm),0.7177
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Car,übernommen,0.4293
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Car,Car,übernommen,0.2842
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.6778
+Sven,vlcsnap-2023-09-13-13h37m01s251_png.rf.0250202e8a2d37ef82a0de8f6cebf84f.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-10h45m31s777_png.rf.8e89124580451b63834688d3a9783809.jpg,test,Car,Car,übernommen,0.7208
+Sven,vlcsnap-2023-08-31-11h07m39s513_png.rf.6a7d3686ee0884e4f54c1e96912808cb.jpg,train,Cyclist,Cyclist,angepasst,0.5223
+Sven,vlcsnap-2023-08-31-11h07m39s513_png.rf.6a7d3686ee0884e4f54c1e96912808cb.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.5114
+Sven,vlcsnap-2023-08-31-11h09m57s127_png.rf.60026cb9155eadd69b423030380a83a9.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.6944
+Sven,vlcsnap-2023-08-31-11h09m57s127_png.rf.60026cb9155eadd69b423030380a83a9.jpg,train,Cyclist,Cyclist,angepasst,0.4236
+Sven,vlcsnap-2023-08-31-11h11m44s768_png.rf.c4bf206d3e318fe261dc58149651b20d.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.5735
+Sven,vlcsnap-2023-08-31-11h11m44s768_png.rf.c4bf206d3e318fe261dc58149651b20d.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.4526
+Sven,vlcsnap-2023-09-27-11h46m48s202_png.rf.966a416a336128ddad58e50251937272.jpg,test,Cyclist,Pedestrian,Klasse geändert,0.607
+Sven,vlcsnap-2023-09-27-11h46m48s202_png.rf.966a416a336128ddad58e50251937272.jpg,test,Van,Van,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-31-10h47m16s367_png.rf.1e120f62c24c25c1cb90f55c8648e843.jpg,train,Cyclist,Cyclist,angepasst,0.8422
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Van,,gelöscht (Fehlalarm),0.5713
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,Car,übernommen,0.5237
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,,gelöscht (Fehlalarm),0.4828
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,Car,übernommen,0.4262
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,Car,übernommen,0.3465
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Van,,gelöscht (Fehlalarm),0.2966
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Van,,gelöscht (Fehlalarm),0.2778
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Cyclist,,gelöscht (Fehlalarm),0.2728
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Pedestrian,Pedestrian,übernommen,0.8591
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,,gelöscht (Fehlalarm),0.5934
+Sven,L963V1480_20250627_081530_0.MF42LeftFront_1056.png,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-11h27m33s363_png.rf.330a43d3671dd9d8086b54ea765be4d6.jpg,train,Pedestrian,Pedestrian,übernommen,0.5288
+Sven,L963V1480_20250627_075020_0.MF42LeftFront_784.png,test,Car,Car,übernommen,0.8027
+Sven,L963V1480_20250627_075020_0.MF42LeftFront_784.png,test,Car,,gelöscht (Fehlalarm),0.7719
+Sven,L963V1480_20250627_075020_0.MF42LeftFront_784.png,test,Van,,gelöscht (Fehlalarm),0.5093
+Sven,vlcsnap-2023-09-13-13h31m27s918_png.rf.4a8e3b440e58a1c28815551e5c6f011a.jpg,train,Car,Car,übernommen,0.7417
+Sven,vlcsnap-2023-09-13-13h31m27s918_png.rf.4a8e3b440e58a1c28815551e5c6f011a.jpg,train,Car,Car,übernommen,0.6433
+Sven,vlcsnap-2023-09-13-13h31m27s918_png.rf.4a8e3b440e58a1c28815551e5c6f011a.jpg,train,Car,Car,übernommen,0.9016
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.7375
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.7293
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.65
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.6063
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.5047
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.469
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Truck,Truck,übernommen,0.4497
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.4459
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.367
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.2752
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.2733
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.2714
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Car,Car,übernommen,0.2699
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Cyclist,Cyclist,übernommen,0.2598
+Sven,vlcsnap-2023-09-13-13h34m14s513_png.rf.79a96461ec3abbb87d519860ef20b73f.jpg,train,Van,Van,übernommen,0.251
+Sven,vlcsnap-2023-09-13-11h31m06s811_png.rf.bf06bb662c92af7552d336a7c51da006.jpg,train,Pedestrian,Pedestrian,übernommen,0.2648
+Sven,vlcsnap-2023-09-27-10h17m56s106_png.rf.a688d8be0473c1887d892e1ec351410c.jpg,test,Van,Truck,Klasse geändert,0.7061
+Sven,vlcsnap-2023-09-27-10h17m56s106_png.rf.a688d8be0473c1887d892e1ec351410c.jpg,test,Truck,Truck,übernommen,0.6247
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,übernommen,0.5253
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,übernommen,0.3585
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Van,Van,übernommen,0.2614
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,übernommen,0.4371
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,,gelöscht (Fehlalarm),0.4338
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h23m34s116_png.rf.c09efb9a72606e008352b9a0aabe1e16.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Cyclist,Pedestrian,Klasse geändert,0.6925
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Van,Car,Klasse geändert,0.6508
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Car,Car,übernommen,0.4749
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Car,Car,übernommen,0.4626
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Van,Van,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h23m55s433_png.rf.a14282ae16af2761fb932e97617dcc70.jpg,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-29-13h43m05s203_png.rf.a25df754b0b6f8ce925195bad3bdb9aa.jpg,train,Pedestrian,Pedestrian,übernommen,0.5991
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Van,Car,Klasse geändert,0.8637
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.7957
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.7656
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.7631
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.6816
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.5818
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.5604
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.5398
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,,gelöscht (Fehlalarm),0.3781
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.3742
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,,gelöscht (Fehlalarm),0.3731
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Van,,gelöscht (Fehlalarm),0.347
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,Car,übernommen,0.3404
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,,gelöscht (Fehlalarm),0.3275
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Car,,gelöscht (Fehlalarm),0.3006
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-10h47m05s637_png.rf.71c04eb9576b198751fae4f0ab56c281.jpg,test,Bus,Bus,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-13h02m13s004_png.rf.8efa62fa71408726ca9183aa0d81157a.jpg,train,Car,,gelöscht (Fehlalarm),0.4991
+Sven,vlcsnap-2023-09-13-13h02m13s004_png.rf.8efa62fa71408726ca9183aa0d81157a.jpg,train,Car,,gelöscht (Fehlalarm),0.3001
+Sven,vlcsnap-2023-09-13-13h02m13s004_png.rf.8efa62fa71408726ca9183aa0d81157a.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.2967
+Sven,vlcsnap-2023-09-13-13h02m13s004_png.rf.8efa62fa71408726ca9183aa0d81157a.jpg,train,Car,Car,übernommen,0.707
+Sven,vlcsnap-2023-09-13-13h02m13s004_png.rf.8efa62fa71408726ca9183aa0d81157a.jpg,train,Pedestrian,Pedestrian,übernommen,0.6837
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Van,,gelöscht (Fehlalarm),0.8877
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Van,Car,Klasse geändert,0.7551
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Van,,gelöscht (Fehlalarm),0.518
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Car,,gelöscht (Fehlalarm),0.4616
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Van,,gelöscht (Fehlalarm),0.4217
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Car,,gelöscht (Fehlalarm),0.2804
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Car,,gelöscht (Fehlalarm),0.2748
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Car,,gelöscht (Fehlalarm),0.2692
+Sven,L963V1480_20250627_082230_0.MF42LeftFront_1110.png,train,Car,,gelöscht (Fehlalarm),0.2584
+Sven,frame_327_png.rf.7dc128d1c6acdef3b74ed6e2292d0510.jpg,train,Car,Car,angepasst,0.4927
+Sven,frame_327_png.rf.7dc128d1c6acdef3b74ed6e2292d0510.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,L963V1480_20250627_094535_0.MF42LeftRear_1837.png,test,Car,Car,übernommen,0.8119
+Sven,vlcsnap-2023-09-13-11h24m01s689_png.rf.e30b1e4ccb44e53da694a37e82abea70.jpg,train,Van,Pedestrian,Klasse geändert,0.2902
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,Car,übernommen,0.8707
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,Car,übernommen,0.7996
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,Car,übernommen,0.7905
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,Car,übernommen,0.7772
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,,gelöscht (Fehlalarm),0.6838
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,Car,übernommen,0.5497
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,,gelöscht (Fehlalarm),0.4633
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Car,,gelöscht (Fehlalarm),0.3508
+Sven,vlcsnap-2023-09-13-13h36m19s701_png.rf.27193653e87a0f99376da7e2df45bf39.jpg,train,Pedestrian,Pedestrian,übernommen,0.6636
+Sven,L963V1480_20250627_073206_0.MF42LFrontNear_512.png,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h33m50s681_png.rf.d6b574f11aa43e205bab5e536c7ea1d2.jpg,test,Car,Car,übernommen,0.8025
+Sven,vlcsnap-2023-09-27-11h33m50s681_png.rf.d6b574f11aa43e205bab5e536c7ea1d2.jpg,test,Car,,gelöscht (Fehlalarm),0.562
+Sven,L963V1480_20250627_081058_0.MF4LFrontNear_1042.png,train,Van,Car,Klasse geändert,0.9037
+Sven,L963V1480_20250627_081058_0.MF4LFrontNear_1042.png,train,Bus,,gelöscht (Fehlalarm),0.4204
+Sven,vlcsnap-2023-08-29-13h39m41s972_png.rf.7bb3b01fed797d9439e920cb00b4405d.jpg,train,Car,,gelöscht (Fehlalarm),0.6809
+Sven,vlcsnap-2023-08-29-13h39m41s972_png.rf.7bb3b01fed797d9439e920cb00b4405d.jpg,train,Van,Car,Klasse geändert,0.6605
+Sven,vlcsnap-2023-08-29-13h39m41s972_png.rf.7bb3b01fed797d9439e920cb00b4405d.jpg,train,Van,,gelöscht (Fehlalarm),0.291
+Sven,frame_648_png.rf.e0d5971b1a095bdd8a13acbd02b4f3bd.jpg,train,Cyclist,Cyclist,angepasst,0.8025
+Sven,frame_648_png.rf.e0d5971b1a095bdd8a13acbd02b4f3bd.jpg,train,Car,Van,Klasse geändert,0.5251
+Sven,frame_648_png.rf.e0d5971b1a095bdd8a13acbd02b4f3bd.jpg,train,Car,,gelöscht (Fehlalarm),0.2517
+Sven,vlcsnap-2023-09-27-11h51m28s431_png.rf.8b0a571c283d11ce3b9ab411046752ff.jpg,test,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h51m28s431_png.rf.8b0a571c283d11ce3b9ab411046752ff.jpg,test,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,L963V1480_20250627_080622_0.MF42LFrontNear_939.png,train,Truck,,gelöscht (Fehlalarm),0.259
+Sven,L963V1480_20250627_080622_0.MF42LFrontNear_939.png,train,Truck,Truck,übernommen,0.6438
+Sven,L963V1480_20250627_080622_0.MF42LFrontNear_939.png,train,Van,Van,ergänzt (übersehen),
+Sven,L963V1480_20250627_080622_0.MF42LFrontNear_939.png,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-31-10h43m09s020_png.rf.df9c6209ff294840e042acd324f1c0c4.jpg,train,Cyclist,Cyclist,übernommen,0.7737
+Sven,vlcsnap-2023-08-31-10h46m30s205_png.rf.12f322bafeafafd264c91d81c058f9ee.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.4563
+Sven,vlcsnap-2023-08-31-10h46m30s205_png.rf.12f322bafeafafd264c91d81c058f9ee.jpg,train,Cyclist,Cyclist,übernommen,0.4278
+Sven,L963V1480_20250627_083138_0.MF42LeftRear_1207.png,test,Pedestrian,,gelöscht (Fehlalarm),0.3368
+Sven,L963V1480_20250627_081530_0.MF42LFrontNear_1056.png,train,Pedestrian,Pedestrian,übernommen,0.6347
+Sven,L963V1480_20250627_081530_0.MF42LFrontNear_1056.png,train,Car,Car,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-31-11h08m34s613_png.rf.f2456134f09475c8145b66a14bb81338.jpg,train,Cyclist,Cyclist,übernommen,0.4334
+Sven,vlcsnap-2023-08-31-11h08m34s613_png.rf.f2456134f09475c8145b66a14bb81338.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.3058
+Sven,vlcsnap-2023-08-31-11h08m34s613_png.rf.f2456134f09475c8145b66a14bb81338.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.6472
+Sven,vlcsnap-2023-08-31-11h08m34s613_png.rf.f2456134f09475c8145b66a14bb81338.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.5989
+Sven,vlcsnap-2023-08-31-11h08m34s613_png.rf.f2456134f09475c8145b66a14bb81338.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.4335
+Sven,vlcsnap-2023-09-13-11h57m21s635_png.rf.bf829ba920e1bc205f21f1343639a6ce.jpg,train,Van,Van,übernommen,0.4123
+Sven,vlcsnap-2023-09-13-11h57m21s635_png.rf.bf829ba920e1bc205f21f1343639a6ce.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.4615
+Sven,vlcsnap-2023-09-27-11h49m06s980_png.rf.b99a9ab3afefa13c9f114064878fcff8.jpg,test,Car,Car,übernommen,0.7564
+Sven,vlcsnap-2023-09-27-11h49m06s980_png.rf.b99a9ab3afefa13c9f114064878fcff8.jpg,test,Car,Car,übernommen,0.6716
+Sven,vlcsnap-2023-09-27-11h49m06s980_png.rf.b99a9ab3afefa13c9f114064878fcff8.jpg,test,Cyclist,Cyclist,übernommen,0.4448
+Sven,vlcsnap-2023-09-27-11h49m06s980_png.rf.b99a9ab3afefa13c9f114064878fcff8.jpg,test,Car,Car,übernommen,0.4327
+Sven,vlcsnap-2023-09-27-11h49m06s980_png.rf.b99a9ab3afefa13c9f114064878fcff8.jpg,test,Cyclist,Cyclist,angepasst,0.3817
+Sven,vlcsnap-2023-08-29-13h21m22s777_png.rf.3915d7c42b93b0068bb0fe6a621ee4f1.jpg,train,Car,Car,übernommen,0.9538
+Sven,vlcsnap-2023-08-29-13h45m35s403_png.rf.ddd116d923a49919c797cf1c4a24629f.jpg,train,Van,Van,übernommen,0.9459
+Sven,vlcsnap-2023-08-29-13h45m35s403_png.rf.ddd116d923a49919c797cf1c4a24629f.jpg,train,Pedestrian,Pedestrian,übernommen,0.4023
+Sven,vlcsnap-2023-09-13-13h01m27s029_png.rf.432e12af54687d7f7028b52e65981bdd.jpg,train,Van,Van,übernommen,0.338
+Sven,vlcsnap-2023-09-13-13h01m27s029_png.rf.432e12af54687d7f7028b52e65981bdd.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,Car,übernommen,0.8967
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,Car,übernommen,0.8646
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,Van,Klasse geändert,0.6616
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Van,Van,angepasst,0.5998
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Van,,gelöscht (Fehlalarm),0.4733
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,,gelöscht (Fehlalarm),0.3894
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,Car,übernommen,0.3811
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,,gelöscht (Fehlalarm),0.3318
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Van,,gelöscht (Fehlalarm),0.3282
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,,gelöscht (Fehlalarm),0.2801
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,,gelöscht (Fehlalarm),0.2687
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Car,Pedestrian,Klasse geändert,0.2675
+Sven,vlcsnap-2023-09-27-11h45m57s190_png.rf.3a99b1c8f6904e707d287e3bb0deede9.jpg,test,Van,,gelöscht (Fehlalarm),0.2636
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Van,,gelöscht (Fehlalarm),0.6323
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Car,Car,übernommen,0.5839
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Car,Car,übernommen,0.5392
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Car,,gelöscht (Fehlalarm),0.5164
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Car,,gelöscht (Fehlalarm),0.3118
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Van,,gelöscht (Fehlalarm),0.2586
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Van,,gelöscht (Fehlalarm),0.2582
+Sven,L963V1480_20250627_073639_0.MF4LeftFront_638.png,train,Car,,gelöscht (Fehlalarm),0.2547
+Sven,vlcsnap-2023-08-29-13h48m26s842_png.rf.a90145f62df0b16d172ce8dba0ce3005.jpg,train,Van,Van,übernommen,0.8932
+Sven,vlcsnap-2023-08-29-13h48m26s842_png.rf.a90145f62df0b16d172ce8dba0ce3005.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2924
+Sven,vlcsnap-2023-08-29-13h48m26s842_png.rf.a90145f62df0b16d172ce8dba0ce3005.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-29-13h48m26s842_png.rf.a90145f62df0b16d172ce8dba0ce3005.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-11h28m11s894_png.rf.c5ef33d26324a4d533ab0060d40c10d5.jpg,train,Van,Pedestrian,Klasse geändert,0.3448
+Sven,vlcsnap-2023-09-13-11h28m11s894_png.rf.c5ef33d26324a4d533ab0060d40c10d5.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2907
+Sven,vlcsnap-2023-09-27-11h30m54s563_png.rf.f74095dbcb2d83247386b85889c8ca36.jpg,test,Car,Car,übernommen,0.8395
+Sven,L963V1480_20250627_070226_0.MF42LeftRear_35.png,train,Car,Car,übernommen,0.5758
+Sven,L963V1480_20250627_070913_0.MF42LFrontNear_99.png,train,Bus,,gelöscht (Fehlalarm),0.5763
+Sven,L963V1480_20250627_084305_0.MF4LeftRear_1251.png,train,Van,,gelöscht (Fehlalarm),0.6083
+Sven,L963V1480_20250627_084305_0.MF4LeftRear_1251.png,train,Car,Car,übernommen,0.4049
+Sven,L963V1480_20250627_084305_0.MF4LeftRear_1251.png,train,Car,Car,übernommen,0.3886
+Sven,L963V1480_20250627_084305_0.MF4LeftRear_1251.png,train,Car,Car,übernommen,0.6907
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Van,Van,übernommen,0.8026
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Van,Van,übernommen,0.7703
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Car,Car,übernommen,0.6878
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Car,Car,übernommen,0.5963
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Car,Car,übernommen,0.3593
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Car,,gelöscht (Fehlalarm),0.3338
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Car,,gelöscht (Fehlalarm),0.2863
+Sven,vlcsnap-2023-09-27-10h48m04s350_png.rf.fdadacb91eb012100c15e6a8d134e8fb.jpg,test,Pedestrian,Motorcycle,Klasse geändert,0.74
+Sven,vlcsnap-2023-08-29-14h27m18s561_png.rf.8da13f73d61c51384786454980e70759.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-13-11h57m40s803_png.rf.33803a55e911ae3208630bd076dbff49.jpg,train,Car,Van,Klasse geändert,0.549
+Sven,vlcsnap-2023-08-29-13h45m43s374_png.rf.3907f888ba73745fbd8e49ef505e5bd5.jpg,train,Van,Van,übernommen,0.8682
+Sven,vlcsnap-2023-08-29-13h45m43s374_png.rf.3907f888ba73745fbd8e49ef505e5bd5.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Sven,vlcsnap-2023-08-29-13h45m43s374_png.rf.3907f888ba73745fbd8e49ef505e5bd5.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Sven,vlcsnap-2023-09-27-11h42m07s736_png.rf.b5db3a6d0256f80b1c8f84dc6bf5984d.jpg,test,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h47m59s277_png.rf.b4594302eaa20bd582fea802ae6b597a.jpg,train,Van,Van,übernommen,0.8234
+Navin,vlcsnap-2023-08-29-13h47m59s277_png.rf.b4594302eaa20bd582fea802ae6b597a.jpg,train,Car,,gelöscht (Fehlalarm),0.3142
+Navin,vlcsnap-2023-08-29-13h47m59s277_png.rf.b4594302eaa20bd582fea802ae6b597a.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Van,,gelöscht (Fehlalarm),0.9157
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.8579
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.7977
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.7135
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.6867
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.5354
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.517
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Van,,gelöscht (Fehlalarm),0.4097
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,übernommen,0.2705
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_084305_0.MF42LeftFront_1244.png,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-10h45m11s735_png.rf.68e964f01377cd89a64459ed8275f007.jpg,train,Cyclist,Cyclist,angepasst,0.4714
+Navin,vlcsnap-2023-08-31-10h45m11s735_png.rf.68e964f01377cd89a64459ed8275f007.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.663
+Navin,vlcsnap-2023-09-27-11h34m27s125_png.rf.69ad57362bc4e60b9167ede685e812a5.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,L963V1480_20250627_082009_0.MF42LeftFront_1095.png,train,Car,Car,übernommen,0.6651
+Navin,L963V1480_20250627_082009_0.MF42LeftFront_1095.png,train,Car,Car,übernommen,0.4046
+Navin,L963V1480_20250627_082009_0.MF42LeftFront_1095.png,train,Car,,gelöscht (Fehlalarm),0.2844
+Navin,vlcsnap-2023-09-13-11h23m33s111_png.rf.f322e27bfd2920d32876d06e90a2733a.jpg,train,Pedestrian,Pedestrian,übernommen,0.3153
+Navin,vlcsnap-2023-08-31-11h07m33s022_png.rf.c32fc10e7f1401f9be6bb3bff1fa4d08.jpg,train,Cyclist,Cyclist,übernommen,0.8551
+Navin,vlcsnap-2023-08-31-11h07m33s022_png.rf.c32fc10e7f1401f9be6bb3bff1fa4d08.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.6728
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.6835
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,Car,angepasst,0.6267
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,Car,übernommen,0.5453
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Van,,gelöscht (Fehlalarm),0.524
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.5167
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Van,,gelöscht (Fehlalarm),0.5021
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.4584
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.4298
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.3421
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.3171
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.2832
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.2741
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Car,,gelöscht (Fehlalarm),0.2608
+Navin,vlcsnap-2023-09-27-11h27m08s455_png.rf.1e637e18eeacc133c84c05c3f7d0cca9.jpg,test,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h48m20s476_png.rf.fb50aae07ffe67c5c24b0aac46f273cf.jpg,train,Van,,gelöscht (Fehlalarm),0.672
+Navin,vlcsnap-2023-08-29-13h48m20s476_png.rf.fb50aae07ffe67c5c24b0aac46f273cf.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h48m20s476_png.rf.fb50aae07ffe67c5c24b0aac46f273cf.jpg,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h48m20s476_png.rf.fb50aae07ffe67c5c24b0aac46f273cf.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,frame_392_png.rf.2547928dd961a4722b922825127efc3b.jpg,train,Van,,gelöscht (Fehlalarm),0.6014
+Navin,frame_392_png.rf.2547928dd961a4722b922825127efc3b.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Van,,gelöscht (Fehlalarm),0.8397
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Car,Car,übernommen,0.6015
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Car,Car,übernommen,0.4024
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Van,,gelöscht (Fehlalarm),0.35
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Car,Car,übernommen,0.569
+Navin,vlcsnap-2023-09-13-13h23m04s042_png.rf.2a64a0cded5b2612d8b7087e95c5d0bd.jpg,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,Car,übernommen,0.8324
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,Car,übernommen,0.7353
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,,gelöscht (Fehlalarm),0.7315
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,Car,übernommen,0.6358
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,Car,übernommen,0.5962
+Navin,L963V1480_20250627_094535_0.MF42LeftFront_1866.png,test,Car,Car,übernommen,0.4365
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Car,Car,übernommen,0.7569
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Car,,gelöscht (Fehlalarm),0.747
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Car,,gelöscht (Fehlalarm),0.7179
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Car,Car,übernommen,0.6547
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Van,,gelöscht (Fehlalarm),0.4681
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_094315_0.MF42LeftFront_1667.png,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h11m42s715_png.rf.4c2c46516da9137477c353fa206a159b.jpg,train,Van,Van,übernommen,0.3381
+Navin,vlcsnap-2023-09-13-13h11m42s715_png.rf.4c2c46516da9137477c353fa206a159b.jpg,train,Pedestrian,Pedestrian,übernommen,0.2594
+Navin,vlcsnap-2023-08-31-11h12m50s612_png.rf.b171a0661d2d4d756f22619c02922b42.jpg,train,Van,Van,übernommen,0.9036
+Navin,vlcsnap-2023-08-31-11h12m50s612_png.rf.b171a0661d2d4d756f22619c02922b42.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2604
+Navin,vlcsnap-2023-08-31-11h12m50s612_png.rf.b171a0661d2d4d756f22619c02922b42.jpg,train,Cyclist,Cyclist,angepasst,0.5807
+Navin,vlcsnap-2023-09-27-10h47m36s634_png.rf.80a813247197b8fc813287980eeae382.jpg,test,Van,Van,übernommen,0.9184
+Navin,vlcsnap-2023-09-27-10h47m36s634_png.rf.80a813247197b8fc813287980eeae382.jpg,test,Pedestrian,,gelöscht (Fehlalarm),0.524
+Navin,vlcsnap-2023-09-27-10h47m36s634_png.rf.80a813247197b8fc813287980eeae382.jpg,test,Motorcycle,,gelöscht (Fehlalarm),0.406
+Navin,vlcsnap-2023-09-27-10h47m36s634_png.rf.80a813247197b8fc813287980eeae382.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h47m36s634_png.rf.80a813247197b8fc813287980eeae382.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_095227_0.MF42LeftFront_2094.png,train,Van,,gelöscht (Fehlalarm),0.7445
+Navin,L963V1480_20250627_095227_0.MF42LeftFront_2094.png,train,Cyclist,,gelöscht (Fehlalarm),0.2878
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Van,,gelöscht (Fehlalarm),0.8357
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,,gelöscht (Fehlalarm),0.7891
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,,gelöscht (Fehlalarm),0.7291
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,,gelöscht (Fehlalarm),0.7072
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,,gelöscht (Fehlalarm),0.3596
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,Car,übernommen,0.3374
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,,gelöscht (Fehlalarm),0.2618
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Truck,Truck,übernommen,0.7429
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Truck,,gelöscht (Fehlalarm),0.5998
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Car,Car,übernommen,0.4985
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Van,Van,ergänzt (übersehen),
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Van,Van,ergänzt (übersehen),
+Navin,L963V1480_20250627_094058_0.MF4LeftFront_1660.png,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-11h11m56s125_png.rf.d6ceb79a14f7f0609d96c384e911b8b1.jpg,train,Cyclist,Cyclist,angepasst,0.7445
+Navin,vlcsnap-2023-08-31-11h11m56s125_png.rf.d6ceb79a14f7f0609d96c384e911b8b1.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.5678
+Navin,vlcsnap-2023-09-27-11h30m23s681_png.rf.ecb239b81a208662caa4d89919db9a6d.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-10h45m05s613_png.rf.1fe1ee17c0bc2665d37cb327425f2253.jpg,train,Cyclist,Cyclist,angepasst,0.5348
+Navin,vlcsnap-2023-08-29-13h40m52s703_png.rf.4c516805bf3d912c9cd02a0b4aa2d77d.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.8933
+Navin,vlcsnap-2023-08-29-13h40m52s703_png.rf.4c516805bf3d912c9cd02a0b4aa2d77d.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h34m21s418_png.rf.d53ecde74f1c6bb99f0ed2b6604643d3.jpg,train,Cyclist,Cyclist,übernommen,0.7873
+Navin,vlcsnap-2023-09-13-11h34m21s418_png.rf.d53ecde74f1c6bb99f0ed2b6604643d3.jpg,train,Car,,gelöscht (Fehlalarm),0.8207
+Navin,vlcsnap-2023-09-13-11h34m21s418_png.rf.d53ecde74f1c6bb99f0ed2b6604643d3.jpg,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,Car,übernommen,0.6708
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.6335
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.5064
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.4871
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.4812
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.4469
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.378
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,,gelöscht (Fehlalarm),0.2807
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h52m45s511_png.rf.8e1d6b854e75e8c87a3ed1461f2fd9a5.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h02m05s746_png.rf.8f3f847b7e481797c911791c253fce72.jpg,train,Cyclist,Cyclist,übernommen,0.627
+Navin,vlcsnap-2023-09-13-13h02m05s746_png.rf.8f3f847b7e481797c911791c253fce72.jpg,train,Van,Van,übernommen,0.4271
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,Car,übernommen,0.7089
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,Car,angepasst,0.566
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Cyclist,,gelöscht (Fehlalarm),0.5235
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,Car,angepasst,0.5008
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,,gelöscht (Fehlalarm),0.2892
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,,gelöscht (Fehlalarm),0.2868
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,,gelöscht (Fehlalarm),0.2668
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Cyclist,Cyclist,angepasst,0.4825
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_081749_0.MF42LeftFront_1079.png,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_070010_0.MF42LeftFront_7.png,train,Cyclist,,gelöscht (Fehlalarm),0.4343
+Navin,vlcsnap-2023-09-27-10h18m30s659_png.rf.b26533c36703afbe4a8e0b09e70414bb.jpg,test,Bus,,gelöscht (Fehlalarm),0.7194
+Navin,vlcsnap-2023-09-27-10h18m30s659_png.rf.b26533c36703afbe4a8e0b09e70414bb.jpg,test,Van,,gelöscht (Fehlalarm),0.6298
+Navin,vlcsnap-2023-09-27-10h18m30s659_png.rf.b26533c36703afbe4a8e0b09e70414bb.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h18m30s659_png.rf.b26533c36703afbe4a8e0b09e70414bb.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,L963V1480_20250627_071133_0.MF4LFrontNear_225.png,train,Bus,,gelöscht (Fehlalarm),0.5605
+Navin,L963V1480_20250627_071133_0.MF4LFrontNear_225.png,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Car,Car,übernommen,0.6488
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Van,,gelöscht (Fehlalarm),0.5915
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Pedestrian,Pedestrian,übernommen,0.2793
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Car,Car,übernommen,0.4785
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h24m02s017_png.rf.7fc7280bd34f404bc873710486287d6c.jpg,train,Car,Car,ergänzt (übersehen),
+Navin,frame_322_png.rf.202ae7be9f023ae2c156fdd984741007.jpg,train,Car,,gelöscht (Fehlalarm),0.6739
+Navin,frame_322_png.rf.202ae7be9f023ae2c156fdd984741007.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h38m53s620_png.rf.82107baa890b63833ec4b693cd761572.jpg,test,Car,Car,angepasst,0.8599
+Navin,vlcsnap-2023-09-27-10h38m53s620_png.rf.82107baa890b63833ec4b693cd761572.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h38m53s620_png.rf.82107baa890b63833ec4b693cd761572.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h38m53s620_png.rf.82107baa890b63833ec4b693cd761572.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h24m06s022_png.rf.fdaab33d3e975852256f1422715349bb.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-10h41m18s980_png.rf.a6d5033c74fd917caea101040444c951.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,L963V1480_20250627_084739_0.MF4LFrontNear_1290.png,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_084739_0.MF4LFrontNear_1290.png,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Van,Van,übernommen,0.5004
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Car,,gelöscht (Fehlalarm),0.3233
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Car,,gelöscht (Fehlalarm),0.2614
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Car,Pedestrian,Klasse geändert,0.6548
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h47m19s503_png.rf.63769f1406f74f7512c35783091ecb87.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,L963V1480_20250627_074331_0.MF4LFrontNear_704.png,train,Van,,gelöscht (Fehlalarm),0.6864
+Navin,L963V1480_20250627_074331_0.MF4LFrontNear_704.png,train,Van,,gelöscht (Fehlalarm),0.2981
+Navin,L963V1480_20250627_074331_0.MF4LFrontNear_704.png,train,Truck,Truck,übernommen,0.7819
+Navin,L963V1480_20250627_074331_0.MF4LFrontNear_704.png,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h51m41s213_png.rf.e070169565e7bb2c6b5b6a08278e800c.jpg,train,Van,,gelöscht (Fehlalarm),0.5863
+Navin,vlcsnap-2023-09-13-13h51m41s213_png.rf.e070169565e7bb2c6b5b6a08278e800c.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.2588
+Navin,vlcsnap-2023-09-13-13h51m41s213_png.rf.e070169565e7bb2c6b5b6a08278e800c.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h51m41s213_png.rf.e070169565e7bb2c6b5b6a08278e800c.jpg,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.806
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,Car,übernommen,0.764
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,Car,übernommen,0.7583
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,Car,übernommen,0.7238
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.592
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.5654
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.5574
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.5065
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.2732
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.2655
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.2579
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,,gelöscht (Fehlalarm),0.2535
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h36m51s017_png.rf.e4ba77e96092f7369b2b5d14b703967c.jpg,train,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_075020_0.MF42LFrontNear_784.png,test,Cyclist,,gelöscht (Fehlalarm),0.2614
+Navin,vlcsnap-2023-09-13-13h03m07s162_png.rf.7cb3b378548f2e1db1387085210d84eb.jpg,train,Cyclist,Cyclist,übernommen,0.7196
+Navin,vlcsnap-2023-09-13-13h03m07s162_png.rf.7cb3b378548f2e1db1387085210d84eb.jpg,train,Car,,gelöscht (Fehlalarm),0.5553
+Navin,vlcsnap-2023-09-13-13h03m07s162_png.rf.7cb3b378548f2e1db1387085210d84eb.jpg,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h18m19s110_png.rf.1672b3e297e2e2c92ea478826b7d167c.jpg,train,Van,Van,übernommen,0.9366
+Navin,vlcsnap-2023-09-13-13h18m19s110_png.rf.1672b3e297e2e2c92ea478826b7d167c.jpg,train,Cyclist,Cyclist,übernommen,0.7172
+Navin,L963V1480_20250627_071824_0.MF4LeftRear_343.png,train,Pedestrian,Pedestrian,übernommen,0.6467
+Navin,L963V1480_20250627_071824_0.MF4LeftRear_343.png,train,Pedestrian,Pedestrian,übernommen,0.2537
+Navin,L963V1480_20250627_071824_0.MF4LeftRear_343.png,train,Car,Car,übernommen,0.4772
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Van,,gelöscht (Fehlalarm),0.7676
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Car,Car,übernommen,0.7008
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Van,,gelöscht (Fehlalarm),0.3096
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.2988
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.2959
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h53m03s823_png.rf.2c212759595e39fb89fbc20adc0c6240.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h30m30s510_png.rf.de94386e6166b7008a9347d49e4ebb2e.jpg,train,Pedestrian,Pedestrian,übernommen,0.4454
+Navin,L963V1480_20250627_082009_0.MF42LeftRear_1088.png,train,Car,Car,übernommen,0.4578
+Navin,vlcsnap-2023-08-31-10h40m47s381_png.rf.987b0a642633723c17051f3300603f13.jpg,train,Van,Van,übernommen,0.8389
+Navin,vlcsnap-2023-08-31-10h40m47s381_png.rf.987b0a642633723c17051f3300603f13.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Van,,gelöscht (Fehlalarm),0.8677
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Car,,gelöscht (Fehlalarm),0.6178
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Car,Car,übernommen,0.4552
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Car,Car,übernommen,0.3525
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Van,,gelöscht (Fehlalarm),0.3242
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Car,,gelöscht (Fehlalarm),0.2986
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Van,,gelöscht (Fehlalarm),0.2572
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h27m25s721_png.rf.0e607576008586d77924f3a91648df83.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,L963V1480_20250627_070440_0.MF42LeftFront_64.png,train,Truck,Truck,angepasst,0.8078
+Navin,L963V1480_20250627_070440_0.MF42LeftFront_64.png,train,Bus,,gelöscht (Fehlalarm),0.5182
+Navin,vlcsnap-2023-09-13-13h06m10s424_png.rf.dde6be75d7d25dbac5ced30d3cabf453.jpg,train,Cyclist,Cyclist,übernommen,0.5903
+Navin,vlcsnap-2023-08-29-13h45m25s381_png.rf.d5e62ede3733c90dac1ef26b55e70e1a.jpg,train,Van,Van,angepasst,0.953
+Navin,vlcsnap-2023-08-29-13h45m25s381_png.rf.d5e62ede3733c90dac1ef26b55e70e1a.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Car,Car,angepasst,0.7518
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Car,,gelöscht (Fehlalarm),0.5309
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Car,Bus,Klasse geändert,0.4324
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Car,,gelöscht (Fehlalarm),0.3254
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Pedestrian,Motorcycle,Klasse geändert,0.2885
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Car,Car,angepasst,0.2696
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Cyclist,,gelöscht (Fehlalarm),0.2683
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Pedestrian,Pedestrian,angepasst,0.5999
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Motorcycle,Motorcycle,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h47m29s437_png.rf.ce400cd8f643e8e5f6ace949df6acd58.jpg,test,Bus,Bus,ergänzt (übersehen),
+Navin,frame_315_png.rf.6e87d73c4cf629bde9f36e50fd80ff60.jpg,train,Car,,gelöscht (Fehlalarm),0.4981
+Navin,frame_315_png.rf.6e87d73c4cf629bde9f36e50fd80ff60.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-11h13m36s359_png.rf.bed815decc82b4c23a3b53cc8aab153d.jpg,train,Cyclist,Cyclist,angepasst,0.2911
+Navin,vlcsnap-2023-08-31-10h46m18s078_png.rf.512e402353bc75f2e841507f3855c60b.jpg,train,Cyclist,Cyclist,angepasst,0.2567
+Navin,vlcsnap-2023-09-27-10h30m27s227_png.rf.e2f2c007edf74b7b8d3f0ae25f63bd90.jpg,test,Car,Car,übernommen,0.7578
+Navin,vlcsnap-2023-09-13-11h22m13s092_png.rf.ca833c279d7f7b24e5a9b38eaff1a434.jpg,train,Pedestrian,Pedestrian,übernommen,0.3631
+Navin,L963V1480_20250627_084523_0.MF4LFrontNear_1275.png,train,Van,Car,Klasse geändert,0.9106
+Navin,L963V1480_20250627_084523_0.MF4LFrontNear_1275.png,train,Bus,,gelöscht (Fehlalarm),0.4943
+Navin,vlcsnap-2023-08-29-13h20m27s457_png.rf.ab00b8f05af8909eb35c5fbbd04bc114.jpg,train,Van,Car,Klasse geändert,0.9718
+Navin,vlcsnap-2023-08-29-13h20m27s457_png.rf.ab00b8f05af8909eb35c5fbbd04bc114.jpg,train,Van,,gelöscht (Fehlalarm),0.7358
+Navin,vlcsnap-2023-08-29-13h20m27s457_png.rf.ab00b8f05af8909eb35c5fbbd04bc114.jpg,train,Bus,,gelöscht (Fehlalarm),0.2665
+Navin,vlcsnap-2023-08-29-13h20m27s457_png.rf.ab00b8f05af8909eb35c5fbbd04bc114.jpg,train,Truck,Truck,übernommen,0.512
+Navin,vlcsnap-2023-09-27-10h36m16s830_png.rf.1408d68845cc01dbf434eaef61245e40.jpg,test,Car,Car,angepasst,0.5905
+Navin,vlcsnap-2023-09-27-10h36m16s830_png.rf.1408d68845cc01dbf434eaef61245e40.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,L963V1480_20250627_084739_0.MF42LeftRear_1364.png,train,Car,Car,übernommen,0.6815
+Navin,vlcsnap-2023-08-29-13h47m53s758_png.rf.275259e437132e9d88486cb9593e1ffd.jpg,train,Van,Pedestrian,Klasse geändert,0.9641
+Navin,vlcsnap-2023-08-29-13h47m53s758_png.rf.275259e437132e9d88486cb9593e1ffd.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h47m53s758_png.rf.275259e437132e9d88486cb9593e1ffd.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h19m00s025_png.rf.5ceca7c39aa9165dd84eb165a86936c3.jpg,train,Cyclist,Cyclist,übernommen,0.6429
+Navin,vlcsnap-2023-09-13-13h19m00s025_png.rf.5ceca7c39aa9165dd84eb165a86936c3.jpg,train,Van,Van,angepasst,0.3947
+Navin,vlcsnap-2023-09-27-10h14m07s933_png.rf.f307ab88f7731b8a324bd5bc7404e970.jpg,test,Car,Car,übernommen,0.8954
+Navin,vlcsnap-2023-08-31-11h11m51s266_png.rf.d8a48bb53f07d342fa0429d8555d13d3.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.8212
+Navin,vlcsnap-2023-09-13-11h57m11s146_png.rf.056b1c5331e4be78bc541afcfe5f3d7c.jpg,train,Cyclist,Cyclist,übernommen,0.4579
+Navin,vlcsnap-2023-09-13-11h57m11s146_png.rf.056b1c5331e4be78bc541afcfe5f3d7c.jpg,train,Van,Van,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h18m37s214_png.rf.4618f000c45064e3a67c24083f11f948.jpg,test,Van,,gelöscht (Fehlalarm),0.8154
+Navin,vlcsnap-2023-09-27-10h18m37s214_png.rf.4618f000c45064e3a67c24083f11f948.jpg,test,Car,,gelöscht (Fehlalarm),0.3196
+Navin,vlcsnap-2023-09-27-10h18m37s214_png.rf.4618f000c45064e3a67c24083f11f948.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-10h18m37s214_png.rf.4618f000c45064e3a67c24083f11f948.jpg,test,Truck,Truck,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h16m44s891_png.rf.0e0bfbb73c26ad004cd2a5472172f599.jpg,train,Pedestrian,Cyclist,Klasse geändert,0.3253
+Navin,L963V1480_20250627_075236_0.MF4LFrontNear_806.png,train,Bus,,gelöscht (Fehlalarm),0.4758
+Navin,L963V1480_20250627_075236_0.MF4LFrontNear_806.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,L963V1480_20250627_075236_0.MF4LFrontNear_806.png,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-31-11h09m52s238_png.rf.23d448f33a87fb98fb6ebcf2899360b4.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.258
+Navin,vlcsnap-2023-08-31-11h09m52s238_png.rf.23d448f33a87fb98fb6ebcf2899360b4.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.528
+Navin,vlcsnap-2023-08-31-11h09m52s238_png.rf.23d448f33a87fb98fb6ebcf2899360b4.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.4821
+Navin,vlcsnap-2023-08-31-11h09m52s238_png.rf.23d448f33a87fb98fb6ebcf2899360b4.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h35m36s348_png.rf.41a43e677cd2a281f67a9a035e49b55b.jpg,test,Pedestrian,Motorcycle,Klasse geändert,0.477
+Navin,vlcsnap-2023-08-29-13h16m05s076_png.rf.e9b51803cbfb49e9b6f8f5dc64fd31c3.jpg,train,Van,Van,angepasst,0.8144
+Navin,vlcsnap-2023-08-29-13h16m05s076_png.rf.e9b51803cbfb49e9b6f8f5dc64fd31c3.jpg,train,Car,,gelöscht (Fehlalarm),0.5003
+Navin,vlcsnap-2023-08-29-13h16m05s076_png.rf.e9b51803cbfb49e9b6f8f5dc64fd31c3.jpg,train,Car,,gelöscht (Fehlalarm),0.3998
+Navin,vlcsnap-2023-08-29-13h16m05s076_png.rf.e9b51803cbfb49e9b6f8f5dc64fd31c3.jpg,train,Car,,gelöscht (Fehlalarm),0.3124
+Navin,vlcsnap-2023-08-29-13h16m05s076_png.rf.e9b51803cbfb49e9b6f8f5dc64fd31c3.jpg,train,Car,,gelöscht (Fehlalarm),0.2675
+Navin,vlcsnap-2023-08-31-11h08m02s384_png.rf.6bbed455757df4f6a5db123110f4ca08.jpg,train,Cyclist,Cyclist,angepasst,0.6576
+Navin,vlcsnap-2023-09-13-11h30m37s082_png.rf.29e72b5b7e92b2d8397591be520e8ffa.jpg,train,Pedestrian,Pedestrian,übernommen,0.2838
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Van,Truck,Klasse geändert,0.8603
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Van,Truck,Klasse geändert,0.5539
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Cyclist,Truck,Klasse geändert,0.4369
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Car,Car,angepasst,0.3986
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Car,Truck,Klasse geändert,0.3204
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Van,Truck,Klasse geändert,0.266
+Navin,vlcsnap-2023-09-27-10h19m55s014_png.rf.60d92d3b42ff3ccb0ed57daa6628f24b.jpg,test,Truck,Truck,übernommen,0.4867
+Navin,vlcsnap-2023-09-13-11h22m44s999_png.rf.71357c0fdf6219be3c068bd2f0d0f5be.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h48m10s438_png.rf.e87f3cf5f052868d3960b0e69a924c6d.jpg,train,Van,Van,übernommen,0.9739
+Navin,vlcsnap-2023-08-29-13h48m10s438_png.rf.e87f3cf5f052868d3960b0e69a924c6d.jpg,train,Pedestrian,Pedestrian,angepasst,0.3253
+Navin,vlcsnap-2023-08-29-13h48m10s438_png.rf.e87f3cf5f052868d3960b0e69a924c6d.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Van,,gelöscht (Fehlalarm),0.492
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Car,,gelöscht (Fehlalarm),0.4842
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Car,,gelöscht (Fehlalarm),0.3595
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Car,,gelöscht (Fehlalarm),0.334
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Car,,gelöscht (Fehlalarm),0.2924
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,frame_34_png.rf.356ab6757ea2f90f8de2f2716c2e90f2.jpg,train,Truck,Truck,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h34m15s325_png.rf.aa3d2b1c5fb056f3e9321cd4f1f7d950.jpg,train,Cyclist,Cyclist,übernommen,0.916
+Navin,vlcsnap-2023-09-13-11h34m15s325_png.rf.aa3d2b1c5fb056f3e9321cd4f1f7d950.jpg,train,Van,Van,übernommen,0.7512
+Navin,vlcsnap-2023-09-13-11h34m15s325_png.rf.aa3d2b1c5fb056f3e9321cd4f1f7d950.jpg,train,Cyclist,,gelöscht (Fehlalarm),0.5316
+Navin,frame_656_png.rf.ccb9aea610d9ab67d4cb8c8f55943ebb.jpg,train,Car,Van,Klasse geändert,0.6432
+Navin,frame_656_png.rf.ccb9aea610d9ab67d4cb8c8f55943ebb.jpg,train,Car,Car,übernommen,0.4285
+Navin,vlcsnap-2023-09-13-13h03m53s629_png.rf.d319418952549efd8c598371c7a90692.jpg,train,Motorcycle,Cyclist,Klasse geändert,0.4121
+Navin,L963V1480_20250627_083138_0.MF4LeftRear_1184.png,test,Van,Car,Klasse geändert,0.7009
+Navin,L963V1480_20250627_083138_0.MF4LeftRear_1184.png,test,Car,Car,übernommen,0.4639
+Navin,L963V1480_20250627_083138_0.MF4LeftRear_1184.png,test,Car,,gelöscht (Fehlalarm),0.2534
+Navin,L963V1480_20250627_082921_0.MF42LFrontNear_1145.png,train,Van,Car,Klasse geändert,0.5609
+Navin,L963V1480_20250627_082921_0.MF42LFrontNear_1145.png,train,Cyclist,,gelöscht (Fehlalarm),0.393
+Navin,L963V1480_20250627_082921_0.MF42LFrontNear_1145.png,train,Truck,,gelöscht (Fehlalarm),0.5397
+Navin,L963V1480_20250627_082921_0.MF42LFrontNear_1145.png,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,L963V1480_20250627_082921_0.MF42LFrontNear_1145.png,train,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-13h11m29s024_png.rf.df69076649bfdfc73b94875c24698e10.jpg,train,Van,Van,übernommen,0.8124
+Navin,vlcsnap-2023-09-13-13h11m29s024_png.rf.df69076649bfdfc73b94875c24698e10.jpg,train,Cyclist,Cyclist,übernommen,0.7443
+Navin,L963V1480_20250627_084523_0.MF4LeftFront_1275.png,train,Car,,gelöscht (Fehlalarm),0.7077
+Navin,L963V1480_20250627_084523_0.MF4LeftFront_1275.png,train,Car,Car,übernommen,0.6108
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Van,Car,Klasse geändert,0.7778
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Car,übernommen,0.7034
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Car,angepasst,0.5256
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Truck,Klasse geändert,0.4457
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Car,übernommen,0.3991
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,,gelöscht (Fehlalarm),0.3588
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Car,übernommen,0.418
+Navin,vlcsnap-2023-09-27-10h11m04s982_png.rf.182f1199c9e95af2e80919474f51b504.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-08-29-13h46m49s830_png.rf.5f48f5b1cb23a01f0004e611d4937497.jpg,train,Pedestrian,Pedestrian,übernommen,0.3104
+Navin,L963V1480_20250627_095010_0.MF4LeftFront_2052.png,train,Car,Car,übernommen,0.8855
+Navin,L963V1480_20250627_095010_0.MF4LeftFront_2052.png,train,Car,,gelöscht (Fehlalarm),0.7121
+Navin,vlcsnap-2023-08-31-10h27m45s843_png.rf.89a3560941110f8b8a444aa98f6c44b7.jpg,train,Cyclist,Cyclist,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-11h46m34s205_png.rf.a9471a754ba930f4497ccf1b84feb795.jpg,test,Cyclist,Pedestrian,Klasse geändert,0.2885
+Navin,vlcsnap-2023-09-27-11h46m34s205_png.rf.a9471a754ba930f4497ccf1b84feb795.jpg,test,Car,Van,Klasse geändert,0.9449
+Navin,vlcsnap-2023-08-29-14h26m44s263_png.rf.41564de86b81610166ea3678666c2689.jpg,train,Pedestrian,Pedestrian,übernommen,0.2753
+Navin,vlcsnap-2023-08-29-13h46m54s513_png.rf.edf6c14cc6575bd9b20be4f5a39b794b.jpg,train,Pedestrian,Pedestrian,angepasst,0.2926
+Navin,frame_1670_png.rf.9d61788db6b4dbcf6f5d2c8e364ef604.jpg,train,Car,Car,übernommen,0.7804
+Navin,frame_1670_png.rf.9d61788db6b4dbcf6f5d2c8e364ef604.jpg,train,Bus,Truck,Klasse geändert,0.698
+Navin,L963V1480_20250627_094535_0.MF4LeftFront_1852.png,test,Car,Car,übernommen,0.8644
+Navin,L963V1480_20250627_094535_0.MF4LeftFront_1852.png,test,Car,Car,übernommen,0.8594
+Navin,L963V1480_20250627_094535_0.MF4LeftFront_1852.png,test,Car,Car,übernommen,0.8109
+Navin,L963V1480_20250627_094535_0.MF4LeftFront_1852.png,test,Car,Car,übernommen,0.6651
+Navin,L963V1480_20250627_094535_0.MF4LeftFront_1852.png,test,Car,Car,übernommen,0.3907
+Navin,vlcsnap-2023-09-13-11h57m00s168_png.rf.5009c29772f171a86ef2328c627c72cb.jpg,train,Cyclist,Cyclist,übernommen,0.9387
+Navin,vlcsnap-2023-09-13-11h57m00s168_png.rf.5009c29772f171a86ef2328c627c72cb.jpg,train,Car,Van,Klasse geändert,0.5016
+Navin,vlcsnap-2023-08-29-13h44m50s012_png.rf.cccbc28c08b043a206c533d86cd0d87f.jpg,train,Pedestrian,Pedestrian,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-13-11h16m53s273_png.rf.28ad5ce062ad527eab744ee0351207f7.jpg,train,Pedestrian,,gelöscht (Fehlalarm),0.2721
+Navin,vlcsnap-2023-09-13-11h16m53s273_png.rf.28ad5ce062ad527eab744ee0351207f7.jpg,train,Cyclist,Cyclist,angepasst,0.8364
+Navin,vlcsnap-2023-09-27-12h55m58s864_png.rf.77966a9a5fb6580085c049c8f30a434d.jpg,test,Van,Truck,Klasse geändert,0.5022
+Navin,vlcsnap-2023-09-27-12h55m58s864_png.rf.77966a9a5fb6580085c049c8f30a434d.jpg,test,Car,Car,ergänzt (übersehen),
+Navin,vlcsnap-2023-09-27-12h55m58s864_png.rf.77966a9a5fb6580085c049c8f30a434d.jpg,test,Car,Car,ergänzt (übersehen),
