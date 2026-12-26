@@ -1,0 +1,5012 @@
+[
+{
+"data": {
+"image": "images/L963V1480_20250627_075453_0.MF42LFrontNear_813.png",
+"bild": "L963V1480_20250627_075453_0.MF42LFrontNear_813.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:52:27.678040Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 16.4342,
+"y": 0.0717,
+"width": 16.0666,
+"height": 17.942,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 11.018,
+"y": 0,
+"width": 9.3293,
+"height": 12.2629,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 72.6165,
+"y": 1.588,
+"width": 8.2501,
+"height": 20.0882,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 31.0417,
+"width": 2.8125,
+"height": 16.7708,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_080622_0.MF4LeftFront_925.png",
+"bild": "L963V1480_20250627_080622_0.MF4LeftFront_925.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:46:20.088044Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 59.74,
+"y": 0.0126,
+"width": 6.8172,
+"height": 4.51,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 17.4695,
+"width": 2.6569,
+"height": 3.62,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg",
+"bild": "vlcsnap-2023-08-31-11h14m41s125_png.rf.e42a3c5ceea490d4565e57dc762d2e40.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:51:45.591845Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 84.6481,
+"y": 21.7682,
+"width": 13.2716,
+"height": 14.2165,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 62.6598,
+"y": 29.4118,
+"width": 16.8798,
+"height": 36.5729,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h58m01s905_png.rf.637c952742f15d0a92d1988cee4bdd7d.jpg",
+"bild": "vlcsnap-2023-09-27-11h58m01s905_png.rf.637c952742f15d0a92d1988cee4bdd7d.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:51:53.977378Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 7.9284,
+"y": 5.8824,
+"width": 10.2302,
+"height": 15.3453,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg",
+"bild": "vlcsnap-2023-08-31-11h09m47s303_png.rf.c42690b41af9d4f1c5d0bb5ffa5d33cd.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:51:58.147541Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.1841,
+"y": 25.8312,
+"width": 30.4348,
+"height": 22.2506,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg",
+"bild": "vlcsnap-2023-09-13-13h23m13s783_png.rf.7d794624bed8b84011de54778ca2553c.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:45:49.557336Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 28.056,
+"y": 15.3968,
+"width": 20.6699,
+"height": 14.6765,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 19.3179,
+"y": 14.8934,
+"width": 8.0685,
+"height": 8.6835,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.0362,
+"y": 20.426,
+"width": 5.1393,
+"height": 9.158,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 21.2763,
+"y": 29.9024,
+"width": 46.7113,
+"height": 37.1707,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 30.7692,
+"y": 12.7219,
+"width": 18.9349,
+"height": 8.284,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 6.5996,
+"y": 16.9664,
+"width": 10.0592,
+"height": 5.9172,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 83,
+"y": 20.5,
+"width": 16.5,
+"height": 17.0,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h18m46s647_png.rf.f92080cbe02a2cf4b3917aefd38814d3.jpg",
+"bild": "vlcsnap-2023-09-13-13h18m46s647_png.rf.f92080cbe02a2cf4b3917aefd38814d3.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:52:08.003622Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 78.2975,
+"y": 24.2804,
+"width": 14.7263,
+"height": 18.7071,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 51.0194,
+"y": 21.2814,
+"width": 4.0631,
+"height": 19.8122,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg",
+"bild": "vlcsnap-2023-09-27-11h45m14s296_png.rf.44f6d147f8906c9a1433dfd0e0b7dd3a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:44:58.219900Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 70.1337,
+"y": 51.6057,
+"width": 8.9626,
+"height": 10.9293,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.9396,
+"y": 52.2593,
+"width": 3.312,
+"height": 4.1342,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 84.6619,
+"y": 44.2462,
+"width": 2.9084,
+"height": 6.348,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 18.8705,
+"y": 55.016,
+"width": 5.6116,
+"height": 9.3803,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 92.0118,
+"y": 60.0592,
+"width": 7.9882,
+"height": 30.1775,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 85.7988,
+"y": 60.0591,
+"width": 10.0592,
+"height": 30.4734,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 77.1559,
+"y": 45.4909,
+"width": 4.6761,
+"height": 3.8411,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h42m53s219_png.rf.cd13d0c5ed3fff05ecd6505360762ccb.jpg",
+"bild": "vlcsnap-2023-08-29-13h42m53s219_png.rf.cd13d0c5ed3fff05ecd6505360762ccb.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:53:00.545610Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 63.2566,
+"width": 6.3939,
+"height": 11.6795,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h14m52s709_png.rf.c0541ea161a3a00298df2b5aa65016a7.jpg",
+"bild": "vlcsnap-2023-08-31-11h14m52s709_png.rf.c0541ea161a3a00298df2b5aa65016a7.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:51:19.286382Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 82.5837,
+"y": 17.3837,
+"width": 13.5857,
+"height": 14.3993,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 89.7698,
+"y": 32.9923,
+"width": 7.1611,
+"height": 24.0409,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h11m11s197_png.rf.d3586d6830f21107cbf6a5d63b21db61.jpg",
+"bild": "vlcsnap-2023-09-13-13h11m11s197_png.rf.d3586d6830f21107cbf6a5d63b21db61.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:52:22.913145Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 40.7649,
+"y": 29.4143,
+"width": 8.7933,
+"height": 44.0014,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 90.5549,
+"y": 25.2203,
+"width": 9.411,
+"height": 24.0818,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg",
+"bild": "vlcsnap-2023-09-27-10h12m20s355_png.rf.bbefe723e5847a76390c193e8d0f845a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T11:56:17.553408Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 55.1441,
+"y": 45.3584,
+"width": 7.4897,
+"height": 11.7801,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.8943,
+"y": 52.2703,
+"width": 6.6078,
+"height": 8.7524,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 65.9013,
+"y": 46.6074,
+"width": 6.2078,
+"height": 6.2078,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 50.7428,
+"y": 50.5053,
+"width": 1.588,
+"height": 2.8873,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_080406_0.MF4LeftRear_911.png",
+"bild": "L963V1480_20250627_080406_0.MF4LeftRear_911.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:06:14.783935Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 89.1845,
+"y": 2.7249,
+"width": 10.7664,
+"height": 15.1492,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 81.2374,
+"y": 0,
+"width": 13.1454,
+"height": 8.2615,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 56.9714,
+"y": 10.2266,
+"width": 38.7782,
+"height": 48.3073,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 74.9361,
+"y": 0.7673,
+"width": 6.3939,
+"height": 9.4629,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_073206_0.MF4LeftFront_512.png",
+"bild": "L963V1480_20250627_073206_0.MF4LeftFront_512.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:22:02.237080Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 43.7579,
+"y": 2.6183,
+"width": 10.131,
+"height": 6.6009,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 38.0499,
+"y": 0,
+"width": 3.5859,
+"height": 2.7515,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 51.3508,
+"y": 0,
+"width": 3.5583,
+"height": 1.5918,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.2984,
+"y": 0,
+"width": 3.2291,
+"height": 1.9093,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 12.382,
+"y": 10.757,
+"width": 1.4495,
+"height": 3.4647,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 5.4568,
+"y": 13.8872,
+"width": 1.9425,
+"height": 4.429,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h26m12s794_png.rf.427fe0ce6a55be17412f9ecd2d17a9ff.jpg",
+"bild": "vlcsnap-2023-08-31-10h26m12s794_png.rf.427fe0ce6a55be17412f9ecd2d17a9ff.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:07:08.953568Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 83.0192,
+"y": 21.7052,
+"width": 13.4903,
+"height": 15.2988,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 63.7087,
+"y": 33.8343,
+"width": 19.1292,
+"height": 30.9203,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg",
+"bild": "vlcsnap-2023-09-27-10h50m16s975_png.rf.1d08c8b244e17925853f3dbfefd66906.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:48:31.495212Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 46.7984,
+"y": 10.751,
+"width": 18.1694,
+"height": 16.0865,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.7,
+"y": 7.1721,
+"width": 5.8728,
+"height": 5.6016,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 38.8243,
+"y": 6.5628,
+"width": 2.6062,
+"height": 2.8581,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 45.3947,
+"y": 21.2719,
+"width": 8.5527,
+"height": 16.4474,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 20.5656,
+"y": 13.6536,
+"width": 3.6768,
+"height": 6.3885,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 25.1157,
+"y": 12.8263,
+"width": 3.9526,
+"height": 5.5153,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 82.3789,
+"y": 21.3685,
+"width": 2.252,
+"height": 5.9583,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 78.2504,
+"y": 18.5536,
+"width": 3.2841,
+"height": 6.3805,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 75.5762,
+"y": 17.3807,
+"width": 2.3458,
+"height": 4.9731,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h28m09s865_png.rf.f068975948075356b58510a565894461.jpg",
+"bild": "vlcsnap-2023-08-31-10h28m09s865_png.rf.f068975948075356b58510a565894461.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:10:35.695210Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 86.1796,
+"y": 14.9727,
+"width": 13.2286,
+"height": 14.298,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 93.8619,
+"y": 32.4808,
+"width": 6.1381,
+"height": 20.7161,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h18m52s226_png.rf.59d147aa7ef96b28ac6139bd1a71e5a3.jpg",
+"bild": "vlcsnap-2023-09-13-13h18m52s226_png.rf.59d147aa7ef96b28ac6139bd1a71e5a3.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:10:45.447257Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 51.2092,
+"y": 23.5976,
+"width": 7.504,
+"height": 30.1358,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 84.3032,
+"y": 22.4351,
+"width": 15.67,
+"height": 31.7621,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_081530_0.MF4LeftFront_1056.png",
+"bild": "L963V1480_20250627_081530_0.MF4LeftFront_1056.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:11:43.645847Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.6086,
+"y": 5.9485,
+"width": 14.2064,
+"height": 7.6242,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 27.0048,
+"y": 25.3646,
+"width": 8.9156,
+"height": 21.401,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 32.4048,
+"y": 1.2863,
+"width": 5.4764,
+"height": 2.9939,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 6.6496,
+"y": 10.2302,
+"width": 6.9054,
+"height": 5.3708,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_094752_0.MF42LFrontNear_1961.png",
+"bild": "L963V1480_20250627_094752_0.MF42LFrontNear_1961.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:11:53.701910Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.0957,
+"y": -0.0,
+"width": 5.0297,
+"height": 1.4932,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_082230_0.MF4LeftFront_1117.png",
+"bild": "L963V1480_20250627_082230_0.MF4LeftFront_1117.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:12:45.859786Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 31.453,
+"y": 3.9518,
+"width": 7.1344,
+"height": 6.0139,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 48.5022,
+"y": 0.2975,
+"width": 4.5777,
+"height": 5.7086,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.2197,
+"y": 10.5838,
+"width": 12.2677,
+"height": 12.0626,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 39.7128,
+"y": 1.1356,
+"width": 4.885,
+"height": 4.745,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h40m04s646_png.rf.fb147bc14e8216e83e3acef914ff31fc.jpg",
+"bild": "vlcsnap-2023-09-13-13h40m04s646_png.rf.fb147bc14e8216e83e3acef914ff31fc.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:12:57.787076Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.2739,
+"y": 40.9338,
+"width": 17.8091,
+"height": 12.8278,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_072734_0.MF4LFrontNear_442.png",
+"bild": "L963V1480_20250627_072734_0.MF4LFrontNear_442.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:59:16.060381Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 1.7719,
+"y": 9.962,
+"width": 2.9925,
+"height": 5.0401,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 5.552,
+"y": 5.4338,
+"width": 2.6382,
+"height": 3.8194,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.1114,
+"y": 1.7719,
+"width": 2.7169,
+"height": 4.1344,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h24m05s131_png.rf.1a16a433bda7ad4054918d1c9f67364b.jpg",
+"bild": "vlcsnap-2023-09-27-10h24m05s131_png.rf.1a16a433bda7ad4054918d1c9f67364b.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:59:37.969477Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.1843,
+"y": 59.7748,
+"width": 10.1447,
+"height": 7.1952,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 46.2818,
+"y": 56.3827,
+"width": 1.5144,
+"height": 1.363,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.8569,
+"y": 54.838,
+"width": 2.0596,
+"height": 2.4837,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_071607_0.MF42LFrontNear_336.png",
+"bild": "L963V1480_20250627_071607_0.MF42LFrontNear_336.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:03:15.736034Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 5.0089,
+"y": 0.0179,
+"width": 18.5117,
+"height": 27.4935,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 32.1534,
+"width": 0.9516,
+"height": 8.9103,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 97.2649,
+"y": 15.0976,
+"width": 2.7351,
+"height": 5.0325,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 87.9172,
+"y": 2.7947,
+"width": 2.4659,
+"height": 4.192,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 89.5611,
+"y": 3.8632,
+"width": 2.5481,
+"height": 3.1235,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 91.7804,
+"y": 3.6166,
+"width": 2.3015,
+"height": 4.8496,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 92.8933,
+"y": 2.4535,
+"width": 2.9611,
+"height": 5.9222,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h02m19s775_png.rf.a6c2ef060e4f019cc73fb7d939490e22.jpg",
+"bild": "vlcsnap-2023-09-13-13h02m19s775_png.rf.a6c2ef060e4f019cc73fb7d939490e22.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:13:38.414142Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 74.0332,
+"y": 16.2139,
+"width": 16.4109,
+"height": 19.2527,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.1765,
+"y": 14.3223,
+"width": 7.4169,
+"height": 23.2737,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_084739_0.MF42LeftFront_1364.png",
+"bild": "L963V1480_20250627_084739_0.MF42LeftFront_1364.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:13:55.240453Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 43.2607,
+"y": 0.2192,
+"width": 25.8197,
+"height": 20.3949,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h34m42s364_png.rf.5b3142e5b900e77fdbc376a8cd817a82.jpg",
+"bild": "vlcsnap-2023-09-27-11h34m42s364_png.rf.5b3142e5b900e77fdbc376a8cd817a82.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:14:13.678109Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 36.5249,
+"y": 1.4108,
+"width": 33.2016,
+"height": 22.6777,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 64.4501,
+"y": 49.3606,
+"width": 34.2711,
+"height": 45.5243,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_082230_0.MF4LFrontNear_1117.png",
+"bild": "L963V1480_20250627_082230_0.MF4LFrontNear_1117.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:18:58.408992Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 40.847,
+"y": 0.0657,
+"width": 26.791,
+"height": 46.9504,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.601,
+"y": 0.2558,
+"width": 7.1611,
+"height": 3.5806,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_080406_0.MF4LFrontNear_911.png",
+"bild": "L963V1480_20250627_080406_0.MF4LFrontNear_911.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:19:31.280352Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 27.2308,
+"y": 0.0101,
+"width": 8.9197,
+"height": 4.9442,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 34.8109,
+"y": 0.0039,
+"width": 25.8843,
+"height": 45.6735,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 7.6726,
+"y": -0.0,
+"width": 13.8107,
+"height": 7.4169,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h12m16s295_png.rf.c17ce8b236e6c33818d1ad5f67a3d9f8.jpg",
+"bild": "vlcsnap-2023-08-31-11h12m16s295_png.rf.c17ce8b236e6c33818d1ad5f67a3d9f8.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:20:22.737977Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 38.3024,
+"y": 1.7328,
+"width": 30.0472,
+"height": 34.4153,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_094752_0.MF4LFrontNear_1951.png",
+"bild": "L963V1480_20250627_094752_0.MF4LFrontNear_1951.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:20:34.586096Z",
+"result": []
+}
+]
+},
+{
+"data": {
+"image": "images/frame_867_png.rf.e74ca995c153e6f6178ec3e9ff4ebf79.jpg",
+"bild": "frame_867_png.rf.e74ca995c153e6f6178ec3e9ff4ebf79.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:20:42.299047Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.9069,
+"y": 54.3872,
+"width": 12.3163,
+"height": 45.539,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_074331_0.MF42LeftFront_704.png",
+"bild": "L963V1480_20250627_074331_0.MF42LeftFront_704.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:55:46.846333Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.8375,
+"y": 2.1002,
+"width": 7.4538,
+"height": 7.9895,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 43.4382,
+"y": 6.1009,
+"width": 9.9462,
+"height": 9.7362,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 34.788,
+"y": 14.3084,
+"width": 17.9787,
+"height": 22.02,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.0003,
+"y": 48.2007,
+"width": 41.9218,
+"height": 50.83,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 17.6966,
+"width": 7.4594,
+"height": 9.53,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 32.4542,
+"y": 2.9626,
+"width": 3.3666,
+"height": 2.6933,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 52.2498,
+"y": 0.404,
+"width": 4.3093,
+"height": 3.7706,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg",
+"bild": "vlcsnap-2023-09-13-13h36m02s518_png.rf.808f9e94e4d7504b811a7dacf065952f.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:25:40.530498Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 20.804,
+"y": 13.2421,
+"width": 4.9462,
+"height": 5.9769,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 26.4701,
+"y": 12.4608,
+"width": 6.3873,
+"height": 5.1647,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.8807,
+"y": 13.3936,
+"width": 6.6374,
+"height": 8.4549,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.1555,
+"y": 10.5702,
+"width": 9.6918,
+"height": 5.2848,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 32.2011,
+"y": 42.3401,
+"width": 12.0297,
+"height": 44.8156,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-12h57m01s076_png.rf.7e4495e55de812c70da15641a47c2cd3.jpg",
+"bild": "vlcsnap-2023-09-27-12h57m01s076_png.rf.7e4495e55de812c70da15641a47c2cd3.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:27:08.361450Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 22.8677,
+"y": 29.608,
+"width": 11.9959,
+"height": 11.17,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 50.4833,
+"y": 30.3874,
+"width": 1.97,
+"height": 2.1491,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg",
+"bild": "vlcsnap-2023-09-13-13h23m48s132_png.rf.223a20c731a20dc817c61142a0ca6d12.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:27:53.932715Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 28.0465,
+"y": 15.5184,
+"width": 20.6025,
+"height": 14.6524,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 19.2424,
+"y": 15.0164,
+"width": 8.1703,
+"height": 8.4815,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.0403,
+"y": 20.2736,
+"width": 5.2172,
+"height": 9.2974,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.6801,
+"y": 47.8154,
+"width": 14.9463,
+"height": 50.8929,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 83,
+"y": 20.5,
+"width": 16,
+"height": 16.5,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h57m06s065_png.rf.a4b5a662ee6ba98514e1f1fec5258b55.jpg",
+"bild": "vlcsnap-2023-09-13-11h57m06s065_png.rf.a4b5a662ee6ba98514e1f1fec5258b55.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:28:08.372130Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.0036,
+"y": 23.8391,
+"width": 5.7315,
+"height": 31.2967,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 89.9014,
+"y": 26.9354,
+"width": 10.0576,
+"height": 25.9246,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h38m31s686_png.rf.647f84217d51742be6ec2acdb69c022d.jpg",
+"bild": "vlcsnap-2023-09-13-13h38m31s686_png.rf.647f84217d51742be6ec2acdb69c022d.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:28:26.051208Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.3223,
+"y": 21.7391,
+"width": 17.9028,
+"height": 16.8798,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg",
+"bild": "vlcsnap-2023-09-27-10h32m10s324_png.rf.d67e2c4ee0ffaa7e6703ddd521eebe86.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:28:54.038068Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 53.8169,
+"y": 57.0859,
+"width": 3.6089,
+"height": 3.2299,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 48.2451,
+"y": 56.2734,
+"width": 5.9068,
+"height": 4.9699,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 67.9499,
+"y": 59.8499,
+"width": 4.6735,
+"height": 7.3504,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.074,
+"y": 58.8973,
+"width": 11.1347,
+"height": 8.4469,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 60.5224,
+"y": 57.4369,
+"width": 2.1651,
+"height": 2.5883,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 57.5371,
+"y": 57.3961,
+"width": 2.9508,
+"height": 2.5391,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 68.9716,
+"y": 57.3384,
+"width": 3.3997,
+"height": 3.8019,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h27m56s672_png.rf.b6a61ba390d3150134ef16566d910a22.jpg",
+"bild": "vlcsnap-2023-09-13-11h27m56s672_png.rf.b6a61ba390d3150134ef16566d910a22.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:29:04.155758Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 26.7891,
+"y": 1.8537,
+"width": 17.9719,
+"height": 16.2107,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h47m05s169_png.rf.e447fa86e4c6f77a9cb5f722f682c115.jpg",
+"bild": "vlcsnap-2023-08-31-10h47m05s169_png.rf.e447fa86e4c6f77a9cb5f722f682c115.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:29:10.721251Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 36.2017,
+"y": 0.3018,
+"width": 29.7742,
+"height": 38.3413,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h18m03s269_png.rf.cbdedc74cf92af97ee0c9772b9b14623.jpg",
+"bild": "vlcsnap-2023-09-13-13h18m03s269_png.rf.cbdedc74cf92af97ee0c9772b9b14623.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:29:37.485983Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 62.5318,
+"y": 38.0009,
+"width": 10.3559,
+"height": 10.0161,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 45.9277,
+"y": 40.4543,
+"width": 1.9979,
+"height": 7.5641,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg",
+"bild": "vlcsnap-2023-09-27-11h46m12s564_png.rf.32824383e48ec5c64452f18133827df6.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:31:25.926389Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 2.4877,
+"y": 22.4026,
+"width": 13.9515,
+"height": 25.1803,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.9744,
+"y": 14.2139,
+"width": 4.6748,
+"height": 5.281,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 64.1467,
+"y": 13.1318,
+"width": 9.0865,
+"height": 8.5629,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 81.0457,
+"y": 14.2041,
+"width": 3.9154,
+"height": 5.1809,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 78.8513,
+"y": 29.7011,
+"width": 20.4726,
+"height": 30.7435,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 74.6803,
+"y": 25.5754,
+"width": 8.4399,
+"height": 17.1355,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.0665,
+"y": 12.2762,
+"width": 5.1151,
+"height": 4.6036,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_081058_0.MF42LeftRear_1034.png",
+"bild": "L963V1480_20250627_081058_0.MF42LeftRear_1034.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:31:33.745219Z",
+"result": []
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_070226_0.MF4LeftRear_42.png",
+"bild": "L963V1480_20250627_070226_0.MF4LeftRear_42.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:31:38.374611Z",
+"result": []
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h51m09s155_png.rf.ef2e517173996d226e28e98193e7eaec.jpg",
+"bild": "vlcsnap-2023-09-13-13h51m09s155_png.rf.ef2e517173996d226e28e98193e7eaec.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:31:53.621560Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 19.1698,
+"y": 9.0862,
+"width": 18.6251,
+"height": 18.4866,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h32m48s218_png.rf.4bdc2d31ad31b8e7bc97eafe243f2e19.jpg",
+"bild": "vlcsnap-2023-09-27-11h32m48s218_png.rf.4bdc2d31ad31b8e7bc97eafe243f2e19.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:32:28.659136Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 25.5548,
+"y": 0.0369,
+"width": 30.0596,
+"height": 21.1984,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.0447,
+"y": 9.812,
+"width": 30.2025,
+"height": 41.0338,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 21.4834,
+"y": 24.5524,
+"width": 29.6675,
+"height": 38.1074,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h38m09s779_png.rf.192561ef0faab00df2899c9a742bc738.jpg",
+"bild": "vlcsnap-2023-09-13-13h38m09s779_png.rf.192561ef0faab00df2899c9a742bc738.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:32:40.985011Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 2.8133,
+"y": 32.9923,
+"width": 13.2992,
+"height": 10.4859,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h45m17s765_png.rf.3e653730af54117e48063116a2857152.jpg",
+"bild": "vlcsnap-2023-08-31-10h45m17s765_png.rf.3e653730af54117e48063116a2857152.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:32:47.828456Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 48.675,
+"width": 19.9937,
+"height": 14.3283,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_071824_0.MF4LeftFront_343.png",
+"bild": "L963V1480_20250627_071824_0.MF4LeftFront_343.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:35:06.484346Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.0043,
+"y": 59.5753,
+"width": 20.039,
+"height": 39.9578,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 40.625,
+"y": 0,
+"width": 5,
+"height": 3.4375,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h44m49s641_png.rf.e32e51ad49191fcdd57af155f0823abb.jpg",
+"bild": "vlcsnap-2023-09-27-10h44m49s641_png.rf.e32e51ad49191fcdd57af155f0823abb.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:35:13.671775Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 6.1087,
+"y": 2.8432,
+"width": 73.1693,
+"height": 96.9583,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_075929_0.MF4LeftFront_827.png",
+"bild": "L963V1480_20250627_075929_0.MF4LeftFront_827.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:46:26.511428Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 54.7261,
+"y": 6.3715,
+"width": 8.1416,
+"height": 10.41,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 1.9075,
+"y": 13.8366,
+"width": 44.019,
+"height": 45.3211,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 26.9789,
+"y": 5.1935,
+"width": 2.344,
+"height": 4.0445,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.5527,
+"y": 3.2172,
+"width": 1.8384,
+"height": 4.7339,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.0514,
+"y": 5.4233,
+"width": 2.0682,
+"height": 2.5738,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.5972,
+"y": 2.6657,
+"width": 1.7925,
+"height": 4.2743,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg",
+"bild": "vlcsnap-2023-08-29-13h38m07s145_png.rf.119f02f6f8862be25766d05475ec2d0d.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:37:05.174482Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 72.1807,
+"y": 3.9123,
+"width": 7.6563,
+"height": 4.8619,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 71.5625,
+"y": 0,
+"width": 9.375,
+"height": 4.6871,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 93.75,
+"y": 8.4373,
+"width": 6.25,
+"height": 6.5625,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg",
+"bild": "vlcsnap-2023-09-13-13h34m04s919_png.rf.82526c051619fe2544eb76a7a083e536.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:42:59.595084Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.9345,
+"y": 44.5889,
+"width": 10.3346,
+"height": 6.5312,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 11.2796,
+"y": 44.0623,
+"width": 6.934,
+"height": 5.601,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.3144,
+"y": 44.7986,
+"width": 6.1703,
+"height": 5.3045,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.4103,
+"y": 45.0036,
+"width": 6.4206,
+"height": 5.5224,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 43.7618,
+"y": 43.1687,
+"width": 3.2687,
+"height": 2.7142,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.4138,
+"y": 43.2054,
+"width": 2.284,
+"height": 2.7606,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 37.9191,
+"y": 44.1269,
+"width": 3.7149,
+"height": 3.2478,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.3397,
+"y": 43.4136,
+"width": 2.2731,
+"height": 2.4109,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-10h23m02s967_png.rf.7d5eef1b8ff520fda9a5d10a93bdaf05.jpg",
+"bild": "vlcsnap-2023-09-27-10h23m02s967_png.rf.7d5eef1b8ff520fda9a5d10a93bdaf05.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:42:09.542886Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 18.9318,
+"y": 55.1297,
+"width": 6.7887,
+"height": 6.4277,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.9953,
+"y": 47.7393,
+"width": 2.1194,
+"height": 3.921,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h45m23s693_png.rf.73028b6660ecaa4b61c22b00547cc8aa.jpg",
+"bild": "vlcsnap-2023-08-31-10h45m23s693_png.rf.73028b6660ecaa4b61c22b00547cc8aa.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:41:59.917796Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 1.5345,
+"y": 57.5448,
+"width": 18.4143,
+"height": 14.0665,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h07m45s095_png.rf.56590445fe0261f3b30548d5c9d44930.jpg",
+"bild": "vlcsnap-2023-08-31-11h07m45s095_png.rf.56590445fe0261f3b30548d5c9d44930.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:41:53.379129Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 13.0164,
+"y": 33.1666,
+"width": 26.4739,
+"height": 23.0411,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_082921_0.MF42LeftRear_1124.png",
+"bild": "L963V1480_20250627_082921_0.MF42LeftRear_1124.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:41:50.263372Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 87.6641,
+"y": 0.9548,
+"width": 12.2682,
+"height": 11.8071,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 63.1714,
+"y": 5.8824,
+"width": 14.578,
+"height": 39.1304,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-12h54m52s433_png.rf.2471c657bbddb6d658ef4ba2304af206.jpg",
+"bild": "vlcsnap-2023-09-27-12h54m52s433_png.rf.2471c657bbddb6d658ef4ba2304af206.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:41:27.487415Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 89.0026,
+"y": 17.6471,
+"width": 8.6957,
+"height": 22.7621,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 82.6087,
+"y": 12.7877,
+"width": 9.2072,
+"height": 20.9719,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h10m02s076_png.rf.6d4cd3030b94faa4d5cef3ffbffe6084.jpg",
+"bild": "vlcsnap-2023-08-31-11h10m02s076_png.rf.6d4cd3030b94faa4d5cef3ffbffe6084.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:41:00.634949Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.4714,
+"y": 1.8854,
+"width": 33.8574,
+"height": 27.8849,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h30m11s976_png.rf.b45287e424bad9b1de0e3e4fb6ef2572.jpg",
+"bild": "vlcsnap-2023-09-13-11h30m11s976_png.rf.b45287e424bad9b1de0e3e4fb6ef2572.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:40:52.861886Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 24.6043,
+"y": 31.0264,
+"width": 8.5653,
+"height": 37.1962,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h33m44s376_png.rf.06a6a338e01a6d7a250cbbcb0e686562.jpg",
+"bild": "vlcsnap-2023-09-13-11h33m44s376_png.rf.06a6a338e01a6d7a250cbbcb0e686562.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:40:47.961626Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 74.0835,
+"y": 41.1257,
+"width": 17.8153,
+"height": 16.5382,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 42.9668,
+"y": 44.757,
+"width": 5.6266,
+"height": 22.2506,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h44m33s988_png.rf.2e642a0e7f6ab725b0f0000de64b2c24.jpg",
+"bild": "vlcsnap-2023-09-27-11h44m33s988_png.rf.2e642a0e7f6ab725b0f0000de64b2c24.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:40:35.889582Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.8338,
+"y": 52.4785,
+"width": 8.4716,
+"height": 10.239,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 63.6116,
+"y": 49.0493,
+"width": 1.4266,
+"height": 2.0787,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_092928_0.MF4LeftFront_1416.png",
+"bild": "L963V1480_20250627_092928_0.MF4LeftFront_1416.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:40:25.096443Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.7899,
+"y": 13.7712,
+"width": 16.7249,
+"height": 16.0497,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 37.9343,
+"y": 0,
+"width": 2.6121,
+"height": 1.5995,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.7284,
+"y": 0,
+"width": 7.6115,
+"height": 3.3132,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.2822,
+"y": 1.4327,
+"width": 2.3282,
+"height": 1.5223,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg",
+"bild": "vlcsnap-2023-09-13-13h49m32s122_png.rf.b60297af3eb009400d8ab37c5a9abb5c.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:39:28.108131Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.932,
+"y": 12.4902,
+"width": 8.0222,
+"height": 5.2105,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 21.3908,
+"y": 15.1545,
+"width": 5.0604,
+"height": 5.1626,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 27.36,
+"y": 13.3139,
+"width": 5.7405,
+"height": 5.244,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.6401,
+"y": 15.413,
+"width": 6.5107,
+"height": 6.8117,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.2853,
+"y": 10.3061,
+"width": 4.0297,
+"height": 3.7813,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.9065,
+"y": 25.2908,
+"width": 25.0082,
+"height": 28.9929,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg",
+"bild": "vlcsnap-2023-09-13-13h48m34s990_png.rf.71f49cfc593baef43cb94f73c5c2f6b8.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:39:02.491372Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 21.4918,
+"y": 15.0603,
+"width": 4.7925,
+"height": 4.9443,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.1176,
+"y": 15.6349,
+"width": 5.7027,
+"height": 6.4851,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 26.6562,
+"y": 13.7626,
+"width": 6.0649,
+"height": 4.9531,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.0705,
+"y": 12.8821,
+"width": 10.0089,
+"height": 5.1336,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 40.8327,
+"y": 11.0846,
+"width": 3.4242,
+"height": 3.0447,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.9402,
+"y": 38.7263,
+"width": 7.8182,
+"height": 27.4341,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg",
+"bild": "vlcsnap-2023-09-27-12h56m11s701_png.rf.cd7a32054e7cec7606c6bdf638924524.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:38:06.632298Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.2381,
+"y": 32.891,
+"width": 3.6566,
+"height": 6.5674,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.8909,
+"y": 34.3827,
+"width": 5.2078,
+"height": 3.7134,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.9295,
+"y": 31.7355,
+"width": 12.1908,
+"height": 11.146,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 46.8746,
+"y": 33.322,
+"width": 1.3247,
+"height": 1.3776,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h09m37s265_png.rf.55dfab892ba30c3e701d3380d7916e6a.jpg",
+"bild": "vlcsnap-2023-08-31-11h09m37s265_png.rf.55dfab892ba30c3e701d3380d7916e6a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:37:53.986394Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 1.7903,
+"y": 49.6164,
+"width": 18.1586,
+"height": 14.0665,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h10m53s429_png.rf.b37131da8f19a05fe77bcab64cc94b86.jpg",
+"bild": "vlcsnap-2023-08-31-11h10m53s429_png.rf.b37131da8f19a05fe77bcab64cc94b86.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:37:43.741341Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 29.8955,
+"y": 15.1833,
+"width": 30.8991,
+"height": 37.6003,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h11m38s699_png.rf.15865edc9087afda6a7dff86a202fd26.jpg",
+"bild": "vlcsnap-2023-08-31-11h11m38s699_png.rf.15865edc9087afda6a7dff86a202fd26.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:37:40.049149Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 10.6503,
+"y": 30.2026,
+"width": 26.105,
+"height": 21.2183,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h29m30s404_png.rf.617f6205ad19782c5c0e75b30466e974.jpg",
+"bild": "vlcsnap-2023-09-27-11h29m30s404_png.rf.617f6205ad19782c5c0e75b30466e974.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T17:09:23.399877Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.7614,
+"y": 0.555,
+"width": 44.6808,
+"height": 64.9272,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h27m02s395_png.rf.3601a25b728e471dc87e61a8701c41b1.jpg",
+"bild": "vlcsnap-2023-09-13-11h27m02s395_png.rf.3601a25b728e471dc87e61a8701c41b1.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:36:57.061654Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.7458,
+"y": 32.2916,
+"width": 8.8863,
+"height": 33.7649,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_094058_0.MF42LFrontNear_1660.png",
+"bild": "L963V1480_20250627_094058_0.MF42LFrontNear_1660.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:36:51.391665Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.4706,
+"y": 5.2045,
+"width": 15.3808,
+"height": 23.4025,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h12m01s662_png.rf.a6180de33c3e8d17124a45ce8ade9403.jpg",
+"bild": "vlcsnap-2023-08-29-13h12m01s662_png.rf.a6180de33c3e8d17124a45ce8ade9403.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:36:23.604323Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.8134,
+"y": 44.4433,
+"width": 11.1145,
+"height": 14.3418,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h56m56s898_png.rf.b329d88dc6f923bff4d85e077c3a2775.jpg",
+"bild": "vlcsnap-2023-09-27-11h56m56s898_png.rf.b329d88dc6f923bff4d85e077c3a2775.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:30:03.540845Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 47.8789,
+"y": 0.0335,
+"width": 18.3338,
+"height": 41.179,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg",
+"bild": "vlcsnap-2023-09-13-13h34m19s420_png.rf.72f7770c19e9a05fa647ae67857a5da7.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:29:41.489319Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 27.3734,
+"y": 44.3408,
+"width": 5.2791,
+"height": 5.0714,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 21.3276,
+"y": 44.2319,
+"width": 5.5794,
+"height": 5.1038,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 35.0742,
+"y": 43.5087,
+"width": 8.1368,
+"height": 6.454,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.1535,
+"y": 43.342,
+"width": 6.884,
+"height": 5.9136,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 46.7904,
+"y": 41.9643,
+"width": 2.7501,
+"height": 2.4009,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 45.0981,
+"y": 41.9865,
+"width": 2.6683,
+"height": 2.1628,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.399,
+"y": 42.8656,
+"width": 3.5586,
+"height": 3.8179,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 51.8701,
+"y": 41.8739,
+"width": 2.83,
+"height": 2.4738,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 49.1831,
+"y": 41.7946,
+"width": 2.7783,
+"height": 2.4648,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 68.9499,
+"y": 48.3022,
+"width": 7.0163,
+"height": 34.6739,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 54.0466,
+"y": 41.5268,
+"width": 3.4639,
+"height": 2.8625,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_080406_0.MF42LFrontNear_918.png",
+"bild": "L963V1480_20250627_080406_0.MF42LFrontNear_918.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:29:19.161321Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 34.8046,
+"y": 0.0033,
+"width": 25.8192,
+"height": 45.6676,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.3643,
+"y": 0.0,
+"width": 12.8253,
+"height": 6.5056,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h32m05s624_png.rf.ee87d1aca8031c9e75199f09fa4334c1.jpg",
+"bild": "vlcsnap-2023-09-13-11h32m05s624_png.rf.ee87d1aca8031c9e75199f09fa4334c1.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:58.184744Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 31.1272,
+"y": 2.1035,
+"width": 16.1758,
+"height": 14.9637,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h35m24s478_png.rf.f479c13ce45a587f15dc3cfa208f6ef9.jpg",
+"bild": "vlcsnap-2023-09-27-11h35m24s478_png.rf.f479c13ce45a587f15dc3cfa208f6ef9.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:50.362822Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 39.4052,
+"y": 15.7993,
+"width": 23.0483,
+"height": 45.3532,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h22m06s249_png.rf.b7b5acd958d5010349be006e6144d89a.jpg",
+"bild": "vlcsnap-2023-09-13-11h22m06s249_png.rf.b7b5acd958d5010349be006e6144d89a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:23.817857Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 83.6959,
+"y": 30.0844,
+"width": 5.3186,
+"height": 30.7385,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-11h15m13s543_png.rf.8d3f3b4c947e5a030376fd6aeeff0db2.jpg",
+"bild": "vlcsnap-2023-08-31-11h15m13s543_png.rf.8d3f3b4c947e5a030376fd6aeeff0db2.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:19.022161Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.1859,
+"y": 28.9963,
+"width": 16.3569,
+"height": 14.4981,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h26m28s088_png.rf.9808968b475b86d98a7d01dbde9a25fa.jpg",
+"bild": "vlcsnap-2023-08-31-10h26m28s088_png.rf.9808968b475b86d98a7d01dbde9a25fa.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:09.564984Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 84.9002,
+"y": 22.3514,
+"width": 12.9176,
+"height": 14.0559,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.4233,
+"y": 30.6409,
+"width": 19.7699,
+"height": 35.5189,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-12h56m42s956_png.rf.48c10fab145af5d61a2484f04a9ebba0.jpg",
+"bild": "vlcsnap-2023-09-27-12h56m42s956_png.rf.48c10fab145af5d61a2484f04a9ebba0.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:28:02.887983Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 4.0546,
+"y": 29.959,
+"width": 21.3755,
+"height": 16.357,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 25.1023,
+"y": 34.8969,
+"width": 5.9222,
+"height": 4.3148,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h17m05s859_png.rf.34b5d0c64c6012fed582cbd8e849fbc4.jpg",
+"bild": "vlcsnap-2023-09-13-11h17m05s859_png.rf.34b5d0c64c6012fed582cbd8e849fbc4.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:27:19.523315Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 91.1141,
+"y": 33.197,
+"width": 6.637,
+"height": 24.2083,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h43m49s984_png.rf.506f629b52fe5f1615902df08facdefc.jpg",
+"bild": "vlcsnap-2023-08-29-13h43m49s984_png.rf.506f629b52fe5f1615902df08facdefc.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:27:07.586520Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 37.9182,
+"y": 30.1115,
+"width": 20.8178,
+"height": 21.5613,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h39m10s062_png.rf.dd370d5428e936a562240aa149519e41.jpg",
+"bild": "vlcsnap-2023-08-29-13h39m10s062_png.rf.dd370d5428e936a562240aa149519e41.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:26:55.397258Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 13.6038,
+"y": 10.2372,
+"width": 23.9752,
+"height": 18.2315,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.8606,
+"y": 2.2451,
+"width": 7.2174,
+"height": 2.7265,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_083138_0.MF4LFrontNear_1184.png",
+"bild": "L963V1480_20250627_083138_0.MF4LFrontNear_1184.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:20:45.612157Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 16.5068,
+"y": 0.36,
+"width": 19.4828,
+"height": 27.2499,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg",
+"bild": "vlcsnap-2023-09-13-13h49m02s950_png.rf.588d3dbf35c530feccc177aa3fe18ea2.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:20:14.135409Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 22.2471,
+"y": 15.3684,
+"width": 4.8776,
+"height": 5.1461,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 34.0222,
+"y": 13.4874,
+"width": 10.0756,
+"height": 5.1975,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 27.6227,
+"y": 14.4098,
+"width": 4.9099,
+"height": 5.0072,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.7465,
+"y": 15.4855,
+"width": 6.4235,
+"height": 7.0356,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 42.4951,
+"y": 11.5816,
+"width": 2.5692,
+"height": 3.5849,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 95.6329,
+"y": 33.097,
+"width": 4.3549,
+"height": 24.3873,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h18m06s659_png.rf.5cc1db76625d5bfefdc5a6bf65f08f6f.jpg",
+"bild": "vlcsnap-2023-09-13-11h18m06s659_png.rf.5cc1db76625d5bfefdc5a6bf65f08f6f.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T15:43:08.577344Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 23.3758,
+"y": 3.5987,
+"width": 20.2361,
+"height": 26.2745,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h38m23s248_png.rf.d455c24bd24413dd4959155b29cf390a.jpg",
+"bild": "vlcsnap-2023-09-13-13h38m23s248_png.rf.d455c24bd24413dd4959155b29cf390a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:19:26.818595Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 11.5981,
+"y": 39.9035,
+"width": 17.6596,
+"height": 14.1284,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 4.0961,
+"y": 25.8191,
+"width": 2.39,
+"height": 2.9874,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 3.4527,
+"y": 29.358,
+"width": 1.5627,
+"height": 2.5278,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_083138_0.MF4LeftFront_1164.png",
+"bild": "L963V1480_20250627_083138_0.MF4LeftFront_1164.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:18:52.671993Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 44.0233,
+"y": 4.4925,
+"width": 10.2152,
+"height": 11.2342,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 34.5387,
+"y": 12.4109,
+"width": 19.367,
+"height": 22.8921,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.5923,
+"y": 11.2332,
+"width": 3.5318,
+"height": 4.0248,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0.1472,
+"y": 43.8811,
+"width": 47.5296,
+"height": 55.2166,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 56.9191,
+"y": 3.9032,
+"width": 3.7283,
+"height": 8.078,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 17.3212,
+"y": 10.4859,
+"width": 2.7186,
+"height": 3.0293,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 19.496,
+"y": 9.4762,
+"width": 3.6506,
+"height": 2.8739,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 4.5094,
+"y": 17.9316,
+"width": 3.9258,
+"height": 3.5545,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 7.7986,
+"y": 15.8625,
+"width": 3.1831,
+"height": 3.2362,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 10.8226,
+"y": 14.4301,
+"width": 2.8118,
+"height": 3.077,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 22.5471,
+"y": 8.4353,
+"width": 3.077,
+"height": 2.3343,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 30.3988,
+"y": 5.3052,
+"width": 2.2282,
+"height": 1.8568,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 24.9875,
+"y": 7.6925,
+"width": 2.2282,
+"height": 2.2812,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h47m25s273_png.rf.ca2c684cdef9cf6f47c24c8167644668.jpg",
+"bild": "vlcsnap-2023-08-29-13h47m25s273_png.rf.ca2c684cdef9cf6f47c24c8167644668.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:16:41.734392Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 5.0455,
+"y": 32.5555,
+"width": 7.9194,
+"height": 7.3183,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-11h30m42s821_png.rf.ddbebe76a78a33182a252c0d2a145f1c.jpg",
+"bild": "vlcsnap-2023-09-13-11h30m42s821_png.rf.ddbebe76a78a33182a252c0d2a145f1c.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:16:25.538161Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 91.8461,
+"y": 36.9154,
+"width": 5.9319,
+"height": 25.6406,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg",
+"bild": "vlcsnap-2023-08-29-13h45m13s277_png.rf.51ca7675e98bf01aa2de5845c27b9e39.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:16:11.931015Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 86.3405,
+"y": 22.1483,
+"width": 13.6595,
+"height": 14.01,
+"rotation": 0,
+"rectanglelabels": [
+"Van"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 9.2064,
+"y": 44.4457,
+"width": 5.5702,
+"height": 19.0418,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg",
+"bild": "vlcsnap-2023-09-27-11h32m43s961_png.rf.7ec418942c014953607d29332ea3f92a.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:15:37.925897Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 24.7146,
+"y": 0,
+"width": 31.926,
+"height": 23.0172,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 0,
+"y": 14.5923,
+"width": 28.187,
+"height": 42.7382,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 1.3652,
+"y": 57.6792,
+"width": 38.5666,
+"height": 42.1502,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 10.5714,
+"y": 9.5741,
+"width": 4.1887,
+"height": 5.5849,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 8.1779,
+"y": 14.1617,
+"width": 1.7952,
+"height": 0.7978,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 14.5607,
+"y": 6.5822,
+"width": 3.3908,
+"height": 5.7844,
+"rotation": 0,
+"rectanglelabels": [
+"Motorcycle"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-08-31-10h27m34s157_png.rf.70a2cf3e825d025991b1b0589076ff27.jpg",
+"bild": "vlcsnap-2023-08-31-10h27m34s157_png.rf.70a2cf3e825d025991b1b0589076ff27.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:11:39.074355Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 26.2754,
+"y": 4.3542,
+"width": 16.4201,
+"height": 24.8654,
+"rotation": 0,
+"rectanglelabels": [
+"Cyclist"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg",
+"bild": "vlcsnap-2023-09-13-13h36m12s896_png.rf.a68e9c83932cc946d3282bc78e305540.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:10:02.491202Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 20.5817,
+"y": 15.3838,
+"width": 4.8717,
+"height": 4.9463,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 33.0919,
+"y": 12.7111,
+"width": 10.5766,
+"height": 5.3718,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 25.2892,
+"y": 13.9804,
+"width": 6.8409,
+"height": 5.0837,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.1252,
+"y": 15.4395,
+"width": 6.0806,
+"height": 6.5871,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 66.923,
+"y": 24.5176,
+"width": 7.7897,
+"height": 29.2653,
+"rotation": 0,
+"rectanglelabels": [
+"Pedestrian"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.5397,
+"y": 10.7165,
+"width": 2.8648,
+"height": 3.2892,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg",
+"bild": "frame_2_png.rf.57b7715a524d7c451c845215dfc12580.jpg"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:11:29.785001Z",
+"result": [
+{
+"type": "rectanglelabels",
+"value": {
+"x": 41.2602,
+"y": 34.5082,
+"width": 8.3319,
+"height": 16.8966,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 15.8521,
+"y": 42.3747,
+"width": 4.029,
+"height": 3.4776,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 2.3302,
+"y": 38.1285,
+"width": 16.3114,
+"height": 5.2152,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 75.2322,
+"y": 38.3504,
+"width": 9.5427,
+"height": 12.9826,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 82.7777,
+"y": 34.5777,
+"width": 9.2098,
+"height": 9.9866,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 83.3325,
+"y": 45.563,
+"width": 9.2098,
+"height": 13.4264,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 92.0985,
+"y": 32.3585,
+"width": 6.4358,
+"height": 13.2045,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 93.319,
+"y": 48.0041,
+"width": 3.9946,
+"height": 12.2058,
+"rotation": 0,
+"rectanglelabels": [
+"Car"
+]
+}
+},
+{
+"type": "rectanglelabels",
+"value": {
+"x": 81.57,
+"y": 32.0819,
+"width": 17.4061,
+"height": 28.6689,
+"rotation": 0,
+"rectanglelabels": [
+"Truck"
+]
+}
+}
+]
+}
+]
+},
+{
+"data": {
+"image": "images/L963V1480_20250627_075020_0.MF42LeftRear_799.png",
+"bild": "L963V1480_20250627_075020_0.MF42LeftRear_799.png"
+},
+"annotations": [
+{
+"was_cancelled": false,
+"created_at": "2026-12-23T16:05:06.764205Z",
+"result": []
+}
+]
+}
+]

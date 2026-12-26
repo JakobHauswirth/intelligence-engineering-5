@@ -1,0 +1,9 @@
+,alte Aufteilung,alte Aufteilung,alte Aufteilung,neue Aufteilung,neue Aufteilung,neue Aufteilung
+,train,val,test,train,val,test
+Bus,0,0,6,3,0,3
+Car,313,8,302,423,81,119
+Cyclist,87,0,11,80,1,17
+Motorcycle,1,0,77,46,2,30
+Pedestrian,94,0,44,72,3,63
+Truck,40,1,92,92,28,13
+Van,72,5,65,84,9,49
