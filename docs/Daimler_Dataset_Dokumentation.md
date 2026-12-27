@@ -1,7 +1,7 @@
 # Dokumentation: Daimler Truck – Object Detection
 
 **Projekt:** Intelligence Engineering – Objekterkennung für Fahrerassistenzsysteme  
-**Stand:** 19.12.2026
+**Stand:** 27.12.2026
 
 ## 1. Ausgangslage
 
@@ -133,62 +133,85 @@ Die Bilder sind Standbilder aus Videosequenzen. 97 von 281 Video-Standbildern li
 
 ## 8. Experiment-Tracking
 
-**Bearbeitung:** 11.12.2026
+**Bearbeitung:** 11.12.–16.12.2026
 
-**Vorgehen:** Ein gemeinsames Tracking-Modul protokolliert je Trainingslauf in MLflow Parameter, Datensatzversion (DVC-Hash), Metriken (Precision, Recall, mAP50, mAP50-95, Trainingszeit) und Artefakte (Trainingsdiagramme, Confusion Matrix, `best.pt`). Verglichen werden:
+**Vorgehen:** Ein gemeinsames Tracking-Modul protokolliert je Trainingslauf in MLflow Parameter, Datensatzversion (DVC-Hash), Metriken und Artefakte (Trainingsdiagramme, Confusion Matrix, `best.pt`). Alle Experimente verwenden YOLOv8n mit COCO-Gewichten, dieselben Einstellungen (höchstens 50 Epochen) und dieselben 20 manuell annotierten Validierungsbilder. Angegeben ist der Mittelwert über zwei Seeds. P wird mit auf COCO abgebildeten Klassen bewertet und dient nur als Referenz.
 
-| Experiment | Training | Validierung |
-|---|---|---|
-| A – Baseline | 102 manuell annotierte Bilder | 20 manuell annotierte Bilder |
-| B – Auto-Labels | A + 177 korrigierte Pseudo-Labels | dieselben 20 Bilder |
+| Experiment | Trainingsbilder | Precision | Recall | mAP50 | mAP50-95 | Zeit (min) |
+|---|---:|---:|---:|---:|---:|---:|
+| P – vortrainiert, ohne Nachtraining | – | 0,546 | 0,341 | 0,367 | 0,224 | – |
+| A – manuelle Labels | 102 | 0,956 | 0,684 | 0,744 | 0,507 | 1,6 |
+| B – A + korrigierte Pseudo-Labels | 279 | 0,945 | 0,764 | 0,802 | **0,592** | 4,3 |
+| C – B + stärkere Augmentation | 279 | 0,948 | 0,776 | 0,791 | 0,536 | 4,5 |
+| R – B + Wiederholung seltener Klassen | 279 | 0,969 | 0,762 | 0,777 | 0,584 | 4,7 |
 
-Beide Experimente verwenden YOLOv8n mit COCO-Gewichten, Bildgröße 640 und bis zu 100 Epochen mit Early Stopping. Der KITTI-Modellvergleich aus Abschnitt 5 wird ebenfalls mit MLflow erfasst.
+**Ergebnis:**
+- **Pseudo-Labels verbessern das Modell** (B gegenüber A: +0,084 mAP50-95). Der Gewinn entsteht vor allem durch den höheren Recall (+0,080) und liegt über der Streuung zwischen den Seeds (höchstens ±0,034).
+- **Stärkere Augmentation und Rebalancing bringen keinen Gewinn** (−0,056 bzw. −0,008 mAP50-95 gegenüber B).
+- **Produktionskandidat** ist Experiment B, registriert in der MLflow-Modellverwaltung.
+- **Data Leakage liegt vor:** 17 der 20 Validierungsbilder haben ein nahezu identisches Bild im Training. Die absoluten Werte sind daher zu optimistisch, und der Vergleich beruht auf nur 20 Bildern. In Abschnitt 9 wird deshalb nach Fahrten statt zufällig aufgeteilt.
 
-**Begründung:** Identische Einstellungen und ein identisches, ausschließlich manuell annotiertes Validierungsset stellen sicher, dass sich die Experimente nur in den Trainingsdaten unterscheiden. Die Aufteilung wird mit festem Seed aus `meta.csv` erzeugt, sodass der versionierte Datensatz unverändert bleibt.
-
-**Stand:** Tracking-Infrastruktur implementiert, Trainingsläufe ausstehend.
+**Begründung:** Identische Einstellungen und ein identisches Validierungsset stellen sicher, dass sich die Experimente nur in der untersuchten Größe unterscheiden. Die Aufteilung wird mit festem Seed aus `meta.csv` erzeugt, sodass der versionierte Datensatz unverändert bleibt. Details in `notebooks/04_mlflow_experiment_tracking.ipynb`.
 
 ## 9. Experiment D: größerer Datensatz (Task D1)
 
-**Bearbeitung:** 18.12.–19.12.2026
+**Bearbeitung:** 18.12.–19.12.2026 (erste Fassung), 22.12.–26.12.2026 (weitere Prüfung, neue Aufteilung)
 
 **Vorgehen:**
-1. **Sichtung** der bereitgestellten, ungelabelten Datensätze DT V2 (2.964 Bilder) und DT V3 (1.130 Bilder), jeweils 320 × 320 Pixel. V2 enthält jedes der 988 Ausgangsbilder dreifach als augmentierte Kopie und stammt von denselben Aufnahmetagen wie der Datensatz aus Abschnitt 6 (29.08.–27.09.2023). V3 umfasst 49 Aufnahmezeitpunkte eines Fahrzeugs an einem Tag mit je sechs Kameraansichten.
-2. **Erzeugung der Annotationen** mit einem Lehrermodell: YOLOv8s (COCO-Gewichte), nachtrainiert auf den geprüften Bildern aus Abschnitt 7, und zwar nur auf denen der Trainingstage (239 Bilder). Bewertet wurde es an den 60 Bildern der Validierungs- und Testtage. Anschließend Vorannotation aller 4.094 Bilder (Konfidenzschwelle 0,25), Ergebnis: 9.145 Boxen.
-3. **Prüfung** einer nach Split und Quelle geschichteten Stichprobe von 48 Bildern in Label Studio. Die korrigierten Labels ersetzen die Vorschläge.
-4. **Aufteilung:** V2 nach Aufnahmetagen (12.09.2023 → Validierung, 27.09.2023 → Test, übrige Tage → Training). V3 nach Aufnahmezeitpunkten, wobei Zeitpunkte im Abstand von bis zu 60 s eine Gruppe bilden. Alle Kopien und Kameraansichten einer Szene liegen im selben Split.
-5. **Versionierung** von `data/daimler_large/` mit DVC, einschließlich `meta.csv` (Quelle, Gruppe, Split, Label-Status je Bild) und Label-Studio-Export. Details in `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb`.
+1. **Sichtung** der bereitgestellten, ungelabelten Datensätze DT V2 (2.964 Bilder) und DT V3 (1.130 Bilder), jeweils 320 × 320 Pixel. V2 enthält jedes der 988 Ausgangsbilder dreifach als augmentierte Kopie. V3 umfasst 49 Aufnahmezeitpunkte eines Fahrzeugs an einem Tag mit je sechs Kameraansichten.
+2. **Vorannotation** aller 4.094 Bilder mit einem Lehrermodell: YOLOv8s (COCO-Gewichte), nachtrainiert auf 239 geprüften Bildern aus Abschnitt 7 (Konfidenzschwelle 0,25). Auf 60 nicht zum Training verwendeten Bildern erreicht es mAP50-95 = 0,21.
+3. **Manuelle Prüfung** von 443 Bildern in Label Studio in drei Runden: 48 Bilder als geschichtete Stichprobe, 300 Bilder mit Schwerpunkt auf seltenen Klassen im Training und 95 Straßenszenen. Bei einer anschließenden Durchsicht wurden 28 Bilder mit uneinheitlichen oder fehlenden Boxen korrigiert.
+4. **Übertragung** der geprüften Labels auf 653 augmentierte Kopien derselben Bilder. Die Verzerrung zwischen zwei Kopien wird über gemeinsame Bildmerkmale (SIFT) als affine Abbildung geschätzt und auf die Boxen angewendet.
+5. **Aufteilung nach Fahrten** und Versionierung von `data/daimler_large/` mit DVC. `meta.csv` enthält je Bild Quelle, Fahrt, Split und Label-Status (*geprüft*, *übertragen*, *Vorschlag*).
 
-| Split | V2 | V3 | Gesamt | Anteil |
-|---|---:|---:|---:|---:|
-| Training | 2.064 | 789 | 2.853 | 69,7 % |
-| Validierung | 435 | 173 | 608 | 14,9 % |
-| Test | 465 | 168 | 633 | 15,5 % |
+Details in `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb` (Aufbau) und `notebooks/07b_d1_neue_aufteilung.ipynb` (Prüfung und neue Aufteilung).
 
-Validierungs- und Testset sind damit für alle weiteren Experimente festgelegt.
-
-**Ergebnis der Prüfung** (124 Vorschläge, 48 Bilder):
+**Qualität der Vorschläge** (300 Bilder der zweiten Runde, 833 Vorschläge, Stand vor der abschließenden Durchsicht):
 
 | Status | Boxen | Anteil an Vorschlägen |
 |---|---:|---:|
-| unverändert übernommen | 79 | 64 % |
-| gelöscht (Fehlalarm) | 29 | 23 % |
-| Klasse geändert | 14 | 11 % |
-| Position angepasst | 2 | 2 % |
-| ergänzt (übersehen) | 49 | – |
+| übernommen oder nur in der Position angepasst | 409 | 49 % |
+| gelöscht (Fehlalarm) | 334 | 40 % |
+| Klasse geändert | 90 | 11 % |
+| ergänzt (übersehen) | 233 | – |
 
-Rund ein Drittel der tatsächlich vorhandenen Objekte (49 von 144) wurde nicht erkannt, vor allem Pkw (27) und Lkw (14). 9 der 14 Klassenkorrekturen betreffen die Verwechslung von Car und Van, 4 weitere die Korrektur zu Truck. Auf den unbekannten Tagen erreicht das Lehrermodell mAP50-95 = 0,21 (Precision 0,56, Recall 0,43). Das beste Ergebnis lag bereits nach der ersten Epoche vor, danach verschlechterte sich das Modell. Das deutet auf Überanpassung an die wenigen Trainingstage hin. Für die ungeprüften Trainingslabels ist eine vergleichbare Fehlerquote anzunehmen.
+Das Lehrermodell übersah 32 % der Objekte (233 von 732). Ungeprüfte Vorschläge sind damit weder als Trainings- noch als Testgrundlage zuverlässig.
 
-**Leakage-Prüfung** (Bild-Hash, Abstand ≤ 20 zum ähnlichsten Trainingsbild): Im Testset ist kein V2-Bild auffällig. Im Validierungsset sind es 98 von 435. Die Sichtprüfung zeigt jeweils dieselbe Stelle des Prüfgeländes mit anderen Objekten, also keine Duplikate, sondern die gemeinsame Umgebung aller Aufnahmen. Validierung und Test messen damit die Erkennung neuer Szenen auf bekanntem Gelände.
+**Korrektur der Aufteilung:** Die erste Fassung trennte V2 nach dem Datum im Dateinamen. Die Sichtung der Bilder zeigte, dass dieses Datum den Zeitpunkt angibt, zu dem das Standbild gespeichert wurde, nicht den Tag der Fahrt. Dadurch lagen fast alle realen Straßenszenen aus V2 im Test, während das V2-Training überwiegend Prüfgelände zeigte. Unter den geprüften Bildern enthielt das Training ein einziges Motorrad. V2 wurde deshalb in 13 Gruppen gegliedert: Straßenfahrten nach Ort, Wetter und Lichtverhältnissen, Aufnahmen vom Prüfgelände als zusammenhängende Blöcke. Jede Gruppe liegt vollständig in einem Split. V3 bleibt nach Aufnahmezeitpunkten gruppiert (Abstand bis 60 s).
 
-![Ähnlichste Paare aus Validierung und Training](../results/d1/leakage_beispiele.png)
+![Fahrten in V2 mit Zuordnung zu Training, Validierung und Test](../results/d1_neuaufteilung/fahrten.jpg)
+
+| Split | V2 | V3 | Gesamt | Anteil | davon geprüft | davon übertragen |
+|---|---:|---:|---:|---:|---:|---:|
+| Training | 2.028 | 789 | 2.817 | 68,8 % | 319 | 462 |
+| Validierung | 549 | 173 | 722 | 17,6 % | 27 | 39 |
+| Test | 387 | 168 | 555 | 13,6 % | 97 | 152 |
+
+**Geprüfte Objekte je Klasse** (ohne Kopien):
+
+| Klasse | Training vorher | Training neu | Validierung neu | Test neu |
+|---|---:|---:|---:|---:|
+| Car | 313 | 423 | 81 | 119 |
+| Truck | 40 | 92 | 28 | 13 |
+| Van | 72 | 84 | 9 | 49 |
+| Cyclist | 87 | 80 | 1 | 17 |
+| Pedestrian | 94 | 72 | 3 | 63 |
+| Motorcycle | 1 | 46 | 2 | 30 |
+| Bus | 0 | 3 | 0 | 3 |
+
+**Leakage-Prüfung** (Bild-Hash, Abstand ≤ 20 zum ähnlichsten Trainingsbild): Die einzeln abgegrenzten Straßenfahrten in Validierung und Test sind unauffällig (kleinster Abstand 35). Auffällig sind 98 von 1.277 Bildern, davon 93 vom Prüfgelände in der Validierung. Sie zeigen dieselbe Stelle mit anderen Objekten. Ergebnisse auf dem Prüfgelände fallen daher tendenziell zu gut aus.
+
+**Ergänzende Annotationsregeln:** *Van* umfasst Transporter und Kastenwagen, im Zweifel gilt *Car*. Anhänger gehören zum ziehenden Lkw (*Truck*), alleinstehende Kastenanhänger werden als *Van* annotiert. Spiegelungen und das eigene Fahrzeug werden nicht annotiert.
 
 **Begründung:**
-- Bilder derselben Fahrt sind stark korreliert und dürfen laut Aufgabenstellung nicht auf mehrere Splits verteilt werden. Da die Testfahrten wiederholt dieselbe Strecke befahren, genügt eine Trennung nach Fahrsequenzen nicht: Bei Gruppierung nach 30-s-Abständen hatten 117 von 453 Validierungsbildern ein nahezu identisches Bild im Training. Erst die Trennung nach Aufnahmetagen verhindert das. Die beiden gewählten Tage kommen den geforderten 15 % am nächsten.
-- Augmentierte Kopien und gleichzeitige Kameraansichten zeigen dieselbe Szene und werden daher nie getrennt.
-- Das Lehrermodell wird auf Projektdaten nachtrainiert, da die COCO-Klassen weder Van noch Cyclist enthalten. Bewertet wird es nur an Tagen außerhalb seines Trainings, um die Qualität der Vorschläge unverzerrt zu schätzen.
-- Eine vollständige Prüfung aller 4.094 Bilder hätte bei der gemessenen Zeit von rund 9 s je Bild etwa 10 Stunden gedauert. Die Stichprobe liefert eine Qualitätsschätzung für die übrigen Labels.
-- Der Label-Studio-Export liegt im versionierten Datensatz, sodass die Auswertung ohne lokale Pfade reproduzierbar ist.
+- Bilder derselben Fahrt sind stark korreliert und dürfen laut Aufgabenstellung nicht auf mehrere Splits verteilt werden. Huyen beschreibt diesen Fall als *Group Leakage* und nennt das Verständnis der Datenentstehung als Voraussetzung, um ihn zu vermeiden [1]. Im Zweifel wurden Abschnitte daher zusammengefasst statt getrennt.
+- Augmentierte Kopien und gleichzeitige Kameraansichten zeigen dieselbe Szene und werden nie getrennt. Die fertige Aufteilung wurde zusätzlich auf nahezu identische Bilder geprüft, wie in [1] empfohlen.
+- Die Übertragung auf Kopien liefert zusätzliche Trainingsbilder mit verlässlichen Labels, ohne den Annotationsaufwand zu erhöhen. Für die Bewertung zählen nur direkt geprüfte Bilder, da Kopien keine unabhängigen Testbilder sind.
+- Der Label-Status je Bild macht die Herkunft der Labels nachvollziehbar (*Data Lineage*) und erlaubt es, geprüfte und ungeprüfte Labels im Training getrennt zu behandeln [1].
+
+**Grenzen:** Die Fahrten wurden visuell abgegrenzt, eine Zuordnung zu den Ausgangsvideos liegt nicht vor. Im Validierungsset sind erst 27 Bilder geprüft, Bus fehlt dort ganz. Aussagen zu einzelnen seltenen Klassen sind deshalb nicht belastbar. Ergebnisse, die auf der ersten Aufteilung beruhen, sind mit späteren nicht direkt vergleichbar. Ab dieser Fassung bleiben Validierungs- und Testset für alle weiteren Experimente unverändert.
+
+[1] C. Huyen: *Designing Machine Learning Systems*. O'Reilly, 2022. Abschnitte „Data Leakage“ und „Data Lineage“.
 
 ## 10. Versionierungskonzept
 

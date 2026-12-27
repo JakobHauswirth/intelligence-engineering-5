@@ -21,7 +21,7 @@ Proof of Concept für ein Objekterkennungssystem auf Basis der Spiegelkameras (M
 | Datenversionierung | KITTI v1 → v2 → v1 reproduziert, Trainingsergebnis bitgleich | `notebooks/06_dvc_reproducibility.ipynb` |
 | Daimler-Datensatz | 299 Bilder, 588 Boxen, 7 Klassen; Pseudo-Labeling spart ca. 27 % Zeit je Bild | `notebooks/03_daimler_pseudo_labeling_dvc.ipynb` |
 | Experimente A/B/C (MLflow) | B (manuelle + korrigierte Auto-Labels) am besten, Val-Werte wegen Data Leakage zu optimistisch | `notebooks/04_mlflow_experiment_tracking.ipynb` |
-| Experiment D1 | 4.094 Bilder (V2 + V3), Aufteilung nach Aufnahmetagen 2.853 / 608 / 633 | `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb` |
+| Experiment D1 | 4.094 Bilder (V2 + V3), 443 davon von Hand geprüft; Aufteilung nach Fahrten 2.817 / 722 / 555 | `notebooks/07_d1_daimler_datensatz_v2_v3.ipynb`, `notebooks/07b_d1_neue_aufteilung.ipynb` |
 | Experiment D2 | Bagging-Ensemble (NMS/WBF) | `notebooks/08_d2_bagging_ensemble.ipynb` |
 
 Vorgehen, Begründungen und Zahlen im Detail: `docs/Daimler_Dataset_Dokumentation.md`.
