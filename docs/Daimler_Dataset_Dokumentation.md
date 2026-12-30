@@ -1,7 +1,7 @@
 # Dokumentation: Daimler Truck – Object Detection
 
 **Projekt:** Intelligence Engineering – Objekterkennung für Fahrerassistenzsysteme  
-**Stand:** 27.12.2026
+**Stand:** 29.12.2026
 
 ## 1. Ausgangslage
 
@@ -44,7 +44,7 @@ Ziel ist ein Proof of Concept für ein Objekterkennungssystem auf Basis der Spie
 
 **Bearbeitung:** 26.11.–04.12.2026
 
-**Vorgehen:** Fine-Tuning vortrainierter COCO-Modelle auf KITTI v1 mit identischem Split und identischen Einstellungen auf einer GPU (NVIDIA L4). Ein Vorversuch mit RT-DETR-L ergab geringere Genauigkeit bei etwa doppelter Latenz gegenüber YOLOv8l; der Hauptvergleich erfolgt daher zwischen YOLOv8n und YOLOv8l.
+**Vorgehen:** Fine-Tuning vortrainierter COCO-Modelle auf KITTI v1 mit identischem Split und identischen Einstellungen auf einer GPU (NVIDIA L4). RT-DETR-L wurde nur in einem Probelauf (3 Epochen, 10 % der Trainingsbilder) betrachtet. Die Genauigkeit daraus ist nicht aussagekräftig. Die Latenz hängt dagegen kaum vom Training ab und lag etwa doppelt so hoch wie bei YOLOv8l. Der Hauptvergleich erfolgt daher zwischen YOLOv8n und YOLOv8l.
 
 | | YOLOv8n | YOLOv8l |
 |---|---:|---:|
@@ -149,7 +149,8 @@ Die Bilder sind Standbilder aus Videosequenzen. 97 von 281 Video-Standbildern li
 - **Pseudo-Labels verbessern das Modell** (B gegenüber A: +0,084 mAP50-95). Der Gewinn entsteht vor allem durch den höheren Recall (+0,080) und liegt über der Streuung zwischen den Seeds (höchstens ±0,034).
 - **Stärkere Augmentation und Rebalancing bringen keinen Gewinn** (−0,056 bzw. −0,008 mAP50-95 gegenüber B).
 - **Produktionskandidat** ist Experiment B, registriert in der MLflow-Modellverwaltung.
-- **Data Leakage liegt vor:** 17 der 20 Validierungsbilder haben ein nahezu identisches Bild im Training. Die absoluten Werte sind daher zu optimistisch, und der Vergleich beruht auf nur 20 Bildern. In Abschnitt 9 wird deshalb nach Fahrten statt zufällig aufgeteilt.
+- **Data Leakage liegt vor:** 17 der 20 Validierungsbilder haben ein nahezu identisches Bild im Training. Auf diesen Bildern liegen 24 der 27 Boxen von Pedestrian, Cyclist und Van, die alle einen mAP50 von etwa 1,00 erreichen. Truck kommt nur auf unverdächtigen Bildern vor und erreicht 0,21. Die absoluten Werte sind daher zu optimistisch. In Abschnitt 9 wird deshalb nach Fahrten statt zufällig aufgeteilt.
+- **Eingeschränkte Validierung:** Die 20 Bilder enthalten 43 Boxen der Klassen Truck, Pedestrian, Cyclist und Van. Car, Bus und Motorcycle fehlen, der mAP ist also ein Mittel über vier der sieben Klassen.
 
 **Begründung:** Identische Einstellungen und ein identisches Validierungsset stellen sicher, dass sich die Experimente nur in der untersuchten Größe unterscheiden. Die Aufteilung wird mit festem Seed aus `meta.csv` erzeugt, sodass der versionierte Datensatz unverändert bleibt. Details in `notebooks/04_mlflow_experiment_tracking.ipynb`.
 
