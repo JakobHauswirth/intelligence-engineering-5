@@ -1,0 +1,410 @@
+bild,split,status,paket,art,klassen,iou,ueberdeckung
+L963V1480_20250627_070010_0.MF4LeftFront_14.png,train,vorschlag,D1,andere Klasse,Car+Van,0.977,0.996
+L963V1480_20250627_070010_0.MF4LeftFront_14.png,train,vorschlag,D1,andere Klasse,Car+Van,0.857,0.993
+L963V1480_20250627_070440_0.MF42LFrontNear_78.png,train,vorschlag,D1,andere Klasse,Car+Van,0.897,0.962
+L963V1480_20250627_070440_0.MF42LeftFront_78.png,train,vorschlag,D1,andere Klasse,Car+Van,0.864,1.0
+L963V1480_20250627_070440_0.MF42LeftFront_78.png,train,vorschlag,D1,andere Klasse,Car+Van,0.883,0.942
+L963V1480_20250627_070440_0.MF42LeftRear_71.png,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.989
+L963V1480_20250627_070440_0.MF42LeftRear_78.png,train,vorschlag,D1,andere Klasse,Car+Van,0.964,0.998
+L963V1480_20250627_070440_0.MF42LeftRear_78.png,train,vorschlag,D1,andere Klasse,Car+Van,0.862,0.991
+L963V1480_20250627_070913_0.MF42LeftFront_119.png,train,vorschlag,D1,andere Klasse,Car+Van,0.968,1.0
+L963V1480_20250627_070913_0.MF42LeftRear_107.png,train,vorschlag,D1,andere Klasse,Car+Van,0.948,1.0
+L963V1480_20250627_070913_0.MF4LeftFront_119.png,train,vorschlag,D1,andere Klasse,Car+Van,0.967,0.992
+L963V1480_20250627_070913_0.MF4LeftFront_119.png,train,vorschlag,D1,andere Klasse,Car+Van,0.973,0.997
+L963V1480_20250627_070913_0.MF4LeftFront_132.png,train,vorschlag,D1,andere Klasse,Car+Van,0.954,1.0
+L963V1480_20250627_070913_0.MF4LeftFront_132.png,train,vorschlag,D1,andere Klasse,Car+Van,0.987,0.994
+L963V1480_20250627_070913_0.MF4LeftFront_160.png,train,vorschlag,D1,andere Klasse,Car+Van,0.967,0.986
+L963V1480_20250627_070913_0.MF4LeftFront_160.png,train,vorschlag,D1,andere Klasse,Car+Van,0.972,1.0
+L963V1480_20250627_070913_0.MF4LeftFront_99.png,train,vorschlag,D1,andere Klasse,Car+Van,0.987,1.0
+L963V1480_20250627_070913_0.MF4LeftRear_160.png,train,vorschlag,D1,andere Klasse,Car+Van,0.898,0.948
+L963V1480_20250627_071133_0.MF42LeftFront_211.png,train,vorschlag,D1,andere Klasse,Car+Van,0.986,0.997
+L963V1480_20250627_071133_0.MF42LeftFront_242.png,train,vorschlag,D1,andere Klasse,Car+Van,0.927,0.969
+L963V1480_20250627_071133_0.MF42LeftFront_249.png,train,vorschlag,D1,andere Klasse,Car+Van,0.948,1.0
+L963V1480_20250627_071133_0.MF42LeftRear_225.png,train,vorschlag,D1,andere Klasse,Car+Van,0.956,0.992
+L963V1480_20250627_071133_0.MF42LeftRear_232.png,train,vorschlag,D1,andere Klasse,Car+Van,0.946,0.994
+L963V1480_20250627_071133_0.MF42LeftRear_249.png,train,vorschlag,D1,andere Klasse,Car+Van,0.985,0.998
+L963V1480_20250627_071133_0.MF42LeftRear_249.png,train,vorschlag,D1,andere Klasse,Car+Van,0.967,0.989
+L963V1480_20250627_071133_0.MF4LeftFront_242.png,train,vorschlag,D1,andere Klasse,Car+Van,0.945,1.0
+L963V1480_20250627_071133_0.MF4LeftFront_249.png,train,vorschlag,D1,andere Klasse,Car+Van,0.94,1.0
+L963V1480_20250627_071133_0.MF4LeftFront_261.png,train,vorschlag,D1,andere Klasse,Car+Van,0.772,0.99
+L963V1480_20250627_071349_0.MF42LeftFront_285.png,train,vorschlag,D1,andere Klasse,Car+Van,0.945,0.991
+L963V1480_20250627_071349_0.MF42LeftFront_312.png,train,vorschlag,D1,andere Klasse,Car+Van,0.925,0.999
+L963V1480_20250627_071349_0.MF42LeftRear_285.png,train,vorschlag,D1,andere Klasse,Car+Van,0.887,0.968
+L963V1480_20250627_071349_0.MF42LeftRear_292.png,train,vorschlag,D1,andere Klasse,Car+Van,0.884,0.967
+L963V1480_20250627_071349_0.MF4LeftFront_292.png,train,vorschlag,D1,andere Klasse,Car+Van,0.896,0.945
+L963V1480_20250627_071607_0.MF42LeftFront_325.png,train,vorschlag,D1,andere Klasse,Truck+Van,0.945,0.974
+L963V1480_20250627_071607_0.MF42LeftFront_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.818,1.0
+L963V1480_20250627_071607_0.MF42LeftFront_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.984,1.0
+L963V1480_20250627_071607_0.MF42LeftRear_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.963,0.99
+L963V1480_20250627_071607_0.MF4LeftFront_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,0.966
+L963V1480_20250627_071607_0.MF4LeftFront_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.892,0.967
+L963V1480_20250627_071607_0.MF4LeftFront_336.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,0.983
+L963V1480_20250627_072734_0.MF42LFrontNear_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.971,0.986
+L963V1480_20250627_072734_0.MF42LFrontNear_457.png,train,vorschlag,D1,andere Klasse,Car+Van,0.953,1.0
+L963V1480_20250627_072734_0.MF42LeftFront_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.953,0.985
+L963V1480_20250627_072734_0.MF42LeftFront_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.944,0.99
+L963V1480_20250627_072734_0.MF42LeftFront_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.965,0.989
+L963V1480_20250627_072734_0.MF42LeftFront_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.937,0.978
+L963V1480_20250627_072734_0.MF42LeftFront_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.861,0.979
+L963V1480_20250627_072734_0.MF42LeftFront_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.962,0.988
+L963V1480_20250627_072734_0.MF42LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.927,0.979
+L963V1480_20250627_072734_0.MF42LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.88,0.978
+L963V1480_20250627_072734_0.MF42LeftRear_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.979,0.991
+L963V1480_20250627_072734_0.MF42LeftRear_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.837,0.987
+L963V1480_20250627_072734_0.MF42LeftRear_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.964,0.987
+L963V1480_20250627_072734_0.MF42LeftRear_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.934,1.0
+L963V1480_20250627_072734_0.MF42LeftRear_416.png,train,vorschlag,D1,andere Klasse,Car+Van,0.959,0.979
+L963V1480_20250627_072734_0.MF42LeftRear_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.838,0.976
+L963V1480_20250627_072734_0.MF42LeftRear_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.797,0.972
+L963V1480_20250627_072734_0.MF42LeftRear_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.898,1.0
+L963V1480_20250627_072734_0.MF42LeftRear_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.936,1.0
+L963V1480_20250627_072734_0.MF4LFrontNear_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.983,0.994
+L963V1480_20250627_072734_0.MF4LFrontNear_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.705,0.993
+L963V1480_20250627_072734_0.MF4LFrontNear_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.966,1.0
+L963V1480_20250627_072734_0.MF4LFrontNear_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,1.0
+L963V1480_20250627_072734_0.MF4LFrontNear_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.922,1.0
+L963V1480_20250627_072734_0.MF4LeftFront_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.996
+L963V1480_20250627_072734_0.MF4LeftFront_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.927,0.964
+L963V1480_20250627_072734_0.MF4LeftFront_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.947,0.981
+L963V1480_20250627_072734_0.MF4LeftFront_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.878,0.986
+L963V1480_20250627_072734_0.MF4LeftFront_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.926,0.978
+L963V1480_20250627_072734_0.MF4LeftFront_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,1.0
+L963V1480_20250627_072734_0.MF4LeftFront_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.979
+L963V1480_20250627_072734_0.MF4LeftFront_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.894,0.994
+L963V1480_20250627_072734_0.MF4LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.961,0.993
+L963V1480_20250627_072734_0.MF4LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.868,0.941
+L963V1480_20250627_072734_0.MF4LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.857,0.972
+L963V1480_20250627_072734_0.MF4LeftFront_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.922,1.0
+L963V1480_20250627_072734_0.MF4LeftRear_373.png,train,vorschlag,D1,andere Klasse,Car+Van,0.969,0.992
+L963V1480_20250627_072734_0.MF4LeftRear_382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.925,0.988
+L963V1480_20250627_072734_0.MF4LeftRear_396.png,train,vorschlag,D1,andere Klasse,Car+Van,0.846,0.976
+L963V1480_20250627_072734_0.MF4LeftRear_467.png,train,vorschlag,D1,andere Klasse,Car+Van,0.98,0.998
+L963V1480_20250627_072734_0.MF4LeftRear_467.png,train,vorschlag,D1,andere Klasse,Car+Van,0.982,0.999
+L963V1480_20250627_072734_0.MF4LeftRear_492.png,train,vorschlag,D1,andere Klasse,Car+Van,0.936,0.991
+L963V1480_20250627_072734_0.MF4LeftRear_502.png,train,vorschlag,D1,andere Klasse,Car+Van,0.939,0.989
+L963V1480_20250627_074114_0.MF42LFrontNear_685.png,train,vorschlag,D1,andere Klasse,Car+Van,0.909,0.958
+L963V1480_20250627_074114_0.MF42LFrontNear_695.png,train,vorschlag,D1,andere Klasse,Car+Van,0.973,0.989
+L963V1480_20250627_074114_0.MF42LeftFront_646.png,train,vorschlag,D1,andere Klasse,Car+Van,0.97,0.986
+L963V1480_20250627_074114_0.MF42LeftFront_685.png,train,vorschlag,D1,andere Klasse,Car+Van,0.887,0.953
+L963V1480_20250627_074114_0.MF42LeftFront_695.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,0.981
+L963V1480_20250627_074114_0.MF42LeftRear_646.png,train,vorschlag,D1,andere Klasse,Car+Van,0.9,0.96
+L963V1480_20250627_074114_0.MF4LFrontNear_695.png,train,vorschlag,D1,andere Klasse,Car+Van,0.973,0.989
+L963V1480_20250627_074114_0.MF4LeftFront_646.png,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.979
+L963V1480_20250627_074114_0.MF4LeftFront_695.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,0.981
+L963V1480_20250627_074114_0.MF4LeftRear_646.png,train,vorschlag,D1,andere Klasse,Car+Van,0.97,0.994
+L963V1480_20250627_074331_0.MF4LeftFront_704.png,train,geprüft,export_pruefung,gleiche Klasse,Car,0.807,0.988
+L963V1480_20250627_074548_0.MF42LeftFront_727.png,val,geprüft,export_pruefung,andere Klasse,Truck+Van,0.977,0.99
+L963V1480_20250627_075236_0.MF4LeftFront_806.png,train,vorschlag,D1,andere Klasse,Car+Van,0.865,1.0
+L963V1480_20250627_075453_0.MF42LeftFront_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.967,1.0
+L963V1480_20250627_075453_0.MF42LeftFront_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.868,1.0
+L963V1480_20250627_075453_0.MF42LeftFront_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.948,0.977
+L963V1480_20250627_075453_0.MF42LeftFront_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.997
+L963V1480_20250627_075453_0.MF4LeftRear_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.923,0.973
+L963V1480_20250627_075453_0.MF4LeftRear_813.png,train,vorschlag,D1,andere Klasse,Car+Van,0.973,1.0
+L963V1480_20250627_075929_0.MF42LeftFront_820.png,train,vorschlag,D1,andere Klasse,Car+Van,0.94,1.0
+L963V1480_20250627_075929_0.MF42LeftFront_820.png,train,vorschlag,D1,andere Klasse,Car+Van,0.94,1.0
+L963V1480_20250627_075929_0.MF42LeftFront_852.png,train,vorschlag,D1,andere Klasse,Car+Van,0.954,0.994
+L963V1480_20250627_075929_0.MF4LFrontNear_841.png,train,vorschlag,D1,andere Klasse,Car+Van,0.965,0.996
+L963V1480_20250627_075929_0.MF4LeftFront_820.png,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.987
+L963V1480_20250627_075929_0.MF4LeftFront_820.png,train,vorschlag,D1,andere Klasse,Car+Van,0.956,0.984
+L963V1480_20250627_075929_0.MF4LeftRear_827.png,train,vorschlag,D1,andere Klasse,Car+Van,0.9,1.0
+L963V1480_20250627_075929_0.MF4LeftRear_841.png,train,vorschlag,D1,andere Klasse,Car+Van,0.953,1.0
+L963V1480_20250627_080406_0.MF42LFrontNear_911.png,train,vorschlag,D1,andere Klasse,Car+Van,0.981,1.0
+L963V1480_20250627_080406_0.MF42LeftFront_911.png,train,vorschlag,D1,andere Klasse,Car+Van,0.928,0.996
+L963V1480_20250627_080406_0.MF42LeftFront_911.png,train,vorschlag,D1,andere Klasse,Car+Van,0.931,0.965
+L963V1480_20250627_080406_0.MF42LeftRear_911.png,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.994
+L963V1480_20250627_080406_0.MF42LeftRear_918.png,train,vorschlag,D1,andere Klasse,Car+Van,0.968,0.998
+L963V1480_20250627_080406_0.MF4LeftFront_918.png,train,vorschlag,D1,andere Klasse,Car+Van,0.79,0.992
+L963V1480_20250627_080406_0.MF4LeftRear_918.png,train,vorschlag,D1,andere Klasse,Car+Van,0.967,1.0
+L963V1480_20250627_080406_0.MF4LeftRear_918.png,train,vorschlag,D1,andere Klasse,Car+Van,0.832,0.943
+L963V1480_20250627_080622_0.MF42LeftFront_925.png,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.954,0.997
+L963V1480_20250627_081058_0.MF42LFrontNear_999.png,train,vorschlag,D1,andere Klasse,Car+Van,0.966,0.987
+L963V1480_20250627_081058_0.MF42LeftFront_999.png,train,vorschlag,D1,andere Klasse,Car+Van,0.894,1.0
+L963V1480_20250627_081058_0.MF42LeftRear_1009.png,train,vorschlag,D1,andere Klasse,Car+Van,0.947,0.977
+L963V1480_20250627_081058_0.MF4LFrontNear_1026.png,train,vorschlag,D1,andere Klasse,Car+Van,0.987,0.999
+L963V1480_20250627_081058_0.MF4LFrontNear_1026.png,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.959,1.0
+L963V1480_20250627_081058_0.MF4LFrontNear_1026.png,train,vorschlag,D1,andere Klasse,Car+Cyclist,0.949,1.0
+L963V1480_20250627_081058_0.MF4LFrontNear_999.png,train,vorschlag,D1,andere Klasse,Car+Van,0.956,0.978
+L963V1480_20250627_081058_0.MF4LeftFront_1019.png,train,vorschlag,D1,andere Klasse,Car+Van,0.983,0.994
+L963V1480_20250627_081058_0.MF4LeftFront_999.png,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.994
+L963V1480_20250627_081058_0.MF4LeftFront_999.png,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.977
+L963V1480_20250627_082009_0.MF42LeftFront_1088.png,train,vorschlag,D1,andere Klasse,Car+Van,0.942,0.995
+L963V1480_20250627_082009_0.MF42LeftRear_1095.png,train,vorschlag,D1,andere Klasse,Car+Van,0.982,1.0
+L963V1480_20250627_082009_0.MF42LeftRear_1095.png,train,vorschlag,D1,andere Klasse,Car+Van,0.95,1.0
+L963V1480_20250627_082009_0.MF4LFrontNear_1095.png,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.995
+L963V1480_20250627_082009_0.MF4LeftFront_1088.png,train,vorschlag,D1,andere Klasse,Car+Van,0.993,0.997
+L963V1480_20250627_082009_0.MF4LeftFront_1095.png,train,vorschlag,D1,andere Klasse,Car+Van,0.744,0.987
+L963V1480_20250627_082009_0.MF4LeftRear_1088.png,train,vorschlag,D1,andere Klasse,Car+Van,0.904,0.984
+L963V1480_20250627_082009_0.MF4LeftRear_1095.png,train,vorschlag,D1,andere Klasse,Car+Van,0.981,0.994
+L963V1480_20250627_082230_0.MF42LeftFront_1102.png,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.994
+L963V1480_20250627_082230_0.MF42LeftFront_1117.png,train,vorschlag,D1,andere Klasse,Car+Van,0.975,0.989
+L963V1480_20250627_082230_0.MF42LeftRear_1110.png,train,vorschlag,D1,andere Klasse,Car+Van,0.942,1.0
+L963V1480_20250627_082230_0.MF42LeftRear_1110.png,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.87,0.93
+L963V1480_20250627_082230_0.MF42LeftRear_1117.png,train,vorschlag,D1,andere Klasse,Car+Van,0.888,0.966
+L963V1480_20250627_082230_0.MF4LeftFront_1110.png,train,vorschlag,D1,andere Klasse,Car+Van,0.957,0.979
+L963V1480_20250627_082230_0.MF4LeftFront_1110.png,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.872,0.993
+L963V1480_20250627_082230_0.MF4LeftFront_1110.png,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.92,0.962
+L963V1480_20250627_082230_0.MF4LeftFront_1110.png,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.889,1.0
+L963V1480_20250627_082230_0.MF4LeftRear_1110.png,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.95,0.986
+L963V1480_20250627_082921_0.MF42LFrontNear_1155.png,train,vorschlag,D1,andere Klasse,Car+Van,0.886,0.952
+L963V1480_20250627_082921_0.MF42LFrontNear_1155.png,train,vorschlag,D1,andere Klasse,Car+Van,0.989,0.997
+L963V1480_20250627_082921_0.MF42LeftFront_1145.png,train,vorschlag,D1,andere Klasse,Car+Van,0.939,0.992
+L963V1480_20250627_082921_0.MF42LeftFront_1155.png,train,vorschlag,D1,andere Klasse,Car+Van,0.941,0.998
+L963V1480_20250627_082921_0.MF42LeftFront_1155.png,train,vorschlag,D1,andere Klasse,Car+Van,0.913,0.969
+L963V1480_20250627_082921_0.MF42LeftRear_1145.png,train,vorschlag,D1,andere Klasse,Car+Van,0.898,0.967
+L963V1480_20250627_082921_0.MF4LeftFront_1155.png,train,vorschlag,D1,andere Klasse,Car+Van,0.961,0.988
+L963V1480_20250627_082921_0.MF4LeftRear_1124.png,train,vorschlag,D1,andere Klasse,Car+Van,0.986,1.0
+L963V1480_20250627_082921_0.MF4LeftRear_1124.png,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.957,0.989
+L963V1480_20250627_084305_0.MF42LeftFront_1251.png,train,vorschlag,D1,andere Klasse,Car+Van,0.965,0.99
+L963V1480_20250627_084305_0.MF42LeftRear_1244.png,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.976
+L963V1480_20250627_084305_0.MF42LeftRear_1251.png,train,vorschlag,D1,andere Klasse,Car+Van,0.945,0.99
+L963V1480_20250627_084305_0.MF42LeftRear_1251.png,train,vorschlag,D1,andere Klasse,Car+Van,0.921,0.976
+L963V1480_20250627_084305_0.MF4LeftFront_1251.png,train,vorschlag,D1,andere Klasse,Car+Van,0.982,1.0
+L963V1480_20250627_084305_0.MF4LeftFront_1251.png,train,vorschlag,D1,andere Klasse,Car+Van,0.959,1.0
+L963V1480_20250627_084305_0.MF4LeftFront_1265.png,train,vorschlag,D1,andere Klasse,Car+Van,0.909,0.954
+L963V1480_20250627_084305_0.MF4LeftFront_1265.png,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.852,0.951
+L963V1480_20250627_084305_0.MF4LeftRear_1258.png,train,vorschlag,D1,andere Klasse,Car+Van,0.962,0.994
+L963V1480_20250627_084739_0.MF42LeftFront_1298.png,train,vorschlag,D1,andere Klasse,Car+Van,0.925,0.976
+L963V1480_20250627_084739_0.MF42LeftFront_1298.png,train,vorschlag,D1,andere Klasse,Car+Van,0.918,0.966
+L963V1480_20250627_084739_0.MF42LeftFront_1298.png,train,vorschlag,D1,andere Klasse,Car+Van,0.981,0.992
+L963V1480_20250627_084739_0.MF42LeftFront_1330.png,train,vorschlag,D1,andere Klasse,Car+Van,0.934,0.966
+L963V1480_20250627_084739_0.MF42LeftRear_1282.png,train,vorschlag,D1,andere Klasse,Car+Van,0.963,0.985
+L963V1480_20250627_084739_0.MF42LeftRear_1311.png,train,vorschlag,D1,andere Klasse,Car+Van,0.869,0.995
+L963V1480_20250627_084739_0.MF4LeftFront_1298.png,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.997
+L963V1480_20250627_084739_0.MF4LeftFront_1298.png,train,vorschlag,D1,andere Klasse,Car+Van,0.93,0.997
+L963V1480_20250627_084739_0.MF4LeftRear_1290.png,train,vorschlag,D1,andere Klasse,Car+Van,0.84,0.966
+L963V1480_20250627_084739_0.MF4LeftRear_1330.png,train,vorschlag,D1,andere Klasse,Car+Van,0.909,1.0
+L963V1480_20250627_092928_0.MF42LFrontNear_1375.png,train,vorschlag,D1,andere Klasse,Car+Van,0.971,0.985
+L963V1480_20250627_092928_0.MF42LeftFront_1375.png,train,vorschlag,D1,andere Klasse,Car+Van,0.972,0.997
+L963V1480_20250627_092928_0.MF42LeftFront_1389.png,train,vorschlag,D1,andere Klasse,Car+Van,0.909,0.984
+L963V1480_20250627_092928_0.MF42LeftFront_1450.png,train,vorschlag,D1,andere Klasse,Car+Van,0.941,0.973
+L963V1480_20250627_092928_0.MF4LFrontNear_1375.png,train,vorschlag,D1,andere Klasse,Car+Van,0.966,0.993
+L963V1480_20250627_092928_0.MF4LFrontNear_1416.png,train,vorschlag,D1,andere Klasse,Car+Van,0.95,0.975
+L963V1480_20250627_092928_0.MF4LeftFront_1375.png,train,vorschlag,D1,andere Klasse,Car+Van,0.938,0.98
+L963V1480_20250627_092928_0.MF4LeftFront_1382.png,train,vorschlag,D1,andere Klasse,Car+Van,0.945,1.0
+L963V1480_20250627_092928_0.MF4LeftFront_1450.png,train,vorschlag,D1,andere Klasse,Car+Van,0.97,0.999
+L963V1480_20250627_092928_0.MF4LeftRear_1416.png,train,vorschlag,D1,andere Klasse,Car+Van,0.959,1.0
+L963V1480_20250627_092928_0.MF4LeftRear_1416.png,train,vorschlag,D1,andere Klasse,Car+Van,0.954,1.0
+L963V1480_20250627_092928_0.MF4LeftRear_1416.png,train,vorschlag,D1,andere Klasse,Car+Van,0.977,0.992
+L963V1480_20250627_093409_0.MF42LeftFront_1480.png,train,vorschlag,D1,andere Klasse,Car+Van,0.944,0.982
+L963V1480_20250627_093409_0.MF42LeftFront_1480.png,train,vorschlag,D1,andere Klasse,Car+Van,0.929,0.963
+L963V1480_20250627_093409_0.MF4LeftFront_1480.png,train,vorschlag,D1,andere Klasse,Car+Van,0.944,0.982
+L963V1480_20250627_093409_0.MF4LeftFront_1480.png,train,vorschlag,D1,andere Klasse,Car+Van,0.929,0.963
+L963V1480_20250627_093626_0.MF42LeftFront_1567.png,train,vorschlag,D1,andere Klasse,Car+Van,0.966,0.984
+L963V1480_20250627_093626_0.MF42LeftRear_1486.png,train,vorschlag,D1,andere Klasse,Car+Van,0.916,0.994
+L963V1480_20250627_093626_0.MF4LeftFront_1567.png,train,vorschlag,D1,andere Klasse,Car+Van,0.922,1.0
+L963V1480_20250627_093626_0.MF4LeftFront_1567.png,train,vorschlag,D1,andere Klasse,Car+Van,0.968,0.986
+L963V1480_20250627_094058_0.MF42LeftFront_1624.png,train,vorschlag,D1,andere Klasse,Car+Van,0.928,0.997
+L963V1480_20250627_094058_0.MF42LeftFront_1631.png,train,vorschlag,D1,andere Klasse,Car+Van,0.955,0.98
+L963V1480_20250627_094058_0.MF42LeftFront_1631.png,train,vorschlag,D1,andere Klasse,Car+Van,0.843,1.0
+L963V1480_20250627_094058_0.MF42LeftFront_1648.png,train,vorschlag,D1,andere Klasse,Car+Van,0.982,0.995
+L963V1480_20250627_094058_0.MF42LeftFront_1660.png,train,vorschlag,D1,andere Klasse,Car+Van,0.964,1.0
+L963V1480_20250627_094058_0.MF42LeftFront_1660.png,train,vorschlag,D1,andere Klasse,Car+Van,0.986,0.999
+L963V1480_20250627_094058_0.MF42LeftRear_1624.png,train,vorschlag,D1,andere Klasse,Car+Van,0.969,1.0
+L963V1480_20250627_094058_0.MF42LeftRear_1631.png,train,vorschlag,D1,andere Klasse,Car+Van,0.971,0.989
+L963V1480_20250627_094058_0.MF4LeftFront_1624.png,train,vorschlag,D1,andere Klasse,Car+Van,0.916,0.991
+L963V1480_20250627_094058_0.MF4LeftFront_1631.png,train,vorschlag,D1,andere Klasse,Car+Van,0.974,1.0
+L963V1480_20250627_094058_0.MF4LeftFront_1648.png,train,vorschlag,D1,andere Klasse,Car+Van,0.94,1.0
+L963V1480_20250627_094058_0.MF4LeftRear_1624.png,train,vorschlag,D1,andere Klasse,Car+Van,0.907,0.967
+L963V1480_20250627_094058_0.MF4LeftRear_1631.png,train,vorschlag,D1,andere Klasse,Car+Van,0.927,0.971
+L963V1480_20250627_094315_0.MF42LeftRear_1787.png,train,vorschlag,D1,andere Klasse,Car+Van,0.949,0.987
+L963V1480_20250627_094315_0.MF4LFrontNear_1684.png,train,vorschlag,D1,andere Klasse,Car+Van,0.946,0.984
+L963V1480_20250627_094315_0.MF4LeftFront_1667.png,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.992
+L963V1480_20250627_094315_0.MF4LeftFront_1684.png,train,vorschlag,D1,andere Klasse,Car+Van,0.972,0.991
+L963V1480_20250627_094315_0.MF4LeftFront_1684.png,train,vorschlag,D1,andere Klasse,Car+Van,0.928,0.988
+L963V1480_20250627_095010_0.MF42LeftFront_2020.png,train,vorschlag,D1,andere Klasse,Car+Van,0.954,0.999
+L963V1480_20250627_095010_0.MF42LeftFront_2020.png,train,vorschlag,D1,andere Klasse,Car+Van,0.959,0.988
+L963V1480_20250627_095010_0.MF42LeftFront_2045.png,train,vorschlag,D1,andere Klasse,Car+Van,0.912,0.986
+L963V1480_20250627_095010_0.MF42LeftFront_2045.png,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.986
+L963V1480_20250627_095010_0.MF42LeftRear_2038.png,train,vorschlag,D1,andere Klasse,Car+Van,0.949,0.998
+L963V1480_20250627_095010_0.MF4LeftFront_2020.png,train,vorschlag,D1,andere Klasse,Car+Van,0.752,0.987
+L963V1480_20250627_095010_0.MF4LeftFront_2020.png,train,vorschlag,D1,andere Klasse,Car+Van,0.917,0.995
+L963V1480_20250627_095227_0.MF42LeftFront_2073.png,train,vorschlag,D1,andere Klasse,Car+Van,0.972,0.993
+L963V1480_20250627_095227_0.MF42LeftFront_2080.png,train,vorschlag,D1,andere Klasse,Car+Van,0.971,0.989
+L963V1480_20250627_095227_0.MF4LeftFront_2094.png,train,vorschlag,D1,andere Klasse,Car+Van,0.95,0.984
+L963V1480_20250627_095227_0.MF4LeftRear_2094.png,train,vorschlag,D1,andere Klasse,Car+Van,0.975,0.994
+frame_212_png.rf.aa899f00360a22f186eb6b726e3da7aa.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.972,1.0
+frame_212_png.rf.f6a6b844268bc06ab3d599100d94f7fd.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.94,0.995
+frame_213_png.rf.ac452dd47e8c88a9718e20deb9ca7019.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.958,0.997
+frame_213_png.rf.fc9bf28bdac5136b6d77d989e999cabd.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.976,0.982
+frame_533_png.rf.2d9ae22e19870bb375784d7ce954d9b2.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.915,0.981
+frame_533_png.rf.44ebd44c7aba2e2af71dabd6bd6fee14.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.97,0.993
+frame_552_png.rf.93eaa45f31e24e2d5f34eae812375795.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.622,1.0
+frame_584_png.rf.f9b696a81864983120cad489829df80f.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.867,0.998
+frame_657_png.rf.950abb3a7a3521750632689164f4f586.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.912,0.961
+frame_657_png.rf.b8ea311618ab35c783c8c9b2020a6a0b.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.953,0.984
+frame_657_png.rf.d0ce991870ee5aeea62dccc78cd9ac51.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.989
+frame_658_png.rf.436229187b56c51f28573cd10952ad54.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.982,0.996
+frame_658_png.rf.4fa9958b4fc62c32b7483c64ca8e06da.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.983,0.993
+frame_658_png.rf.e0694fd7e590e28d708a6d7a778da140.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.974,0.992
+frame_786_png.rf.25f2994c0c4677b3750848cda4d25c16.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.971,0.989
+frame_904_png.rf.44d253921b8b677a28568b4f8c75f5f9.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.815,1.0
+vlcsnap-2023-08-31-10h26m34s355_png.rf.bf306f72268d7100c34cfcf2bb05a62d.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.921,1.0
+vlcsnap-2023-08-31-10h40m50s490_png.rf.861e6210ee3ecac808c0844752f3d7a2.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.938,0.984
+vlcsnap-2023-08-31-10h41m10s794_png.rf.5f10088a0559cb20e04677a3e1da61e2.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.277,1.0
+vlcsnap-2023-08-31-10h42m56s793_png.rf.35faf0abff975cb0350b0d36b2fc7ca5.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.904,0.954
+vlcsnap-2023-08-31-10h42m59s192_png.rf.4f442420215ebcec119afd5bb478d82c.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.955,0.958
+vlcsnap-2023-08-31-10h43m06s549_png.rf.011227d3323048acf25fd20cb9d9a4e7.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.918,1.0
+vlcsnap-2023-08-31-10h45m19s344_png.rf.3000c9bd733344e9ddb2dec3448cf860.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.905,0.926
+vlcsnap-2023-08-31-10h45m19s344_png.rf.c5452d74525549afd824bdac00ec5e7d.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.867,1.0
+vlcsnap-2023-08-31-10h46m24s941_png.rf.b6f17d65e92b5309ec67f96384dfdcc2.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.84,0.91
+vlcsnap-2023-08-31-10h46m24s941_png.rf.f1e394ec5b091f5f543ffd6db0937d0a.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.898,0.991
+vlcsnap-2023-08-31-10h46m37s520_png.rf.9e451ab319c05e8b456213ace5c98128.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.89,0.938
+vlcsnap-2023-08-31-10h46m39s516_png.rf.d04b2221558832df6f1c8fe0cb354ab0.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.941,1.0
+vlcsnap-2023-08-31-10h46m42s174_png.rf.7fbd7694fc1f85f5f8a5332a4a4cd1ba.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.931,0.962
+vlcsnap-2023-08-31-10h46m42s174_png.rf.7fbd7694fc1f85f5f8a5332a4a4cd1ba.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.975,0.999
+vlcsnap-2023-08-31-10h46m42s174_png.rf.7fbd7694fc1f85f5f8a5332a4a4cd1ba.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.937,0.982
+vlcsnap-2023-08-31-10h46m44s300_png.rf.567e62f7e7a23b521ee9c3f9d03ac12a.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.945,0.97
+vlcsnap-2023-08-31-11h07m59s352_png.rf.07e23c7e2fe5758818cc4d6a676335f1.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.948,0.979
+vlcsnap-2023-08-31-11h12m33s375_png.rf.cf72b62a8dbf97d083f99578696a8b3a.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.994
+vlcsnap-2023-08-31-11h12m33s375_png.rf.cf72b62a8dbf97d083f99578696a8b3a.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.828,0.949
+vlcsnap-2023-08-31-11h12m39s465_png.rf.5c54b42b6637e7ccdc92a04a7396a689.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.91,0.939
+vlcsnap-2023-08-31-11h12m44s816_png.rf.02d3e67ed3366b84416090a7925e6bf6.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.776,0.79
+vlcsnap-2023-08-31-11h12m54s343_png.rf.4bae5f24ed65292257f765dc5ce2222d.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.409,0.72
+vlcsnap-2023-08-31-11h12m54s343_png.rf.9fbd2c57e37a4fe04d3aa175772dedcb.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.885,0.96
+vlcsnap-2023-08-31-11h12m54s343_png.rf.b1113645e51a7d99a7b0e67201f9cdaa.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.881,0.968
+vlcsnap-2023-08-31-11h14m27s398_png.rf.3c93f3e92689dd58e094311099051ab9.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.954,1.0
+vlcsnap-2023-08-31-11h14m29s397_png.rf.55fcaeb9b894710ca4c4b0ff8db2adda.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.9,1.0
+vlcsnap-2023-08-31-11h14m31s552_png.rf.2fe17c69307a8168bf5a9172a7393cfd.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.92,0.921
+vlcsnap-2023-08-31-11h14m31s552_png.rf.cd7f8b98e384f365c8fb6a0c0482bbf0.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.818,0.961
+vlcsnap-2023-08-31-11h14m31s552_png.rf.cd7f8b98e384f365c8fb6a0c0482bbf0.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.874,1.0
+vlcsnap-2023-08-31-11h14m36s194_png.rf.7d4325856c6d9ea61d802461ff5a84b0.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.879,0.989
+vlcsnap-2023-09-13-11h22m18s425_png.rf.2fcf84bd7f4affdf79dfda4f72991b73.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.469,1.0
+vlcsnap-2023-09-13-11h22m32s489_png.rf.a7a35ebe7d11f47130545fb908cca126.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.907,0.907
+vlcsnap-2023-09-13-11h23m17s014_png.rf.48a11905f6117fbd128dfa8841c05f28.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.942,1.0
+vlcsnap-2023-09-13-11h23m17s014_png.rf.c51a1e2a7d10a6ab575792d75099d78b.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.937,0.986
+vlcsnap-2023-09-13-11h23m18s724_png.rf.4af7f22b93c6a24ea03b2341319d22b1.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.956,0.999
+vlcsnap-2023-09-13-11h23m22s973_png.rf.2032c2408c242f8a24b61c5668c7d558.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.774,0.989
+vlcsnap-2023-09-13-11h23m25s055_png.rf.524c5f32ad020ebbb25ad3437c7044c3.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.69,0.999
+vlcsnap-2023-09-13-11h23m27s070_png.rf.efb7527be2f7132b02fb9ec8e17663f1.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.958,1.0
+vlcsnap-2023-09-13-11h23m58s352_png.rf.b2db9fe51efaa0d05e51b3599cd288ef.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.919,0.967
+vlcsnap-2023-09-13-11h24m03s629_png.rf.f92ccaa3f8e74531a10193450d7d2628.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.772,0.981
+vlcsnap-2023-09-13-11h26m48s774_png.rf.512fbf751913c3ab9dd558515c4b9e2e.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.733,0.932
+vlcsnap-2023-09-13-11h26m48s774_png.rf.f4eda5ab40033c0c999e9f34bf17f886.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.771,0.946
+vlcsnap-2023-09-13-11h26m54s868_png.rf.f21cef07c62848daaf2a0cdf4916b8b2.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.408,1.0
+vlcsnap-2023-09-13-11h27m35s325_png.rf.9a5826a091e99ec89858efe1e249162e.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.955,1.0
+vlcsnap-2023-09-13-11h27m58s294_png.rf.0350b35bb3d45f2542a2344b45be020b.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.774,1.0
+vlcsnap-2023-09-13-11h27m58s294_png.rf.04ad9e1d6e2093973a9caec04c6afd21.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.922,1.0
+vlcsnap-2023-09-13-11h30m06s702_png.rf.4f324cce71ca59eacaef6eceb320356a.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.79,0.87
+vlcsnap-2023-09-13-11h30m06s702_png.rf.dae3e14dc8bb4e7afd090a2273a46fc7.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.642,0.995
+vlcsnap-2023-09-13-11h30m23s561_png.rf.46801727d556ca49b8969ac0e97e3799.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.932,1.0
+vlcsnap-2023-09-13-11h30m32s941_png.rf.69666debbe654f02988566ddca2a934d.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.645,0.959
+vlcsnap-2023-09-13-11h30m40s920_png.rf.8da5bb4b584ff8d2bd6b14b4ab916da5.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.815,0.979
+vlcsnap-2023-09-13-11h31m08s647_png.rf.1044f09048b7a3b3329ca99183c3f3d0.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.874,0.966
+vlcsnap-2023-09-13-11h31m08s647_png.rf.1044f09048b7a3b3329ca99183c3f3d0.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.877,0.975
+vlcsnap-2023-09-13-11h31m08s647_png.rf.1044f09048b7a3b3329ca99183c3f3d0.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.962,0.987
+vlcsnap-2023-09-13-11h31m13s270_png.rf.bf70fbd208606ab3ff25fbbcf2588a4d.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.948,0.993
+vlcsnap-2023-09-13-11h31m15s340_png.rf.844906261fa1c1cc1eca61f2cbe434ec.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.955,0.999
+vlcsnap-2023-09-13-11h31m54s965_png.rf.14943955569462592f249c6fc74972a6.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.947,0.99
+vlcsnap-2023-09-13-11h31m56s949_png.rf.68d6653a861e95f31c6d9e66a27d1992.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.939,0.98
+vlcsnap-2023-09-13-11h33m30s532_png.rf.9fb4470e46124a9ad78625159afb9835.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.917,0.992
+vlcsnap-2023-09-13-11h33m30s532_png.rf.de66a03eff624df85aa1b23fb602220a.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.973,1.0
+vlcsnap-2023-09-13-11h33m32s671_png.rf.a7919bd60627658ceeb60d9af2821819.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.928,1.0
+vlcsnap-2023-09-13-11h33m32s671_png.rf.f98cef164b09f7154497102e99ec877b.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.998
+vlcsnap-2023-09-13-11h33m36s504_png.rf.25065db4520bd6933760178be02e154b.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.956,0.989
+vlcsnap-2023-09-13-11h33m53s543_png.rf.5033b9ddca4f7b63829b767673439708.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.843,0.965
+vlcsnap-2023-09-13-11h34m09s966_png.rf.68d002f3443bad305cf78db9dabbb3b3.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.98,0.995
+vlcsnap-2023-09-13-11h34m09s966_png.rf.bacecc01d6edc56e79cce2145a4e1399.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.984,0.995
+vlcsnap-2023-09-13-11h57m13s089_png.rf.f9d375dbfe55468d5eda58ce0dfad06a.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.456,0.94
+vlcsnap-2023-09-13-13h01m43s245_png.rf.8270b3e4467be3927837cc2ca5634632.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.922,0.97
+vlcsnap-2023-09-13-13h01m43s245_png.rf.a81bc791828dec1165281bebd4ed527e.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.949,0.987
+vlcsnap-2023-09-13-13h02m08s801_png.rf.1d7d4eda346cade2e63cd52fdd1f0535.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.988,0.996
+vlcsnap-2023-09-13-13h03m10s909_png.rf.380f5221baba3818ca0986a3fdf7c6c9.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.854,0.897
+vlcsnap-2023-09-13-13h03m14s462_png.rf.ef05f179bb5ed98c5e6ada0e6659243f.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.734,0.91
+vlcsnap-2023-09-13-13h06m58s576_png.rf.8d2c1f8b681db255aed6b8a9dcb47aee.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.844,1.0
+vlcsnap-2023-09-13-13h07m02s036_png.rf.0737eaf21eaf3b56527e24a813f57983.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.295,1.0
+vlcsnap-2023-09-13-13h07m02s036_png.rf.d79c8e5ee96c467b0c19da2d5ea6d789.jpg,train,vorschlag,D1,andere Klasse,Cyclist+Van,0.847,0.98
+vlcsnap-2023-09-13-13h11m01s813_png.rf.c8a5c4e96d18b1cc298537dbcd7f3219.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.863,0.995
+vlcsnap-2023-09-13-13h11m37s160_png.rf.6836b2d2806db2938961929167c2fa92.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.663,0.971
+vlcsnap-2023-09-13-13h11m38s838_png.rf.a2013c501a00deae3554b9752af94631.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.551,0.991
+vlcsnap-2023-09-13-13h18m13s243_png.rf.479d578756da026ee2584724d4287477.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.938,0.996
+vlcsnap-2023-09-13-13h18m13s243_png.rf.823ac3771130f36b634fd873c3376257.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.909,0.983
+vlcsnap-2023-09-13-13h18m17s197_png.rf.5fdf46a8821ecac59905540c81910eef.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.908,1.0
+vlcsnap-2023-09-13-13h18m17s197_png.rf.70bc4b60f496793d93cdc23ac886526e.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.956,0.989
+vlcsnap-2023-09-13-13h18m17s197_png.rf.7867f7f3428a38e499d1f3c477367104.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.958,0.988
+vlcsnap-2023-09-13-13h18m40s833_png.rf.17a615ba7ef95de8122d46e44407d9b5.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.905,0.97
+vlcsnap-2023-09-13-13h19m03s569_png.rf.8c944521b09ad356277f6d41856abad6.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.971,0.997
+vlcsnap-2023-09-13-13h22m19s023_png.rf.7145784e738b75843a620a6c87a35588.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.95,0.976
+vlcsnap-2023-09-13-13h22m19s023_png.rf.acc1a2de7b2764916cbc9f94f2c1bc9b.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.976,0.988
+vlcsnap-2023-09-13-13h22m19s023_png.rf.d308df476e5f2468200a9f7ff41efcc4.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.944,0.98
+vlcsnap-2023-09-13-13h23m16s637_png.rf.3b50c0c7cd43ce83a978b88e9ed983b2.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.941,1.0
+vlcsnap-2023-09-13-13h23m16s637_png.rf.4c257c5088ed5e06f6f3924f4eb917c6.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.954,1.0
+vlcsnap-2023-09-13-13h23m16s637_png.rf.b9910e456826a04be5d066bfdc4c67c1.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.982
+vlcsnap-2023-09-13-13h23m36s358_png.rf.4757f252255a6062120c7ab79e31227f.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.946,0.982
+vlcsnap-2023-09-13-13h23m36s358_png.rf.6421a85b50ea05049e9a22b2ab4c08db.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.95,0.98
+vlcsnap-2023-09-13-13h23m36s358_png.rf.d5dc25ad1d1f6b210fefeeec6b255f1a.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.933,0.974
+vlcsnap-2023-09-13-13h23m42s239_png.rf.1d6fcfc4a0e7bf8dc3126a1b0e22b072.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.913,0.956
+vlcsnap-2023-09-13-13h23m42s239_png.rf.3f01105d52e7aa1bf61eccc932bd0dbb.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.978
+vlcsnap-2023-09-13-13h23m42s239_png.rf.78fbd437b96b509a09a3fda4373ceaf5.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.949,0.982
+vlcsnap-2023-09-13-13h23m45s610_png.rf.4d3de506f0dc4625860ffa8c9a4446fb.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.948,0.995
+vlcsnap-2023-09-13-13h23m45s610_png.rf.fb39d87889b70363651846b332a3c0e8.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.947,0.98
+vlcsnap-2023-09-13-13h23m45s610_png.rf.fb39d87889b70363651846b332a3c0e8.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.989,0.99
+vlcsnap-2023-09-13-13h23m50s782_png.rf.1835a00002a7f69b451dbb1605a821c3.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.951,0.982
+vlcsnap-2023-09-13-13h23m50s782_png.rf.1835a00002a7f69b451dbb1605a821c3.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.974,0.988
+vlcsnap-2023-09-13-13h23m50s782_png.rf.d0afd6e0f751055fcf364d79ca98af99.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.921,0.97
+vlcsnap-2023-09-13-13h23m57s627_png.rf.1de75c43e6d5b139cf05bf32295e6246.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.992
+vlcsnap-2023-09-13-13h23m57s627_png.rf.29ebe8a442ac89c91afdf6d02452eea2.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.935,0.97
+vlcsnap-2023-09-13-13h23m57s627_png.rf.905ed8d6a7f14aa9f14e2a94548e2d5f.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.96,1.0
+vlcsnap-2023-09-13-13h23m59s771_png.rf.33fd6a0e724c1a01616839465c357e0e.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.93,0.995
+vlcsnap-2023-09-13-13h23m59s771_png.rf.bfd748527a3e588fce26eecdbbd2563c.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.955,0.989
+vlcsnap-2023-09-13-13h23m59s771_png.rf.c9135f31539d8a5775d11d8cb8086b54.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.939,0.985
+vlcsnap-2023-09-13-13h24m04s077_png.rf.13120c18dd2b62ca6485730c43273e14.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.948,0.983
+vlcsnap-2023-09-13-13h24m04s077_png.rf.4287b7b60cff51542bf00ac38fe2e4af.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.914,0.981
+vlcsnap-2023-09-13-13h24m04s077_png.rf.71c013754df3933f8db98c4ba9c52aba.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.956,1.0
+vlcsnap-2023-09-13-13h24m08s861_png.rf.76473d7f7eadc3f6e79a9580f5e22625.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.94,0.973
+vlcsnap-2023-09-13-13h24m08s861_png.rf.802f98c5f2f869347073890f466310cd.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.973,1.0
+vlcsnap-2023-09-13-13h24m08s861_png.rf.c8a87e598ba60cb5955e3fbd733289fb.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.942,0.988
+vlcsnap-2023-09-13-13h24m11s348_png.rf.0e16fe77a7b80d94a428c41902b80553.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.943,1.0
+vlcsnap-2023-09-13-13h24m11s348_png.rf.4c5a28dc09dd54110e987dc3ff7da86f.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.94,0.98
+vlcsnap-2023-09-13-13h24m11s348_png.rf.73eaa7f7ffe4cd5a7405b14a9fbe4498.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.947,0.98
+vlcsnap-2023-09-13-13h29m09s431_png.rf.a249511f92b4234302eff504d0b2f7ab.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.93,0.978
+vlcsnap-2023-09-13-13h29m09s431_png.rf.fd3048904e1a93444d84a75bbeb493f0.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.991
+vlcsnap-2023-09-13-13h29m09s431_png.rf.fdece46233e2e63849a5b6b6e1af08a0.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.959,0.988
+vlcsnap-2023-09-13-13h29m13s926_png.rf.a1bffa1dc5d527d72485bb2aaa9f0e4f.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.946,0.981
+vlcsnap-2023-09-13-13h29m13s926_png.rf.b5940bbfb2b6b88063d2816e356bf752.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.928,0.97
+vlcsnap-2023-09-13-13h29m13s926_png.rf.d6ee782c75283b0d5cf894e87ce3924d.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.964,0.984
+vlcsnap-2023-09-13-13h31m37s217_png.rf.0dbd6b0d5c379f8fb27c179255302f97.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.957,0.979
+vlcsnap-2023-09-13-13h31m37s217_png.rf.7c6ba69042f62ca8287f202e42fe7357.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.94,0.985
+vlcsnap-2023-09-13-13h31m37s217_png.rf.b5df28aaf017ed8e44ef52152ea54141.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.944,0.976
+vlcsnap-2023-09-13-13h31m38s742_png.rf.623079d39dbdf297804c5d74cef51557.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.963,0.983
+vlcsnap-2023-09-13-13h31m38s742_png.rf.972853b32a630d8a22660d82733ccc11.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.927,0.975
+vlcsnap-2023-09-13-13h31m38s742_png.rf.d5372777330891fc84b3886b31407db0.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.932,0.972
+vlcsnap-2023-09-13-13h31m42s598_png.rf.1f29d7d270fe5941843dbd6e17466a8c.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.957,0.983
+vlcsnap-2023-09-13-13h31m42s598_png.rf.4eaa91749e8777842484a23bb2906815.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.98
+vlcsnap-2023-09-13-13h31m42s598_png.rf.84313198248e6e6c3cbed29a39b46316.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.942,0.979
+vlcsnap-2023-09-13-13h31m44s351_png.rf.6dfb65718c4855c9a10411de638e0da1.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.96,0.982
+vlcsnap-2023-09-13-13h31m44s351_png.rf.814cafb3190a028b6076b0e74d12fb24.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.965,0.985
+vlcsnap-2023-09-13-13h31m44s351_png.rf.a0dabf37abe029e867554fa9d65b6add.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.952,0.989
+vlcsnap-2023-09-13-13h34m16s570_png.rf.2541ada6e178ac1fb2e6e099619dcdea.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.928,0.99
+vlcsnap-2023-09-13-13h34m16s570_png.rf.e7d28f570014ae1fdf573edef59881f7.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.723,1.0
+vlcsnap-2023-09-13-13h34m39s258_png.rf.0d21bb393da7cd7bf09c8f04848d4570.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.89,0.953
+vlcsnap-2023-09-13-13h34m42s073_png.rf.80fa8fe1069cef8691dc73df83b42e13.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.918,1.0
+vlcsnap-2023-09-13-13h34m43s926_png.rf.7ffe09a4a4dda87bd6d23fa643a84d76.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.743,1.0
+vlcsnap-2023-09-13-13h34m43s926_png.rf.fbc73b721aa6b73ff45c53b147a1a08c.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.744,0.974
+vlcsnap-2023-09-13-13h34m46s225_png.rf.66ef86a1fa160342ecfbf6e5d8addd08.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.927,0.983
+vlcsnap-2023-09-13-13h34m48s296_png.rf.268459c0602e23d00e5b31df273da75c.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.809,1.0
+vlcsnap-2023-09-13-13h34m48s296_png.rf.3e6ac9adcc97ab7231c5bf5c984f46c4.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.75,0.992
+vlcsnap-2023-09-13-13h34m48s296_png.rf.e7d5cb0b45834340faa65fc8e405ee5b.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.603,1.0
+vlcsnap-2023-09-13-13h34m50s989_png.rf.08a016bfd6d649b9429659009929a63d.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.846,0.971
+vlcsnap-2023-09-13-13h35m02s548_png.rf.5b39e1c0fd16fceb0847c33536a041a9.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.884,0.97
+vlcsnap-2023-09-13-13h36m06s381_png.rf.db2976176f5b30cf520e17ff1f44327f.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.837,0.857
+vlcsnap-2023-09-13-13h36m21s459_png.rf.226f35373d48a888933bd2bebabbfe1b.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.809,0.999
+vlcsnap-2023-09-13-13h36m21s459_png.rf.705965982c102333a7920ba12d62055f.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.812,1.0
+vlcsnap-2023-09-13-13h36m45s295_png.rf.f8270fd4afd28d4945a9582b1fb36eda.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.78,0.839
+vlcsnap-2023-09-13-13h36m47s160_png.rf.33c6c207a809373bf422c7231323eed9.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.763,1.0
+vlcsnap-2023-09-13-13h36m47s160_png.rf.b6f17f0fe31dec6efa26744552e5ff72.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.819,0.82
+vlcsnap-2023-09-13-13h37m09s967_png.rf.0938802f8492adc5b02e86d3d8fe363f.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.883,0.993
+vlcsnap-2023-09-13-13h38m25s426_png.rf.ca3e2abd896b2ae2f34e27d4e7ef449f.jpg,train,vorschlag,D1,andere Klasse,Pedestrian+Van,0.936,0.992
+vlcsnap-2023-09-13-13h48m02s958_png.rf.3bd02d396ef35c9fe72e2857d72d308b.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.825,0.921
+vlcsnap-2023-09-13-13h48m02s958_png.rf.49365d42f5051d974e83f9e91aa449d0.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.901,0.94
+vlcsnap-2023-09-13-13h48m02s958_png.rf.a24927acb73d44ed47b245a150df108e.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.835,0.943
+vlcsnap-2023-09-13-13h48m05s220_png.rf.8c39195624f66bfc96622f3e067710fd.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.826,0.989
+vlcsnap-2023-09-13-13h48m05s220_png.rf.8c39195624f66bfc96622f3e067710fd.jpg,train,vorschlag,D1,andere Klasse,Truck+Van,0.836,0.964
+vlcsnap-2023-09-13-13h49m34s317_png.rf.9ebfb81600ba75feadc91b0a85898ec9.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.948,0.999
+vlcsnap-2023-09-13-13h49m34s317_png.rf.fe30d9b56b01505dda8c4e7b13648f17.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.916,0.958
+vlcsnap-2023-09-13-13h49m36s543_png.rf.27055f0ee31dd6190a67eab5bafa9ecc.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.962,0.993
+vlcsnap-2023-09-13-13h49m36s543_png.rf.f7d4a56716009e2dcb61a080c32db848.jpg,train,vorschlag,D1,andere Klasse,Car+Van,0.964,0.989
+vlcsnap-2023-09-13-13h49m48s054_png.rf.da6795aa6a8dda8dc347cd6e2c8ffc00.jpg,train,vorschlag,D1,Pedestrian in Cyclist,Pedestrian+Cyclist,0.474,0.822
+vlcsnap-2023-09-13-13h34m28s446_png.rf.845a3110b7b6c65c9f7633819a907249.jpg,train,geprüft,V1,gleiche Klasse,Car,0.989,0.996
+vlcsnap-2023-09-27-11h45m00s194_png.rf.01f8cef28e5d17af61d7fd399c4b87b2.jpg,test,geprüft,V1,andere Klasse,Bus+Truck,0.971,0.999
+vlcsnap-2023-09-27-11h52m01s839_png.rf.85e3ad13a1c9eb75f3158c773aad26ee.jpg,test,geprüft,V1,andere Klasse,Bus+Truck,0.97,1.0
